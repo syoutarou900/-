@@ -78,6 +78,10 @@ def load_settings():
             data = json.load(f)
     except Exception:
         data = {}
+    if not isinstance(data, dict):
+        # A settings file holding a JSON array / string / number must
+        # not crash startup; fall back to the defaults.
+        data = {}
     s.update({k: v for k, v in data.items() if k in s})
     lang = data.get("language", "ja")
     s["language"] = lang if lang in LANG_ORDER else "ja"
