@@ -236,6 +236,14 @@ class MainWindow(QMainWindow):
         self.btn_export.setText(tr(lang, "btn_export"))
         self.btn_export_log.setText(tr(lang, "btn_export_log"))
         self.hint_label.setText(tr(lang, "hint_human"))
+        # Long translations (e.g. German "Zusammenführungsprotokoll
+        # exportieren") can be squeezed in the button bars; mirror each
+        # button's full label as its tooltip so it stays readable.
+        for _btn in (self.btn_open, self.btn_save_session,
+                     self.btn_load_session, self.btn_detect, self.btn_apply,
+                     self.btn_notdup, self.btn_undo, self.btn_export,
+                     self.btn_export_log):
+            _btn.setToolTip(_btn.text())
         self._refresh_file_label()
         self._refresh_merged_label()
         self._render_columns()
