@@ -34,6 +34,11 @@ from datetime import datetime, timezone
 from xml.etree import ElementTree as ET
 
 MAX_FULL_PARSE_BYTES = 100 * 1024 * 1024  # >100MB: hash only
+# Zip-bomb guard: a small .docx/.xlsx/.pptx can expand to gigabytes of
+# XML in memory.  Cap the declared uncompressed sizes (total and per
+# member) before any member is read or the CRC test decompresses them.
+MAX_UNCOMPRESSED_BYTES = 200 * 1024 * 1024
+MAX_MEMBER_BYTES = 100 * 1024 * 1024
 WARN_FILE_COUNT = 2000
 
 TEXT_EXTS = {".txt", ".md"}
@@ -440,6 +445,15 @@ def extract(path: str) -> FileInfo:
                 info.error_reason = "corrupt"
                 return info
             with zipfile.ZipFile(io.BytesIO(data)) as zf:
+                total_uncompressed = 0
+                for zinfo in zf.infolist():
+                    total_uncompressed += zinfo.file_size
+                    if zinfo.file_size > MAX_MEMBER_BYTES or \
+                            total_uncompressed > MAX_UNCOMPRESSED_BYTES:
+                        info.status = "hash_only"
+                        info.error_reason = "too_large"
+                        info.content_hash = info.file_hash
+                        return info
                 if zf.testzip() is not None:
                     info.status = "error"
                     info.error_reason = "corrupt"
