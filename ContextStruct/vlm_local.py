@@ -291,6 +291,18 @@ def prepare_vlm_image(source_path, dpi=300):
         return render_pdf_page_image(source_path, 0, dpi=dpi)
     return None
 
+def _safe_extract(zf, info, dest_dir):
+    """Extract one entry, refusing anything that would land outside
+    dest_dir (Zip Slip). CPython's ZipFile already sanitizes names, but
+    the check is kept explicit so the guarantee does not depend on the
+    runtime's extraction behaviour."""
+    dest_real = os.path.realpath(dest_dir)
+    target = os.path.realpath(os.path.join(dest_real, info.filename))
+    if os.path.commonpath([dest_real, target]) != dest_real:
+        raise ValueError(f"unsafe path in zip: {info.filename}")
+    zf.extract(info, dest_dir)
+
+
 def _download_file(url, dest, progress_cb=None):
     req = urllib.request.Request(url, headers={"User-Agent": "ContextStruct/1.0"})
     tmp = dest + ".part"
@@ -339,7 +351,7 @@ def download_runtime(progress_cb=None):
     with zipfile.ZipFile(zpath) as z:
         for info in z.infolist():
             if info.filename in keep or info.filename.startswith(keep_prefix):
-                z.extract(info, dest_dir)
+                _safe_extract(z, info, dest_dir)
     try: os.remove(zpath)
     except Exception: pass
     return find_runtime_binary()
@@ -433,7 +445,8 @@ def download_gpu_runtime(flavor, progress_cb=None):
         _download_file(GPU_BASE_URL + asset["name"], zpath,
                        lambda d, t, _f=asset["name"]: progress_cb(d, t, _f) if progress_cb else None)
         with zipfile.ZipFile(zpath) as z:
-            z.extractall(dest_dir)
+            for _info in z.infolist():
+                _safe_extract(z, _info, dest_dir)
         try:
             os.remove(zpath)
         except Exception:
