@@ -125,14 +125,61 @@ class Store:
                 "current_set_id": self.current_set_id,
                 "last_ts": self._last_ts}
 
+    @staticmethod
+    def _clean_item(i):
+        """Validate one loaded history item.  Returns a usable item dict
+        (with kind/reason defaulted when missing), or None when a
+        required key is missing or has an unusable type — a corrupted or
+        hand-edited history.json must never crash the app later in
+        add()/expire()/items_in_set()."""
+        if not isinstance(i, dict):
+            return None
+        if not isinstance(i.get("id"), str) or not i["id"]:
+            return None
+        if not isinstance(i.get("text"), str):
+            return None
+        ts = i.get("ts")
+        if isinstance(ts, bool) or not isinstance(ts, (int, float)):
+            return None
+        if not isinstance(i.get("set_id"), str):
+            return None
+        if not isinstance(i.get("pinned"), bool):
+            return None
+        item = dict(i)
+        if not isinstance(item.get("kind"), str):
+            item["kind"] = "other"
+        if not isinstance(item.get("reason"), str):
+            item["reason"] = ""
+        return item
+
     @classmethod
     def from_dict(cls, data, gap_seconds=DEFAULT_GAP_SECONDS):
-        st = cls(gap_seconds=gap_seconds)
+        try:
+            gap = float(gap_seconds)
+            if not gap > 0:
+                raise ValueError
+            if gap == int(gap):
+                gap = int(gap)
+        except (TypeError, ValueError):
+            gap = DEFAULT_GAP_SECONDS
+        st = cls(gap_seconds=gap)
         if isinstance(data, dict):
-            st.items = [i for i in data.get("items", []) if isinstance(i, dict)]
-            st.sets = [s for s in data.get("sets", []) if isinstance(s, dict)]
-            st.current_set_id = data.get("current_set_id")
-            st._last_ts = data.get("last_ts")
+            raw_items = data.get("items")
+            if isinstance(raw_items, list):
+                st.items = [item for item in
+                            (cls._clean_item(i) for i in raw_items)
+                            if item is not None]
+            raw_sets = data.get("sets")
+            if isinstance(raw_sets, list):
+                st.sets = [s for s in raw_sets
+                           if isinstance(s, dict)
+                           and isinstance(s.get("id"), str) and s["id"]
+                           and isinstance(s.get("name"), str)]
+            cid = data.get("current_set_id")
+            st.current_set_id = cid if isinstance(cid, str) else None
+            last = data.get("last_ts")
+            st._last_ts = (last if isinstance(last, (int, float))
+                           and not isinstance(last, bool) else None)
         return st
 
     def save(self, path):
