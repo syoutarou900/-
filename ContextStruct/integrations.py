@@ -259,7 +259,10 @@ def resolve_filename(pattern, profile_name="", when=None):
     name = (pattern or "export_{date}.csv")
     name = name.replace("{date}", when.strftime("%Y%m%d")).replace("{datetime}", when.strftime("%Y%m%d_%H%M%S"))
     name = name.replace("{profile}", re.sub(r"[^\w\-]", "_", profile_name or "data"))
-    return name
+    # The pattern comes from a (possibly imported) profile: never let it
+    # carry directory components — the caller joins it onto an output dir.
+    name = os.path.basename(name.replace("\\", "/"))
+    return name or "export.csv"
 
 
 def _format_dates(value, date_fmt):
