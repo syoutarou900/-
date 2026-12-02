@@ -250,6 +250,8 @@ def save_profile(profile, path=None):
 
 def load_profile(path):
     with open(path,encoding="utf-8") as f: data=json.load(f)
+    if not isinstance(data, dict) or not isinstance(data.get("fields", []), list) or not all(isinstance(f, dict) for f in data.get("fields", [])):
+        raise ValueError("Invalid profile file: expected an object with a 'fields' list of objects")
     return Profile.from_dict(data)
 
 # Settings
