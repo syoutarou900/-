@@ -132,6 +132,34 @@ def unique_path(path):
             return cand
         i += 1
 
+_FILENAME_BAD = re.compile(r'[\\/:*?"<>|\x00-\x1f]')
+
+def safe_project_name(settings):
+    """Project label made safe to embed in a file name.
+
+    The project text is free user input (the UI text field /
+    settings.json).  Separators or '..' in it must never create
+    subfolders or escape the output directory.  Ordinary names,
+    including Japanese text, pass through unchanged.
+    """
+    name = _FILENAME_BAD.sub("_", str(settings.get("project") or "")).strip()
+    name = name.strip(".")
+    if not name:
+        return "作業"
+    # Cap the length so the composed file name stays within filesystem
+    # name limits even for a pasted-in very long project label.
+    return name[:60].rstrip(". ") or "作業"
+
+def _int_setting(settings, key, default, lo, hi):
+    """Read an integer setting defensively: a non-numeric value (e.g. a
+    hand-edited or corrupted settings.json) falls back to the default,
+    and any value is clamped to the range the UI allows."""
+    try:
+        value = int(settings.get(key))
+    except (TypeError, ValueError):
+        value = default
+    return max(lo, min(hi, value))
+
 # ---------------- 1. Transcribe ----------------
 def extract_text_from_file(path, lang="ja"):
     path = Path(path)
@@ -297,7 +325,7 @@ def save_history(settings, hist):
 def sort_rename_files(files, settings, log=lambda m: None):
     base = Path(settings["output_base"]) / "sorted"
     base.mkdir(parents=True, exist_ok=True)
-    date = today_str(); project = settings.get("project") or "作業"
+    date = today_str(); project = safe_project_name(settings)
     mode = settings.get("sort_subfolder", "ext_date")
     ops = []
     seq = 1
@@ -441,12 +469,12 @@ def convert_image(path, settings, log=lambda m: None):
     ext = ext_map.get(fmt, ".jpg")
     im = Image.open(path)
     im = ImageOps.exif_transpose(im)
-    maxw = int(settings.get("image_max_width") or 1200)
+    maxw = _int_setting(settings, "image_max_width", 1200, 100, 8000)
     if im.width > maxw:
         h = round(im.height * maxw / im.width)
         im = im.resize((maxw, h), Image.LANCZOS)
     dest = unique_path(out / f"{path.stem}{ext}")
-    target = int(settings.get("image_target_kb") or 500) * 1024
+    target = _int_setting(settings, "image_target_kb", 500, 10, 20000) * 1024
     if fmt in ("JPG", "JPEG"):
         rgb = im.convert("RGB") if im.mode != "RGB" else im
         q = 90
@@ -471,7 +499,7 @@ def convert_image(path, settings, log=lambda m: None):
 def pdf_merge(files, settings, log=lambda m: None):
     import fitz
     out = out_dir(settings, "pdf")
-    dest = unique_path(out / f"{today_str()}_{settings.get('project') or '作業'}_結合.pdf")
+    dest = unique_path(out / f"{today_str()}_{safe_project_name(settings)}_結合.pdf")
     doc = fitz.open()
     for f in files:
         src = fitz.open(f)
@@ -779,7 +807,7 @@ def excel_convert(path, settings, log=lambda m: None):
 # ---------------- 8. Archive ----------------
 def archive_zip(files, settings, log=lambda m: None):
     out = out_dir(settings, "archive")
-    dest = unique_path(out / f"{today_str()}_{settings.get('project') or '作業'}.zip")
+    dest = unique_path(out / f"{today_str()}_{safe_project_name(settings)}.zip")
     with zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED) as z:
         for f in files:
             f = Path(f)
@@ -798,6 +826,7 @@ def archive_extract(path, settings, log=lambda m: None):
     base = out_dir(settings, "archive") / f"{path.stem}_展開"
     dest = unique_path(base) if (base.exists() and any(base.iterdir())) else base
     dest.mkdir(parents=True, exist_ok=True)
+    dest_resolved = dest.resolve()
     with zipfile.ZipFile(path) as z:
         for name in z.namelist():
             try:
@@ -805,7 +834,10 @@ def archive_extract(path, settings, log=lambda m: None):
             except Exception:
                 decoded = name
             target = (dest / decoded).resolve()
-            if not str(target).startswith(str(dest.resolve())):
+            # Path-component-wise containment check: a plain string
+            # prefix test would let a sibling folder whose name merely
+            # starts with the destination's name slip through.
+            if not target.is_relative_to(dest_resolved):
                 log(_t(settings, "log_zip_skip", name=name)); continue
             if name.endswith("/"):
                 target.mkdir(parents=True, exist_ok=True); continue
