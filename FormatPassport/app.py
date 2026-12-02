@@ -15,7 +15,7 @@ from PySide6.QtCore import Qt, Signal, QObject
 from PySide6.QtGui import QColor, QDragEnterEvent, QDropEvent
 from PySide6.QtWidgets import (
     QApplication, QButtonGroup, QCheckBox, QComboBox, QFileDialog, QFrame,
-    QHBoxLayout, QLabel, QLineEdit, QListWidget, QListWidgetItem, QMainWindow,
+    QHeaderView, QHBoxLayout, QLabel, QLineEdit, QListWidget, QListWidgetItem, QMainWindow,
     QMessageBox, QPushButton, QRadioButton, QScrollArea, QSplitter,
     QTableWidget, QTableWidgetItem, QTextEdit, QVBoxLayout, QWidget,
 )
@@ -221,6 +221,11 @@ class MainWindow(QMainWindow):
         self.after_table = QTableWidget()
         for tw in (self.before_table, self.after_table):
             tw.setEditTriggers(QTableWidget.NoEditTriggers)
+            # Long languages (e.g. German headers/cells) must not be
+            # clipped by the default fixed column width: fit to contents.
+            _hh = tw.horizontalHeader()
+            _hh.setSectionResizeMode(QHeaderView.ResizeToContents)
+            _hh.setStretchLastSection(True)
         tables.addWidget(self.before_table)
         tables.addWidget(self.after_table)
         split.addWidget(tables)
