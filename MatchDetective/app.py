@@ -14,7 +14,7 @@ from PySide6.QtCore import QStringListModel, Qt, QUrl
 from PySide6.QtGui import QColor, QDesktopServices, QDragEnterEvent, QDropEvent
 from PySide6.QtWidgets import (
     QApplication, QCheckBox, QComboBox, QCompleter, QDialog, QFileDialog,
-    QFrame, QGridLayout, QHBoxLayout, QLabel, QLineEdit, QListWidget,
+    QFrame, QGridLayout, QHeaderView, QHBoxLayout, QLabel, QLineEdit, QListWidget,
     QListWidgetItem, QMainWindow, QMessageBox, QPushButton, QTabWidget,
     QTableWidget, QTableWidgetItem, QVBoxLayout, QWidget,
 )
@@ -433,12 +433,20 @@ class MainWindow(QMainWindow):
         self.tabs.addTab(cat1w, "")
         # cat2 tab
         self.cat2_table = QTableWidget(0, 6)
+        # Fit columns to contents so long languages (e.g. German
+        # headers such as "Differenz") are not clipped by default widths.
+        _hh2 = self.cat2_table.horizontalHeader()
+        _hh2.setSectionResizeMode(QHeaderView.ResizeToContents)
+        _hh2.setStretchLastSection(True)
         self.tabs.addTab(self.cat2_table, "")
         # cat3 tab
         self.cat3_list = QListWidget()
         self.tabs.addTab(self.cat3_list, "")
         # ok tab
         self.ok_table = QTableWidget(0, 4)
+        _hho = self.ok_table.horizontalHeader()
+        _hho.setSectionResizeMode(QHeaderView.ResizeToContents)
+        _hho.setStretchLastSection(True)
         self.tabs.addTab(self.ok_table, "")
         root.addWidget(self.tabs, 1)
 
