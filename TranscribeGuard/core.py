@@ -452,6 +452,10 @@ def extract_image(path, ui_lang="ja"):
     try:
         img = Image.open(path)
         img_format = (img.format or "").upper()
+        # Decompression-bomb guard: refuse by header size BEFORE the
+        # full decode below (same 120MP ceiling as RedactShot).
+        if img.width * img.height > 120_000_000:
+            return [], ""
         img.load()
     except Exception:
         return [], ""
