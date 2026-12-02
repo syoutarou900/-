@@ -116,19 +116,51 @@ def save_state(state: AppState) -> None:
         json.dump(payload, fh, ensure_ascii=False, indent=2)
 
 
+def _valid_zone(name) -> bool:
+    if not isinstance(name, str) or not name:
+        return False
+    try:
+        ZoneInfo(name)
+        return True
+    except Exception:
+        return False
+
+
+def _valid_hhmm(text) -> bool:
+    if not isinstance(text, str):
+        return False
+    try:
+        hh, mm = text.split(":")
+        return 0 <= int(hh) <= 23 and 0 <= int(mm) <= 59
+    except (ValueError, AttributeError):
+        return False
+
+
 def load_state() -> AppState:
     try:
         with open(settings_path(), "r", encoding="utf-8") as fh:
             payload = json.load(fh)
         own = OwnSettings(**payload.get("own", {}))
         partners = [Partner(**p) for p in payload.get("partners", [])]
-        saved_theme = payload.get("theme", "dark")
-        return AppState(own=own, partners=partners,
-                        lang=payload.get("lang", "ja"),
-                        theme=saved_theme if saved_theme in ("dark", "light")
-                        else "dark")
     except Exception:
         return AppState()
+    # Semantically validate what JSON syntax alone cannot: a hand-edited
+    # or corrupted settings file must not smuggle in a zone name or
+    # work-hours string that later crashes check_partner() /
+    # dst_change_near() with an uncaught ZoneInfoNotFoundError /
+    # ValueError.  Invalid own settings fall back to defaults; invalid
+    # partners are dropped.
+    if not _valid_zone(own.zone) or not _valid_hhmm(own.work_start) \
+            or not _valid_hhmm(own.work_end):
+        own = OwnSettings()
+    partners = [p for p in partners
+                if _valid_zone(p.zone) and _valid_hhmm(p.work_start)
+                and _valid_hhmm(p.work_end)]
+    saved_theme = payload.get("theme", "dark")
+    return AppState(own=own, partners=partners,
+                    lang=payload.get("lang", "ja"),
+                    theme=saved_theme if saved_theme in ("dark", "light")
+                    else "dark")
 
 
 # ----------------------------------------------------------------------
