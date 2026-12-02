@@ -67,6 +67,21 @@ class Rect:
         return Rect(x, y, w, h)
 
 
+def _safe_image_name(name):
+    """Reduce a stored image_file to a plain file name. A project file is
+    user-supplied data: a value like '../../x.png' must never be joined
+    onto the images folder as-is (path traversal on load/save)."""
+    base = str(name or "").replace("\\", "/").rsplit("/", 1)[-1].strip()
+    return "" if base in ("", ".", "..") else base
+
+
+def _safe_rect(d):
+    try:
+        return Rect(float(d["x"]), float(d["y"]), float(d["w"]), float(d["h"]))
+    except Exception:
+        return None
+
+
 @dataclass
 class Step:
     image_file: str = ""                 # file name inside images/
@@ -99,20 +114,29 @@ class Step:
 
     @staticmethod
     def from_dict(d):
+        if not isinstance(d, dict):
+            raise ValueError("Invalid project file: each step must be an object")
         step = Step(
-            image_file=d.get("image_file", ""),
+            image_file=_safe_image_name(d.get("image_file", "")),
             kind=d.get("kind", KIND_MANUAL),
             target_name=d.get("target_name", ""),
             window_title=d.get("window_title", ""),
             text_override=d.get("text_override"),
             memo=d.get("memo", ""),
-            mosaics=[Rect(**r) for r in d.get("mosaics", [])],
-            mosaic_candidates=[Rect(**r)
-                               for r in d.get("mosaic_candidates", [])],
+            mosaics=[r for r in (_safe_rect(x) for x in
+                                 (d.get("mosaics") or []) if isinstance(x, dict))
+                     if r is not None],
+            mosaic_candidates=[r for r in (_safe_rect(x) for x in
+                                           (d.get("mosaic_candidates") or [])
+                                           if isinstance(x, dict))
+                               if r is not None],
         )
         click = d.get("click")
         if click:
-            step.click = (float(click[0]), float(click[1]))
+            try:
+                step.click = (float(click[0]), float(click[1]))
+            except Exception:
+                step.click = None
         return step
 
 
@@ -155,13 +179,15 @@ class Project:
         img_dir = os.path.join(folder, IMAGES_DIR)
         os.makedirs(img_dir, exist_ok=True)
         for step in self.steps:
+            step.image_file = _safe_image_name(step.image_file) or self._new_image_name()
             dest = os.path.join(img_dir, step.image_file)
             pil = getattr(step, "_pil", None)
             if pil is not None:
                 pil.save(dest)
                 step._pil = None
             elif not os.path.exists(dest) and self.folder:
-                src = os.path.join(self.folder, IMAGES_DIR, step.image_file)
+                src = os.path.join(self.folder, IMAGES_DIR,
+                                   _safe_image_name(step.image_file))
                 if os.path.exists(src):
                     shutil.copyfile(src, dest)
         with open(os.path.join(folder, PROJECT_FILE), "w",
@@ -171,10 +197,18 @@ class Project:
 
     @staticmethod
     def load(folder):
-        with open(os.path.join(folder, PROJECT_FILE), "r",
-                  encoding="utf-8") as fh:
-            data = json.load(fh)
-        proj = Project(title=data.get("title", ""))
+        try:
+            with open(os.path.join(folder, PROJECT_FILE), "r",
+                      encoding="utf-8") as fh:
+                data = json.load(fh)
+        except FileNotFoundError:
+            raise
+        except Exception as exc:
+            raise ValueError(
+                "Invalid project file (project.json is not valid JSON): %s" % exc)
+        if not isinstance(data, dict) or not isinstance(data.get("steps", []), list):
+            raise ValueError("Invalid project file: 'steps' must be a list")
+        proj = Project(title=str(data.get("title", "") or ""))
         proj.steps = [Step.from_dict(d) for d in data.get("steps", [])]
         proj.folder = folder
         nums = []
@@ -241,7 +275,12 @@ class Project:
                 parts = [p for p in name.split("/") if p not in ("", ".", "..")]
                 if not parts:
                     continue
+                if info.is_dir():
+                    continue
                 target = os.path.join(dest_folder, *parts)
+                dest_real = os.path.realpath(dest_folder)
+                if os.path.commonpath([dest_real, os.path.realpath(target)]) != dest_real:
+                    continue  # entry would escape the destination folder
                 os.makedirs(os.path.dirname(target), exist_ok=True)
                 with zf.open(info) as src, open(target, "wb") as dst:
                     shutil.copyfileobj(src, dst)
