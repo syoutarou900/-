@@ -13,7 +13,8 @@ from decimal import Decimal
 from core import (GREEN, YELLOW, RED, LEVEL_ORDER, worst, to_half,
                   extract_amounts, extract_dates, extract_companies,
                   extract_doc_numbers, normalize_company, normalize_docnum,
-                  company_tokens, fmt_money, parse_number, Attachment)
+                  company_tokens, fmt_money, parse_number, Attachment,
+                  safe_attachment_name)
 
 CHECK_ORDER = ["attach", "amount", "date", "company", "docnum",
                "domain", "version", "filename", "readable", "ocr"]
@@ -640,12 +641,17 @@ def export_renamed_copies(renames, attachments, out_dir):
     """Copy attachments to out_dir under their suggested safe names.
     Only called when the user explicitly presses the button."""
     os.makedirs(out_dir, exist_ok=True)
+    out_root = os.path.realpath(out_dir)
     by_path = {a.path: a for a in attachments}
     written = []
     for path, new_name in renames.items():
         if path not in by_path:
             continue
-        dest = os.path.join(out_dir, new_name)
+        # new_name is untrusted input to this public function: reduce it
+        # to a plain file name and verify the result stays in out_dir.
+        dest = os.path.join(out_root, safe_attachment_name(new_name))
+        if os.path.commonpath([os.path.realpath(dest), out_root]) != out_root:
+            continue
         base, ext = os.path.splitext(dest)
         n = 2
         while os.path.exists(dest):
