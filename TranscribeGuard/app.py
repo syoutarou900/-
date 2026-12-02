@@ -430,6 +430,8 @@ class MainWindow(QMainWindow):
         h.setSpacing(6)
         field = QLabel(it["field"])
         field.setFixedWidth(92)
+        # Fixed width clips long field names; keep the full name reachable.
+        field.setToolTip(it["field"])
         field.setStyleSheet("color: #475569; font-weight: 700; font-size: 12px;")
         value = ClickLabel(it["value"])
         value.setStyleSheet("font-weight: 700; font-size: 13.5px; color: #0f172a;")
@@ -461,6 +463,8 @@ class MainWindow(QMainWindow):
         h.setSpacing(6)
         field = QLabel(it["field"])
         field.setFixedWidth(92)
+        # Fixed width clips long field names; keep the full name reachable.
+        field.setToolTip(it["field"])
         field.setStyleSheet("color: #475569; font-weight: 700; font-size: 12px;")
         edit = QLineEdit()
         edit.setPlaceholderText(it["value"])
@@ -504,6 +508,7 @@ class MainWindow(QMainWindow):
             row["check_label"].setText("✓")
             row["check_label"].setStyleSheet("color: #16a34a; font-size: 15px; font-weight: 800;")
             row["reason_label"].setText("")
+            row["reason_label"].setToolTip("")
             row["row_widget"].setStyleSheet("")
         elif st == "mismatch":
             row["edit"].setStyleSheet(
@@ -521,12 +526,16 @@ class MainWindow(QMainWindow):
                 row["reason_label"].setText(self.t("reason_number", src=res["src_len"], inp=res["in_len"]))
             else:
                 row["reason_label"].setText(self.t("reason_text", src=res["src_len"], inp=res["in_len"], pos=res["diff_pos"]))
+            # The reason line is single-line/fixed-height, so long
+            # translations can clip; mirror the full text as a tooltip.
+            row["reason_label"].setToolTip(row["reason_label"].text())
         else:
             row["edit"].setStyleSheet("")
             row["mark_label"].setText("")
             row["value_label"].setStyleSheet("font-weight: 700; font-size: 13.5px; color: #0f172a;")
             row["check_label"].setText("")
             row["reason_label"].setText("")
+            row["reason_label"].setToolTip("")
             row["row_widget"].setStyleSheet("")
 
     def update_stats_totals(self):
