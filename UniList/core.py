@@ -104,7 +104,12 @@ def load_table(path):
     with open(path, "rb") as fh:
         raw = fh.read()
     enc = detect_encoding(raw)
-    text = raw.decode(enc)
+    try:
+        text = raw.decode(enc)
+    except (UnicodeDecodeError, LookupError):
+        # BOM-truncated / mixed-encoding garbage: replace the broken
+        # bytes instead of failing the whole load.
+        text = raw.decode(enc, errors="replace")
     table, delim = parse_csv_text(text)
     table.meta = {"source_format": "csv", "encoding": enc, "delimiter": delim}
     return table
@@ -525,6 +530,21 @@ class Engine:
     def load_session(self, path):
         with open(path, "r", encoding="utf-8") as fh:
             data = json.load(fh)
+        # Validate the shape before touching engine state, so a
+        # truncated / wrong / hand-edited session file fails with one
+        # clear ValueError instead of a bare KeyError/TypeError from
+        # deep inside, and never leaves the engine half-loaded.
+        if not isinstance(data, dict):
+            raise ValueError("invalid session file: not an object")
+        for key, typ in (("headers", list), ("roles", (list, dict)),
+                         ("next_uid", int), ("original", (list, dict)),
+                         ("rows", list), ("merge_log", list)):
+            if key not in data or not isinstance(data[key], typ):
+                raise ValueError(f"invalid session file: {key!r}")
+        for r in data["rows"]:
+            if not isinstance(r, dict) or "uid" not in r \
+                    or not isinstance(r.get("values"), list):
+                raise ValueError("invalid session file: 'rows'")
         self.headers = data["headers"]
         self.roles = data["roles"]
         self.source_path = data.get("source_path", "")
