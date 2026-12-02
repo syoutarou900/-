@@ -761,6 +761,29 @@ def read_attachment(path, name=None, ui_lang="ja", progress=None):
 # .eml decomposition
 # ---------------------------------------------------------------------------
 
+def safe_attachment_name(filename):
+    """Reduce an untrusted file name to a single safe path component.
+
+    Both '/' and '\\' count as separators (an .eml can come from any
+    platform, and the app is distributed for Windows too).  A result of
+    '', '.' or '..' is replaced with a fixed name so the value can never
+    point outside the directory it is joined to.
+    """
+    name = os.path.basename(str(filename).replace("\\", "/"))
+    if name in ("", ".", ".."):
+        name = "attachment"
+    # Keep the result within common filesystem name limits (255 bytes),
+    # preserving a short extension where possible.
+    if len(name.encode("utf-8", "ignore")) > 200:
+        stem, ext = os.path.splitext(name)
+        if len(ext.encode("utf-8", "ignore")) > 40:
+            stem, ext = name, ""
+        while stem and len((stem + ext).encode("utf-8", "ignore")) > 200:
+            stem = stem[:-1]
+        name = (stem + ext) or "attachment"
+    return name
+
+
 def parse_eml(path, keep_attachments=True, out_dir=None):
     """Split an .eml into To / Cc / Subject / body / attachments (files)."""
     with open(path, "rb") as fh:
@@ -781,7 +804,7 @@ def parse_eml(path, keep_attachments=True, out_dir=None):
                     target_dir = out_dir or os.path.join(
                         os.path.dirname(os.path.abspath(path)), "_eml_parts")
                     os.makedirs(target_dir, exist_ok=True)
-                    safe = os.path.basename(str(filename))
+                    safe = safe_attachment_name(filename)
                     dest = os.path.join(target_dir, safe)
                     base, ext = os.path.splitext(dest)
                     n = 2
