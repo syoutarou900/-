@@ -124,7 +124,6 @@ class DropZone(QWidget):
         self.lang = lang
         self.setAcceptDrops(True)
         self.setMinimumHeight(144)
-        self.setMaximumHeight(170)
         self.setCursor(Qt.PointingHandCursor)
         self._active = False
         self.setStyleSheet("QWidget#zone { background:transparent; }")
@@ -133,6 +132,7 @@ class DropZone(QWidget):
         self._shadow.setColor(QColor(31, 78, 140, 58))
         self.setGraphicsEffect(self._shadow)
         lay = QVBoxLayout(self)
+        self._lay = lay
         lay.setContentsMargins(10, 10, 10, 8); lay.setSpacing(3)
         badge = QLabel(icon); badge.setAlignment(Qt.AlignCenter)
         badge.setFixedSize(52, 52)
@@ -145,11 +145,13 @@ class DropZone(QWidget):
         lay.addLayout(brow)
         lay.addSpacing(5)
         ti = QLabel(title); ti.setAlignment(Qt.AlignCenter); self._title_lbl = ti
+        ti.setWordWrap(True)
         ti.setStyleSheet("font-size:15.5px; font-weight:bold; color:#12293f; background:transparent;")
         lay.addWidget(ti)
         self._sub_lbls = []
         for line in subtitle.split("\n"):
             su = QLabel(line); su.setAlignment(Qt.AlignCenter)
+            su.setWordWrap(True)
             su.setStyleSheet("font-size:12px; color:#52687e; background:transparent;")
             lay.addWidget(su); self._sub_lbls.append(su)
         self._hint_lbl = QLabel(hint)
@@ -160,8 +162,22 @@ class DropZone(QWidget):
         self.title = title; self.lang = lang
         self._title_lbl.setText(title)
         lines = subtitle.split("\n")
-        for i, lb in enumerate(self._sub_lbls):
-            lb.setText(lines[i] if i < len(lines) else "")
+        if len(lines) != len(self._sub_lbls):
+            # The number of subtitle lines differs per language; rebuild
+            # the labels so a longer language is never cut off.
+            for lb in self._sub_lbls:
+                self._lay.removeWidget(lb); lb.deleteLater()
+            self._sub_lbls = []
+            idx = self._lay.indexOf(self._hint_lbl)
+            for line in lines:
+                su = QLabel(line); su.setAlignment(Qt.AlignCenter)
+                su.setWordWrap(True)
+                su.setStyleSheet("font-size:12px; color:#52687e; background:transparent;")
+                self._lay.insertWidget(idx, su); idx += 1
+                self._sub_lbls.append(su)
+        else:
+            for i, lb in enumerate(self._sub_lbls):
+                lb.setText(lines[i] if i < len(lines) else "")
         self._hint_lbl.setText(hint)
     def _set_active(self, on):
         self._active = on
