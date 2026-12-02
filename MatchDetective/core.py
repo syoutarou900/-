@@ -78,7 +78,10 @@ def load_table(path):
     ext = os.path.splitext(path)[1].lower()
     if ext in (".xlsx", ".xlsm"):
         from openpyxl import load_workbook  # lazy: heavy import
-        wb = load_workbook(path, read_only=True, data_only=True)
+        try:
+            wb = load_workbook(path, read_only=True, data_only=True)
+        except Exception as exc:
+            raise ValueError("Could not read Excel file (corrupt or unsupported): %s" % exc)
         ws = wb.active
         rows = []
         for row in ws.iter_rows(values_only=True):
@@ -99,7 +102,10 @@ def load_table(path):
         raw = fh.read()
     enc = detect_encoding(raw)
     text = raw.decode(enc)
-    table, delim = parse_csv_text(text)
+    try:
+        table, delim = parse_csv_text(text)
+    except Exception as exc:
+        raise ValueError("Could not parse file as CSV text: %s" % exc)
     table.meta = {"source_format": "csv", "encoding": enc, "delimiter": delim}
     return table
 
