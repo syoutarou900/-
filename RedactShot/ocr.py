@@ -257,7 +257,10 @@ def run_ocr(image_path, ui_lang) -> list:
             encoding="utf-8",
             errors="replace",
             env=env,
+            timeout=180,
         )
+    except subprocess.TimeoutExpired as exc:
+        raise OcrUnavailable("Tesseract timed out after 180 seconds") from exc
     except OSError as exc:
         raise OcrUnavailable(f"failed to run Tesseract: {exc}") from exc
 
