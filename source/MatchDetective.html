@@ -5355,6 +5355,57 @@ ZERO = _xml([])
       applyLang(langSel.value);
     });
   }
+  // 「サイトトップへ」「アプリ一覧へ戻る」の戻る動作:
+  // 元のタブ(サイトトップ等)から新規タブで開かれた場合は、元タブへ戻って自タブを閉じる。
+  // 元タブが無い(直接開いた等)場合は何もせず、通常のリンク動作に任せる。
+  function getOpener(){
+    try { var op = window.opener; if (op && !op.closed) return op; } catch(e) {}
+    return null;
+  }
+  function openerPath(op){
+    try { return op.location.pathname || ''; } catch(e) { return null; }
+  }
+  function backViaOpener(op, mode, fallbackHref){
+    var p = openerPath(op);
+    try {
+      if (mode === 'top') {
+        if (p === '/' || p === '/index.html') {
+          try { op.scrollTo(0, 0); } catch(e) {}
+        } else {
+          op.location.href = '../index.html';
+        }
+      } else {
+        if (p === '/' || p === '/index.html') {
+          var done = false;
+          try {
+            var el = op.document.getElementById('apps');
+            if (el && el.scrollIntoView) { el.scrollIntoView(); done = true; }
+          } catch(e) {}
+          if (!done) { try { op.location.hash = 'apps'; } catch(e) {} }
+        } else if (p === '/source/' || p === '/source/index.html') {
+          // 元タブがソースコード一覧なら、そのまま戻ればよい(移動しない)
+        } else {
+          op.location.href = '../index.html#apps';
+        }
+      }
+      try { op.focus(); } catch(e) {}
+    } catch(e) {}
+    window.close();
+    // 保険: window.close() が効かなかった場合は、従来どおり自タブで遷移する
+    setTimeout(function(){ if (!window.closed) location.href = fallbackHref; }, 400);
+  }
+  ['to_top', 'back_list'].forEach(function(key){
+    var link = document.querySelector('a[data-i18n="' + key + '"]');
+    if (!link || !link.addEventListener) return;
+    link.addEventListener('click', function(ev){
+      if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+      if (typeof ev.button === 'number' && ev.button !== 0) return;
+      var op = getOpener();
+      if (!op) return;
+      ev.preventDefault();
+      backViaOpener(op, key === 'to_top' ? 'top' : 'list', link.href);
+    });
+  });
   applyLang(lang);
 })();
 </script>
