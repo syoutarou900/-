@@ -28,7 +28,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body)
   font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:var(--accent-strong)}
 .topbar{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;
-  padding:9px 18px;background:var(--panel);border-bottom:1px solid var(--line)}
+  padding:9px 18px;background:var(--panel);border-bottom:1px solid var(--line);
+  position:sticky;top:0;z-index:100;box-shadow:0 10px 24px -14px rgba(0,0,0,.5)}
 .topbar .appname{font-size:1.22rem;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
 .topbar .appname .ja{color:var(--muted);font-size:.82em;font-weight:700;margin-left:10px}
 .topbar .meta{color:var(--faint);font-size:.85rem;white-space:nowrap}
@@ -48,7 +49,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 .fileindex li{padding:2px 0;break-inside:avoid}
 .fileindex .sz{color:var(--faint);font-size:.82rem;margin-left:8px}
 .fileindex .bin-note{color:var(--faint);font-size:.82rem;margin-left:8px}
-.filesec{margin-bottom:30px}
+.filesec{margin-bottom:30px;scroll-margin-top:110px}
 .filesec h2{font-size:1.05rem;margin:0 0 4px;font-family:var(--font-mono);word-break:break-all}
 .filesec .fmeta{color:var(--faint);font-size:.85rem;margin-bottom:8px}
 .filesec pre{background:var(--codebg);border:1px solid var(--line);border-radius:10px;
