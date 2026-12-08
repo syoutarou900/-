@@ -1525,20 +1525,14 @@ FAXのPDF、スキャンした納品書、取引先のWebカタログなど、�
     </ul>
   </section>
 
-  <!-- 評価・感想＆チップ -->
+  <!-- 評価・感想 -->
   <section class="wrap support-sec" id="support">
-    <div class="support-grid">
+    <div class="support-grid one">
       <div class="support-card">
         <div class="support-stars" aria-hidden="true">★★★★★</div>
         <h2 data-i18n="fb_title">サイトへの評価・感想フォーム</h2>
         <p data-i18n="fb_lead">このサイトの機能や表示、使いやすさについての感想をお聞かせください。アプリへの評価は、各アプリ欄のボタンから送れます。メールアドレスなどの個人情報は入力しないでください。いただいた感想は、許可をいただいた場合のみサイトで紹介することがあります。</p>
         <p><a class="btn btn-feedback" id="feedbackBtnLink" href="https://tally.so/r/8NZdRl" target="_blank" rel="noopener" data-i18n="fb_btn">評価・感想はこちら（1分で終わります）</a></p>
-      </div>
-      <div class="support-card">
-        <div class="support-icon" aria-hidden="true">☕</div>
-        <h2 data-i18n="tip_title">チップについて（任意）</h2>
-        <p data-i18n="tip_lead">アプリは今後も完全無料で、すべての機能をお使いいただけます。もし「役に立ったから気持ちだけでも」という方がいらっしゃれば、任意のチップを受け付けています。金額にかかわらず、アプリの内容は一切変わりません。</p>
-        <p><a class="btn btn-tip" id="tipBtnLink" href="https://ko-fi.com/getquicknote" target="_blank" rel="noopener" data-i18n="tip_btn">チップで応援する（Ko-fi）</a></p>
       </div>
     </div>
   </section>
@@ -1550,6 +1544,7 @@ FAXのPDF、スキャンした納品書、取引先のWebカタログなど、�
     <a href="privacy.html" data-i18n="foot_privacy">プライバシーポリシー</a>
     <a href="terms.html" data-i18n="foot_terms">利用条件・免責事項</a>
     <a href="safety.html" data-i18n="foot_safety">安全への取り組み</a>
+    <a href="legal-tokushoho.html" data-i18n="foot_tokushoho">特定商取引法に基づく表記</a>
     <a href="#faq" data-i18n="foot_faq">よくある質問</a>
     <a href="mailto:syoutarou3230ficpo@gmail.com" data-i18n="foot_contact">お問い合わせ：syoutarou3230ficpo@gmail.com</a>
   </nav>
@@ -1961,6 +1956,7 @@ const translations = {
     foot_privacy: "プライバシーポリシー",
     foot_terms: "利用条件・免責事項",
     foot_safety: "安全への取り組み",
+    foot_tokushoho: "特定商取引法に基づく表記",
     foot_faq: "よくある質問",
     foot_contact: "お問い合わせ：syoutarou3230ficpo@gmail.com",
     fb_title: "サイトへの評価・感想フォーム",
@@ -1968,9 +1964,6 @@ const translations = {
     fb_btn: "評価・感想はこちら（1分で終わります）",
     fb_app_btn: "このアプリの評価・感想を送る",
     tip_app_btn: "このアプリをチップで応援する（Ko-fi）",
-    tip_title: "チップについて（任意）",
-    tip_lead: "アプリは今後も完全無料で、すべての機能をお使いいただけます。もし「役に立ったから気持ちだけでも」という方がいらっしゃれば、任意のチップを受け付けています。金額にかかわらず、アプリの内容は一切変わりません。",
-    tip_btn: "チップで応援する（Ko-fi）",
     foot_copy: "© 2026 フルタカ"
   },
   en: {
@@ -2108,6 +2101,7 @@ const translations = {
     foot_privacy: "Privacy Policy",
     foot_terms: "Terms of Use",
     foot_safety: "Safety",
+    foot_tokushoho: "Commerce Disclosure",
     foot_faq: "FAQ",
     foot_contact: "Contact: syoutarou3230ficpo@gmail.com",
     fb_title: "Site Rating & Feedback Form",
@@ -2115,9 +2109,6 @@ const translations = {
     fb_btn: "Rate & review (takes 1 minute)",
     fb_app_btn: "Rate & review this app",
     tip_app_btn: "Tip for this app (Ko-fi)",
-    tip_title: "Tips (completely optional)",
-    tip_lead: "The apps are, and will remain, completely free with all features included. If an app helped you and you would like to say thanks, voluntary tips are accepted here. Tips never change what the apps provide.",
-    tip_btn: "Tip on Ko-fi",
     foot_copy: "© 2026 フルタカ"
   },
   es: {
@@ -2126,9 +2117,6 @@ const translations = {
     fb_btn: "Valorar y comentar (1 minuto)",
     fb_app_btn: "Valorar y comentar esta app",
     tip_app_btn: "Propina para esta app (Ko-fi)",
-    tip_title: "Propinas (totalmente opcional)",
-    tip_lead: "Las aplicaciones son y seguirán siendo completamente gratuitas, con todas sus funciones. Si una aplicación te ha sido útil y quieres dar las gracias, aceptamos propinas voluntarias aquí. Las propinas nunca cambian lo que ofrecen las aplicaciones.",
-    tip_btn: "Propina en Ko-fi",
     foot_copy: "© 2026 フルタカ",
     nav_dl: "Aplicaciones",
     nav_media: "Apps de vídeo e imagen →",
@@ -2203,9 +2191,6 @@ const translations = {
     fb_btn: "评价与感想（约1分钟）",
     fb_app_btn: "评价这款应用",
     tip_app_btn: "为这款应用打赏 (Ko-fi)",
-    tip_title: "小费（完全自愿）",
-    tip_lead: "这些应用现在是、将来也将是完全免费的，包含全部功能。如果某个应用对您有帮助，而您想表示感谢，可以在这里自愿打赏。打赏绝不会改变应用所提供的内容。",
-    tip_btn: "在 Ko-fi 打赏",
     foot_copy: "© 2026 フルタカ",
     nav_dl: "应用程序",
     nav_media: "视频与图像应用 →",
@@ -2280,9 +2265,6 @@ const translations = {
     fb_btn: "Noter et commenter (1 minute)",
     fb_app_btn: "Noter et commenter cette app",
     tip_app_btn: "Pourboire pour cette app (Ko-fi)",
-    tip_title: "Pourboires (entièrement facultatifs)",
-    tip_lead: "Les applications sont et resteront entièrement gratuites, avec toutes leurs fonctionnalités. Si une application vous a été utile et que vous souhaitez dire merci, les pourboires volontaires sont acceptés ici. Les pourboires ne changent jamais ce que les applications offrent.",
-    tip_btn: "Pourboire sur Ko-fi",
     foot_copy: "© 2026 フルタカ",
     nav_dl: "Applications",
     nav_media: "Applis vidéo et image →",
@@ -2357,9 +2339,6 @@ const translations = {
     fb_btn: "Bewerten & kommentieren (1 Minute)",
     fb_app_btn: "Diese App bewerten & kommentieren",
     tip_app_btn: "Trinkgeld für diese App (Ko-fi)",
-    tip_title: "Trinkgeld (völlig freiwillig)",
-    tip_lead: "Die Apps sind und bleiben völlig kostenlos, mit allen Funktionen. Wenn Ihnen eine App geholfen hat und Sie Danke sagen möchten, können Sie hier freiwillig ein Trinkgeld geben. Trinkgeld ändert niemals, was die Apps bieten.",
-    tip_btn: "Trinkgeld auf Ko-fi",
     foot_copy: "© 2026 フルタカ",
     nav_dl: "Apps",
     nav_media: "Video- & Bild-Apps →",
@@ -2434,9 +2413,6 @@ const translations = {
     fb_btn: "Avaliar e comentar (1 minuto)",
     fb_app_btn: "Avaliar e comentar este app",
     tip_app_btn: "Gorjeta para este app (Ko-fi)",
-    tip_title: "Gorjetas (totalmente opcional)",
-    tip_lead: "Os apps são e continuarão sendo totalmente gratuitos, com todos os recursos. Se um app o ajudou e você quiser agradecer, gorjetas voluntárias são aceitas aqui. As gorjetas nunca alteram o que os apps oferecem.",
-    tip_btn: "Gorjeta no Ko-fi",
     foot_copy: "© 2026 フルタカ",
     nav_dl: "Aplicativos",
     nav_media: "Apps de vídeo e imagem →",
@@ -2511,9 +2487,6 @@ const translations = {
     fb_btn: "Оценить и оставить отзыв (1 минута)",
     fb_app_btn: "Оценить это приложение и оставить отзыв",
     tip_app_btn: "Чаевые за это приложение (Ko-fi)",
-    tip_title: "Чаевые (полностью добровольно)",
-    tip_lead: "Приложения являются и останутся полностью бесплатными, со всеми функциями. Если приложение вам помогло и вы хотите сказать спасибо, здесь можно оставить добровольные чаевые. Чаевые никогда не меняют то, что предлагают приложения.",
-    tip_btn: "Чаевые на Ko-fi",
     foot_copy: "© 2026 フルタカ",
     nav_dl: "Приложения",
     nav_media: "Приложения для видео и фото →",
@@ -2588,9 +2561,6 @@ const translations = {
     fb_btn: "Valuta e commenta (1 minuto)",
     fb_app_btn: "Valuta e recensisci questa app",
     tip_app_btn: "Mancia per questa app (Ko-fi)",
-    tip_title: "Mance (del tutto facoltative)",
-    tip_lead: "Le app sono e rimarranno completamente gratuite, con tutte le funzionalità. Se un'app ti è stata utile e vuoi ringraziare, le mance volontarie sono accettate qui. Le mance non cambiano mai ciò che le app offrono.",
-    tip_btn: "Mancia su Ko-fi",
     foot_copy: "© 2026 フルタカ",
     nav_dl: "Applicazioni",
     nav_media: "App video e immagini →",
@@ -2665,9 +2635,6 @@ const translations = {
     fb_btn: "Puan ver ve yorum yap (1 dakika)",
     fb_app_btn: "Bu uygulamayı puanla ve yorum yap",
     tip_app_btn: "Bu uygulama için bahşiş (Ko-fi)",
-    tip_title: "Bahşiş (tamamen isteğe bağlı)",
-    tip_lead: "Uygulamalar tüm özellikleriyle tamamen ücretsizdir ve öyle kalacaktır. Bir uygulama size yardımcı olduysa ve teşekkür etmek isterseniz, burada gönüllü bahşiş kabul edilir. Bahşişler, uygulamaların sunduklarını asla değiştirmez.",
-    tip_btn: "Ko-fi'da bahşiş",
     foot_copy: "© 2026 フルタカ",
     nav_dl: "Uygulamalar",
     nav_media: "Video ve görsel uygulamaları →",
@@ -2742,9 +2709,6 @@ const translations = {
     fb_btn: "التقييم والتعليق (دقيقة واحدة)",
     fb_app_btn: "قيّم هذا التطبيق واكتب تعليقك",
     tip_app_btn: "إكرامية لهذا التطبيق (Ko-fi)",
-    tip_title: "الإكراميات (اختيارية تمامًا)",
-    tip_lead: "التطبيقات مجانية بالكامل وستبقى كذلك، بجميع ميزاتها. إذا ساعدك أحد التطبيقات وتريد أن تقول شكرًا، يتم قبول الإكراميات الطوعية هنا. الإكراميات لا تغيّر أبدًا ما تقدمه التطبيقات.",
-    tip_btn: "إكرامية على Ko-fi",
     foot_copy: "© 2026 フルタカ",
     nav_dl: "التطبيقات",
     nav_media: "تطبيقات الفيديو والصور →",
@@ -2819,9 +2783,6 @@ const translations = {
     fb_btn: "Beri penilaian & komentar (1 menit)",
     fb_app_btn: "Beri nilai & ulasan untuk aplikasi ini",
     tip_app_btn: "Tip untuk aplikasi ini (Ko-fi)",
-    tip_title: "Tip (sepenuhnya opsional)",
-    tip_lead: "Aplikasi ini sepenuhnya gratis dan akan tetap gratis, dengan semua fiturnya. Jika sebuah aplikasi membantu Anda dan Anda ingin berterima kasih, tip sukarela diterima di sini. Tip tidak pernah mengubah apa yang ditawarkan aplikasi.",
-    tip_btn: "Tip di Ko-fi",
     foot_copy: "© 2026 フルタカ",
     nav_dl: "Daftar Aplikasi",
     nav_media: "Aplikasi Video & Gambar →",
@@ -2896,9 +2857,6 @@ const translations = {
     fb_btn: "평가 및 감상 남기기 (1분 소요)",
     fb_app_btn: "이 앱 평가·감상 보내기",
     tip_app_btn: "이 앱에 팁 보내기 (Ko-fi)",
-    tip_title: "팁 (전적으로 자발적)",
-    tip_lead: "이 앱들은 모든 기능을 포함해 완전히 무료이며 앞으로도 무료입니다. 앱이 도움이 되어 감사의 마음을 전하고 싶으시다면, 이곳에서 자발적인 팁을 보내실 수 있습니다. 팁은 앱이 제공하는 내용을 결코 바꾸지 않습니다.",
-    tip_btn: "Ko-fi에서 팁 보내기",
     foot_copy: "© 2026 フルタカ",
     nav_dl: "앱 목록",
     nav_media: "동영상·이미지 앱 →",
