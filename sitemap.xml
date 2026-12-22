@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- sitemap.xml（2026-11-29公開）
+<!-- sitemap.xml（2026-11-29公開、2026-12-22更新）
      置き場所：GitHubリポジトリのルート（index.html と同じ場所）
-     対象：公開中の6ページ。Search Console登録済みプロパティ https://theta-three-28.vercel.app/ 用。 -->
+     対象：公開中の9ページ。Search Console登録済みプロパティ https://theta-three-28.vercel.app/ 用。 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://theta-three-28.vercel.app/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -17,9 +17,27 @@
   </url>
   <url>
     <loc>https://theta-three-28.vercel.app/safety.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://theta-three-28.vercel.app/media-apps.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://theta-three-28.vercel.app/source/index.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://theta-three-28.vercel.app/legal-tokushoho.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://theta-three-28.vercel.app/privacy.html</loc>
@@ -29,7 +47,7 @@
   </url>
   <url>
     <loc>https://theta-three-28.vercel.app/terms.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
