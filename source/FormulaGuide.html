@@ -129,7 +129,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-assets-icon-ico">assets/icon.ico</a><span class="sz">70.5 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-assets-icon-png">assets/icon.png</a><span class="sz">342.0 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-codeexplain-py">codeexplain.py</a><span class="sz">10.4 KB</span></li>
-<li><a href="#file-fonts-py">fonts.py</a><span class="sz">5.7 KB</span></li>
+<li><a href="#file-fonts-py">fonts.py</a><span class="sz">5.9 KB</span></li>
 <li><a href="#file-fonts-FONTS-txt">fonts/FONTS.txt</a><span class="sz">889 B</span></li>
 <li><a href="#file-fonts-Inter-Bold-ttf">fonts/Inter-Bold.ttf</a><span class="sz">410.6 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-fonts-Inter-Medium-ttf">fonts/Inter-Medium.ttf</a><span class="sz">407.5 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
@@ -145,9 +145,9 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-fxengine-py">fxengine.py</a><span class="sz">18.0 KB</span></li>
 <li><a href="#file-fxeval-py">fxeval.py</a><span class="sz">31.3 KB</span></li>
 <li><a href="#file-fxexplain-py">fxexplain.py</a><span class="sz">6.4 KB</span></li>
-<li><a href="#file-i18n-py">i18n.py</a><span class="sz">13.2 KB</span></li>
-<li><a href="#file-i18n2-py">i18n2.py</a><span class="sz">39.3 KB</span></li>
-<li><a href="#file-i18n3-py">i18n3.py</a><span class="sz">32.3 KB</span></li>
+<li><a href="#file-i18n-py">i18n.py</a><span class="sz">13.3 KB</span></li>
+<li><a href="#file-i18n2-py">i18n2.py</a><span class="sz">45.1 KB</span></li>
+<li><a href="#file-i18n3-py">i18n3.py</a><span class="sz">42.6 KB</span></li>
 <li><a href="#file-icons-py">icons.py</a><span class="sz">5.7 KB</span></li>
 <li><a href="#file-MakeApp-Mac-command">MakeApp-Mac.command</a><span class="sz">3.1 KB</span></li>
 <li><a href="#file-README-txt">README.txt</a><span class="sz">2.2 KB</span></li>
@@ -156,7 +156,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-Start-FormulaGuide-bat">Start-FormulaGuide.bat</a><span class="sz">531 B</span></li>
 <li><a href="#file-Start-FormulaGuide-command">Start-FormulaGuide.command</a><span class="sz">1.6 KB</span></li>
 <li><a href="#file-tests-init-py">tests/__init__.py</a><span class="sz">0 B</span></li>
-<li><a href="#file-tests-test-all-py">tests/test_all.py</a><span class="sz">9.0 KB</span></li>
+<li><a href="#file-tests-test-all-py">tests/test_all.py</a><span class="sz">9.1 KB</span></li>
 <li><a href="#file-tests-test-gui-smoke-py">tests/test_gui_smoke.py</a><span class="sz">1.7 KB</span></li>
 <li><a href="#file-tests-test-security-audit-py">tests/test_security_audit.py</a><span class="sz">1.9 KB</span></li>
 <li><a href="#file-theme-py">theme.py</a><span class="sz">6.6 KB</span></li>
@@ -1279,7 +1279,7 @@ _VBA_RISKS = [
 </section>
 <section class="filesec" id="file-fonts-py">
 <h2>fonts.py</h2>
-<div class="fmeta" data-lines="158" data-size="5.7 KB">158 行 ／ 5.7 KB</div>
+<div class="fmeta" data-lines="162" data-size="5.9 KB">162 行 ／ 5.9 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
 <span class="hljs-string">&quot;&quot;&quot;Bundled fonts: Inter (Latin / digits) + Noto Sans JP (Japanese).
 
@@ -1384,6 +1384,10 @@ STACKS = {
            <span class="hljs-string">&quot;Noto Sans CJK JP&quot;</span>],
     <span class="hljs-string">&quot;zh&quot;</span>: [_INTER, _NOTO_JP, <span class="hljs-string">&quot;Microsoft YaHei UI&quot;</span>, <span class="hljs-string">&quot;PingFang SC&quot;</span>,
            <span class="hljs-string">&quot;Noto Sans CJK SC&quot;</span>],
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: [_INTER, _NOTO_JP, <span class="hljs-string">&quot;Microsoft JhengHei UI&quot;</span>, <span class="hljs-string">&quot;PingFang TC&quot;</span>,
+              <span class="hljs-string">&quot;Noto Sans CJK TC&quot;</span>],
+    <span class="hljs-string">&quot;hi&quot;</span>: [_INTER, <span class="hljs-string">&quot;Noto Sans Devanagari&quot;</span>, <span class="hljs-string">&quot;Mangal&quot;</span>, <span class="hljs-string">&quot;Segoe UI&quot;</span>,
+           <span class="hljs-string">&quot;Nirmala UI&quot;</span>],
     <span class="hljs-string">&quot;ko&quot;</span>: [_INTER, _NOTO_JP, <span class="hljs-string">&quot;Malgun Gothic&quot;</span>, <span class="hljs-string">&quot;Apple SD Gothic Neo&quot;</span>,
            <span class="hljs-string">&quot;Noto Sans CJK KR&quot;</span>],
     <span class="hljs-string">&quot;ar&quot;</span>: [_INTER, <span class="hljs-string">&quot;Noto Naskh Arabic&quot;</span>, <span class="hljs-string">&quot;Amiri&quot;</span>, <span class="hljs-string">&quot;Segoe UI&quot;</span>, <span class="hljs-string">&quot;Tahoma&quot;</span>],
@@ -3848,10 +3852,10 @@ to blocks in the anatomy map and to a span of the source text.
 </section>
 <section class="filesec" id="file-i18n-py">
 <h2>i18n.py</h2>
-<div class="fmeta" data-lines="243" data-size="13.2 KB">243 行 ／ 13.2 KB</div>
+<div class="fmeta" data-lines="245" data-size="13.3 KB">245 行 ／ 13.3 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
-<span class="hljs-string">&quot;&quot;&quot;UI strings in 13 languages.  Japanese and English live here; the
-other eleven languages are merged in from i18n2.py.  Any missing key
+<span class="hljs-string">&quot;&quot;&quot;UI strings in 15 languages.  Japanese and English live here; the
+other languages are merged in from i18n2.py / i18n3.py.  Any missing key
 falls back to English, then Japanese.
 
 Function-dictionary sentences (fxdict) exist in Japanese and English;
@@ -3861,9 +3865,11 @@ around it (this file) is fully localised.
 
 LANGS = [
     (<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;日本語&quot;</span>), (<span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;English&quot;</span>), (<span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;Español&quot;</span>),
-    (<span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;中文&quot;</span>), (<span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;Français&quot;</span>), (<span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;Deutsch&quot;</span>),
+    (<span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;中文&quot;</span>), (<span class="hljs-string">&quot;zh_TW&quot;</span>, <span class="hljs-string">&quot;繁體中文&quot;</span>),
+    (<span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;Français&quot;</span>), (<span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;Deutsch&quot;</span>),
     (<span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;Português&quot;</span>), (<span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;Русский&quot;</span>), (<span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;Italiano&quot;</span>),
-    (<span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;Türkçe&quot;</span>), (<span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;العربية&quot;</span>), (<span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>),
+    (<span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;Türkçe&quot;</span>), (<span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;العربية&quot;</span>), (<span class="hljs-string">&quot;hi&quot;</span>, <span class="hljs-string">&quot;हिन्दी&quot;</span>),
+    (<span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>),
     (<span class="hljs-string">&quot;ko&quot;</span>, <span class="hljs-string">&quot;한국어&quot;</span>),
 ]
 RTL_LANGS = {<span class="hljs-string">&quot;ar&quot;</span>}
@@ -4096,9 +4102,9 @@ STRINGS = {<span class="hljs-string">&quot;ja&quot;</span>: _JA, <span class="hl
 </section>
 <section class="filesec" id="file-i18n2-py">
 <h2>i18n2.py</h2>
-<div class="fmeta" data-lines="536" data-size="39.3 KB">536 行 ／ 39.3 KB</div>
+<div class="fmeta" data-lines="636" data-size="45.1 KB">636 行 ／ 45.1 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
-<span class="hljs-string">&quot;&quot;&quot;UI strings: es, zh, fr, de, pt, ru (merged into i18n.STRINGS).&quot;&quot;&quot;</span>
+<span class="hljs-string">&quot;&quot;&quot;UI strings: es, zh, zh_TW, fr, de, pt, ru (merged into i18n.STRINGS).&quot;&quot;&quot;</span>
 
 _OPS = {<span class="hljs-string">&quot;+&quot;</span>: <span class="hljs-string">&quot;+&quot;</span>, <span class="hljs-string">&quot;-&quot;</span>: <span class="hljs-string">&quot;-&quot;</span>, <span class="hljs-string">&quot;*&quot;</span>: <span class="hljs-string">&quot;*&quot;</span>, <span class="hljs-string">&quot;/&quot;</span>: <span class="hljs-string">&quot;/&quot;</span>, <span class="hljs-string">&quot;^&quot;</span>: <span class="hljs-string">&quot;^&quot;</span>, <span class="hljs-string">&quot;&amp;&quot;</span>: <span class="hljs-string">&quot;&amp;&quot;</span>,
         <span class="hljs-string">&quot;=&quot;</span>: <span class="hljs-string">&quot;=&quot;</span>, <span class="hljs-string">&quot;&lt;&gt;&quot;</span>: <span class="hljs-string">&quot;&lt;&gt;&quot;</span>, <span class="hljs-string">&quot;&lt;&quot;</span>: <span class="hljs-string">&quot;&lt;&quot;</span>, <span class="hljs-string">&quot;&gt;&quot;</span>: <span class="hljs-string">&quot;&gt;&quot;</span>, <span class="hljs-string">&quot;&lt;=&quot;</span>: <span class="hljs-string">&quot;&lt;=&quot;</span>, <span class="hljs-string">&quot;&gt;=&quot;</span>: <span class="hljs-string">&quot;&gt;=&quot;</span>}
@@ -4279,6 +4285,106 @@ STRINGS2 = {
         <span class="hljs-string">&quot;refs_none&quot;</span>: <span class="hljs-string">&quot;没有引用的单元格&quot;</span>,
         <span class="hljs-string">&quot;step_n&quot;</span>: <span class="hljs-string">&quot;步骤 {n}&quot;</span>,
         <span class="hljs-string">&quot;func_depth_color&quot;</span>: <span class="hljs-string">&quot;颜色表示嵌套深度（越外越深）&quot;</span>,
+    },
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: {
+        <span class="hljs-string">&quot;app_tagline&quot;</span>: <span class="hljs-string">&quot;像看圖紙一樣讀懂公式和程式碼&quot;</span>,
+        <span class="hljs-string">&quot;input_label&quot;</span>: <span class="hljs-string">&quot;貼上公式或程式碼（也可拖放檔案）&quot;</span>,
+        <span class="hljs-string">&quot;open_file&quot;</span>: <span class="hljs-string">&quot;開啟檔案&quot;</span>,
+        <span class="hljs-string">&quot;paste&quot;</span>: <span class="hljs-string">&quot;貼上&quot;</span>,
+        <span class="hljs-string">&quot;clear&quot;</span>: <span class="hljs-string">&quot;清除&quot;</span>,
+        <span class="hljs-string">&quot;analyze&quot;</span>: <span class="hljs-string">&quot;講解&quot;</span>,
+        <span class="hljs-string">&quot;type_formula&quot;</span>: <span class="hljs-string">&quot;Excel 公式&quot;</span>,
+        <span class="hljs-string">&quot;type_vba&quot;</span>: <span class="hljs-string">&quot;VBA&quot;</span>,
+        <span class="hljs-string">&quot;type_python&quot;</span>: <span class="hljs-string">&quot;Python&quot;</span>,
+        <span class="hljs-string">&quot;type_generic&quot;</span>: <span class="hljs-string">&quot;程式碼（通用）&quot;</span>,
+        <span class="hljs-string">&quot;type_unknown&quot;</span>: <span class="hljs-string">&quot;未識別&quot;</span>,
+        <span class="hljs-string">&quot;summary_title&quot;</span>: <span class="hljs-string">&quot;整體在做什麼&quot;</span>,
+        <span class="hljs-string">&quot;map_title&quot;</span>: <span class="hljs-string">&quot;解剖圖（圖紙）&quot;</span>,
+        <span class="hljs-string">&quot;steps_title&quot;</span>: <span class="hljs-string">&quot;計算順序（由內向外）&quot;</span>,
+        <span class="hljs-string">&quot;samples_title&quot;</span>: <span class="hljs-string">&quot;用示例值試算&quot;</span>,
+        <span class="hljs-string">&quot;samples_hint&quot;</span>: <span class="hljs-string">&quot;為被引用的單元格填入示例值，即可計算每一步的中間結果。&quot;</span>,
+        <span class="hljs-string">&quot;evaluate&quot;</span>: <span class="hljs-string">&quot;試算&quot;</span>,
+        <span class="hljs-string">&quot;risks_title&quot;</span>: <span class="hljs-string">&quot;危險點與注意事項&quot;</span>,
+        <span class="hljs-string">&quot;no_risks&quot;</span>: <span class="hljs-string">&quot;沒有發現特別的注意事項。&quot;</span>,
+        <span class="hljs-string">&quot;export_copy&quot;</span>: <span class="hljs-string">&quot;複製講解&quot;</span>,
+        <span class="hljs-string">&quot;export_txt&quot;</span>: <span class="hljs-string">&quot;儲存為 .txt&quot;</span>,
+        <span class="hljs-string">&quot;export_md&quot;</span>: <span class="hljs-string">&quot;儲存為 .md&quot;</span>,
+        <span class="hljs-string">&quot;theme_blueprint&quot;</span>: <span class="hljs-string">&quot;圖紙（藍）&quot;</span>,
+        <span class="hljs-string">&quot;theme_paper&quot;</span>: <span class="hljs-string">&quot;草稿紙（白）&quot;</span>,
+        <span class="hljs-string">&quot;language&quot;</span>: <span class="hljs-string">&quot;語言&quot;</span>,
+        <span class="hljs-string">&quot;draft_banner&quot;</span>: <span class="hljs-string">&quot;程式碼講解是「草稿」。在需要準確性的場合，請務必自行核實。&quot;</span>,
+        <span class="hljs-string">&quot;step_looks&quot;</span>: <span class="hljs-string">&quot;檢視的物件&quot;</span>,
+        <span class="hljs-string">&quot;step_computes&quot;</span>: <span class="hljs-string">&quot;計算的內容&quot;</span>,
+        <span class="hljs-string">&quot;step_result&quot;</span>: <span class="hljs-string">&quot;試算結果&quot;</span>,
+        <span class="hljs-string">&quot;step_no_dict&quot;</span>: <span class="hljs-string">&quot;（詞典中沒有該函式的說明，按結構講解）&quot;</span>,
+        <span class="hljs-string">&quot;step_func_generic&quot;</span>: <span class="hljs-string">&quot;呼叫 {name} 函式。&quot;</span>,
+        <span class="hljs-string">&quot;step_binop&quot;</span>: <span class="hljs-string">&quot;計算 {left} {opname} {right}。&quot;</span>,
+        <span class="hljs-string">&quot;step_unop_neg&quot;</span>: <span class="hljs-string">&quot;把符號取反。&quot;</span>,
+        <span class="hljs-string">&quot;step_unop_pct&quot;</span>: <span class="hljs-string">&quot;除以 100 變成百分比（%）。&quot;</span>,
+        <span class="hljs-string">&quot;step_error_note&quot;</span>: <span class="hljs-string">&quot;途中出現錯誤時，通常會原樣向上傳遞。&quot;</span>,
+        <span class="hljs-string">&quot;op_words&quot;</span>: {<span class="hljs-string">&quot;+&quot;</span>: <span class="hljs-string">&quot;加&quot;</span>, <span class="hljs-string">&quot;-&quot;</span>: <span class="hljs-string">&quot;減&quot;</span>, <span class="hljs-string">&quot;*&quot;</span>: <span class="hljs-string">&quot;乘&quot;</span>, <span class="hljs-string">&quot;/&quot;</span>: <span class="hljs-string">&quot;除&quot;</span>, <span class="hljs-string">&quot;^&quot;</span>: <span class="hljs-string">&quot;次方&quot;</span>, <span class="hljs-string">&quot;&amp;&quot;</span>: <span class="hljs-string">&quot;連線&quot;</span>, <span class="hljs-string">&quot;=&quot;</span>: <span class="hljs-string">&quot;比較（相等）&quot;</span>, <span class="hljs-string">&quot;&lt;&gt;&quot;</span>: <span class="hljs-string">&quot;比較（不等）&quot;</span>, <span class="hljs-string">&quot;&lt;&quot;</span>: <span class="hljs-string">&quot;比較（小於）&quot;</span>, <span class="hljs-string">&quot;&gt;&quot;</span>: <span class="hljs-string">&quot;比較（大於）&quot;</span>, <span class="hljs-string">&quot;&lt;=&quot;</span>: <span class="hljs-string">&quot;比較（小於等於）&quot;</span>, <span class="hljs-string">&quot;&gt;=&quot;</span>: <span class="hljs-string">&quot;比較（大於等於）&quot;</span>},
+        <span class="hljs-string">&quot;summary_func&quot;</span>: <span class="hljs-string">&quot;這個公式使用 {refs} 來完成：{desc}。&quot;</span>,
+        <span class="hljs-string">&quot;summary_if&quot;</span>: <span class="hljs-string">&quot;這個公式根據條件切換結果。如果 {cond} 為真，返回 {yes}；否則返回 {no}。&quot;</span>,
+        <span class="hljs-string">&quot;summary_plain&quot;</span>: <span class="hljs-string">&quot;這個公式使用 {refs} 進行計算。&quot;</span>,
+        <span class="hljs-string">&quot;summary_norefs&quot;</span>: <span class="hljs-string">&quot;沒有單元格引用的計算&quot;</span>,
+        <span class="hljs-string">&quot;eval_unavailable&quot;</span>: <span class="hljs-string">&quot;無法試算&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_no_sample&quot;</span>: <span class="hljs-string">&quot;有單元格還沒有示例值&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_unsupported_func&quot;</span>: <span class="hljs-string">&quot;試算不支援該函式&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_needs_workbook&quot;</span>: <span class="hljs-string">&quot;需要實際的工作簿才能試算&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_defined_name&quot;</span>: <span class="hljs-string">&quot;定義的名稱無法試算&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_filter_condition_range&quot;</span>: <span class="hljs-string">&quot;不支援條件範圍的試算&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_needs_cell&quot;</span>: <span class="hljs-string">&quot;需要單元格位置資訊&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_unsupported_node&quot;</span>: <span class="hljs-string">&quot;試算不支援該元素&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_bad_operator&quot;</span>: <span class="hljs-string">&quot;運算子無法計算&quot;</span>,
+        <span class="hljs-string">&quot;parse_error&quot;</span>: <span class="hljs-string">&quot;無法作為公式讀取&quot;</span>,
+        <span class="hljs-string">&quot;code_outline&quot;</span>: <span class="hljs-string">&quot;大綱（過程列表）&quot;</span>,
+        <span class="hljs-string">&quot;code_blocks&quot;</span>: <span class="hljs-string">&quot;逐行講解（草稿）&quot;</span>,
+        <span class="hljs-string">&quot;code_stats&quot;</span>: <span class="hljs-string">&quot;規模參考&quot;</span>,
+        <span class="hljs-string">&quot;stat_lines&quot;</span>: <span class="hljs-string">&quot;行數&quot;</span>,
+        <span class="hljs-string">&quot;stat_procs&quot;</span>: <span class="hljs-string">&quot;過程數&quot;</span>,
+        <span class="hljs-string">&quot;stat_loops&quot;</span>: <span class="hljs-string">&quot;迴圈數&quot;</span>,
+        <span class="hljs-string">&quot;stat_nesting&quot;</span>: <span class="hljs-string">&quot;最大巢狀深度&quot;</span>,
+        <span class="hljs-string">&quot;copied&quot;</span>: <span class="hljs-string">&quot;講解已複製到剪貼簿&quot;</span>,
+        <span class="hljs-string">&quot;saved&quot;</span>: <span class="hljs-string">&quot;已儲存&quot;</span>,
+        <span class="hljs-string">&quot;risk_external&quot;</span>: <span class="hljs-string">&quot;引用了其他工作簿&quot;</span>,
+        <span class="hljs-string">&quot;risk_external_d&quot;</span>: <span class="hljs-string">&quot;引用了另一個檔案（{book}）。如果該檔案丟失或移動，將無法計算。&quot;</span>,
+        <span class="hljs-string">&quot;risk_magic&quot;</span>: <span class="hljs-string">&quot;函式中直接寫死的固定值&quot;</span>,
+        <span class="hljs-string">&quot;risk_magic_d&quot;</span>: <span class="hljs-string">&quot;固定值 {value} 直接寫在 {func} 的引數裡。這類地方以後很難修改。&quot;</span>,
+        <span class="hljs-string">&quot;risk_volatile&quot;</span>: <span class="hljs-string">&quot;每次重算都會變化的函式&quot;</span>,
+        <span class="hljs-string">&quot;risk_volatile_d&quot;</span>: <span class="hljs-string">&quot;{func} 在每次重新計算時結果都會變，數值不穩定。&quot;</span>,
+        <span class="hljs-string">&quot;risk_approx&quot;</span>: <span class="hljs-string">&quot;近似匹配查詢&quot;</span>,
+        <span class="hljs-string">&quot;risk_approx_d&quot;</span>: <span class="hljs-string">&quot;{func} 沒有指定完全匹配（FALSE），會做近似查詢。根據排序可能返回錯誤的行。&quot;</span>,
+        <span class="hljs-string">&quot;risk_nesting&quot;</span>: <span class="hljs-string">&quot;巢狀太深&quot;</span>,
+        <span class="hljs-string">&quot;risk_nesting_d&quot;</span>: <span class="hljs-string">&quot;函式巢狀了 {depth} 層。既難讀也難改。&quot;</span>,
+        <span class="hljs-string">&quot;risk_divzero&quot;</span>: <span class="hljs-string">&quot;可能除以零&quot;</span>,
+        <span class="hljs-string">&quot;risk_divzero_d&quot;</span>: <span class="hljs-string">&quot;除法的分母是單元格或表示式。如果為 0，結果會是 #DIV/0! 錯誤。&quot;</span>,
+        <span class="hljs-string">&quot;risk_iferror&quot;</span>: <span class="hljs-string">&quot;錯誤被隱藏&quot;</span>,
+        <span class="hljs-string">&quot;risk_iferror_d&quot;</span>: <span class="hljs-string">&quot;IFERROR 會隱藏錯誤的具體內容，真正的問題也難以察覺。&quot;</span>,
+        <span class="hljs-string">&quot;risk_wholecol&quot;</span>: <span class="hljs-string">&quot;整列/整行引用&quot;</span>,
+        <span class="hljs-string">&quot;risk_wholecol_d&quot;</span>: <span class="hljs-string">&quot;{ref} 引用了整列（或整行）。可能變慢，也可能包含意外的單元格。&quot;</span>,
+        <span class="hljs-string">&quot;risk_array&quot;</span>: <span class="hljs-string">&quot;陣列常量&quot;</span>,
+        <span class="hljs-string">&quot;risk_array_d&quot;</span>: <span class="hljs-string">&quot;公式中直接寫了一組數值（陣列常量）。&quot;</span>,
+        <span class="hljs-string">&quot;blk_declaration&quot;</span>: <span class="hljs-string">&quot;宣告&quot;</span>,
+        <span class="hljs-string">&quot;blk_assignment&quot;</span>: <span class="hljs-string">&quot;賦值&quot;</span>,
+        <span class="hljs-string">&quot;blk_condition&quot;</span>: <span class="hljs-string">&quot;條件分支&quot;</span>,
+        <span class="hljs-string">&quot;blk_loop&quot;</span>: <span class="hljs-string">&quot;迴圈&quot;</span>,
+        <span class="hljs-string">&quot;blk_error&quot;</span>: <span class="hljs-string">&quot;錯誤處理&quot;</span>,
+        <span class="hljs-string">&quot;blk_call&quot;</span>: <span class="hljs-string">&quot;呼叫&quot;</span>,
+        <span class="hljs-string">&quot;blk_comment&quot;</span>: <span class="hljs-string">&quot;註釋&quot;</span>,
+        <span class="hljs-string">&quot;blk_other&quot;</span>: <span class="hljs-string">&quot;語句&quot;</span>,
+        <span class="hljs-string">&quot;blk_return&quot;</span>: <span class="hljs-string">&quot;返回值&quot;</span>,
+        <span class="hljs-string">&quot;risk_code_file_delete&quot;</span>: <span class="hljs-string">&quot;有刪除檔案的處理&quot;</span>,
+        <span class="hljs-string">&quot;risk_code_shell&quot;</span>: <span class="hljs-string">&quot;有執行外部程式的處理&quot;</span>,
+        <span class="hljs-string">&quot;risk_code_network&quot;</span>: <span class="hljs-string">&quot;有網路通訊的處理&quot;</span>,
+        <span class="hljs-string">&quot;risk_code_appsetting&quot;</span>: <span class="hljs-string">&quot;有修改應用全域性設定的處理&quot;</span>,
+        <span class="hljs-string">&quot;risk_code_eval&quot;</span>: <span class="hljs-string">&quot;有把字串當程式碼執行的處理（eval/exec）&quot;</span>,
+        <span class="hljs-string">&quot;risk_code_write&quot;</span>: <span class="hljs-string">&quot;有向檔案寫入的處理&quot;</span>,
+        <span class="hljs-string">&quot;purpose_guess&quot;</span>: <span class="hljs-string">&quot;根據名稱推測&quot;</span>,
+        <span class="hljs-string">&quot;input_placeholder&quot;</span>: <span class="hljs-string">&quot;例） =IFERROR(VLOOKUP(A2,Sheet1!B:D,3,FALSE),\&quot;無\&quot;)&quot;</span>,
+        <span class="hljs-string">&quot;no_input&quot;</span>: <span class="hljs-string">&quot;請先輸入公式或程式碼。&quot;</span>,
+        <span class="hljs-string">&quot;refs_none&quot;</span>: <span class="hljs-string">&quot;沒有引用的單元格&quot;</span>,
+        <span class="hljs-string">&quot;step_n&quot;</span>: <span class="hljs-string">&quot;步驟 {n}&quot;</span>,
+        <span class="hljs-string">&quot;func_depth_color&quot;</span>: <span class="hljs-string">&quot;顏色表示巢狀深度（越外越深）&quot;</span>,
     },
     <span class="hljs-string">&quot;fr&quot;</span>: {
         <span class="hljs-string">&quot;app_tagline&quot;</span>: <span class="hljs-string">&quot;Lire les formules et le code comme un plan&quot;</span>,
@@ -4637,9 +4743,9 @@ STRINGS2 = {
 </section>
 <section class="filesec" id="file-i18n3-py">
 <h2>i18n3.py</h2>
-<div class="fmeta" data-lines="445" data-size="32.3 KB">445 行 ／ 32.3 KB</div>
+<div class="fmeta" data-lines="545" data-size="42.6 KB">545 行 ／ 42.6 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
-<span class="hljs-string">&quot;&quot;&quot;UI strings: it, tr, ar, id, ko (merged into i18n.STRINGS).&quot;&quot;&quot;</span>
+<span class="hljs-string">&quot;&quot;&quot;UI strings: it, tr, ar, hi, id, ko (merged into i18n.STRINGS).&quot;&quot;&quot;</span>
 
 STRINGS3 = {
     <span class="hljs-string">&quot;it&quot;</span>: {
@@ -4905,6 +5011,106 @@ STRINGS3 = {
         <span class="hljs-string">&quot;refs_none&quot;</span>: <span class="hljs-string">&quot;لا توجد خلايا مشار إليها&quot;</span>,
         <span class="hljs-string">&quot;step_n&quot;</span>: <span class="hljs-string">&quot;الخطوة {n}&quot;</span>,
         <span class="hljs-string">&quot;func_depth_color&quot;</span>: <span class="hljs-string">&quot;اللون = عمق التداخل (الأدكن = الخارجي)&quot;</span>,
+    },
+    <span class="hljs-string">&quot;hi&quot;</span>: {
+        <span class="hljs-string">&quot;app_tagline&quot;</span>: <span class="hljs-string">&quot;फ़ॉर्मूले और कोड को ब्लूप्रिंट की तरह पढ़ें&quot;</span>,
+        <span class="hljs-string">&quot;input_label&quot;</span>: <span class="hljs-string">&quot;फ़ॉर्मूला या कोड चिपकाएँ (या फ़ाइल खींचकर छोड़ें)&quot;</span>,
+        <span class="hljs-string">&quot;open_file&quot;</span>: <span class="hljs-string">&quot;फ़ाइल खोलें&quot;</span>,
+        <span class="hljs-string">&quot;paste&quot;</span>: <span class="hljs-string">&quot;चिपकाएँ&quot;</span>,
+        <span class="hljs-string">&quot;clear&quot;</span>: <span class="hljs-string">&quot;साफ़ करें&quot;</span>,
+        <span class="hljs-string">&quot;analyze&quot;</span>: <span class="hljs-string">&quot;समझाएँ&quot;</span>,
+        <span class="hljs-string">&quot;type_formula&quot;</span>: <span class="hljs-string">&quot;Excel फ़ॉर्मूला&quot;</span>,
+        <span class="hljs-string">&quot;type_vba&quot;</span>: <span class="hljs-string">&quot;VBA&quot;</span>,
+        <span class="hljs-string">&quot;type_python&quot;</span>: <span class="hljs-string">&quot;Python&quot;</span>,
+        <span class="hljs-string">&quot;type_generic&quot;</span>: <span class="hljs-string">&quot;कोड (सामान्य)&quot;</span>,
+        <span class="hljs-string">&quot;type_unknown&quot;</span>: <span class="hljs-string">&quot;पता नहीं चला&quot;</span>,
+        <span class="hljs-string">&quot;summary_title&quot;</span>: <span class="hljs-string">&quot;कुल मिलाकर यह क्या करता है&quot;</span>,
+        <span class="hljs-string">&quot;map_title&quot;</span>: <span class="hljs-string">&quot;संरचना मानचित्र (ब्लूप्रिंट)&quot;</span>,
+        <span class="hljs-string">&quot;steps_title&quot;</span>: <span class="hljs-string">&quot;गणना का क्रम (अंदर से बाहर)&quot;</span>,
+        <span class="hljs-string">&quot;samples_title&quot;</span>: <span class="hljs-string">&quot;उदाहरण मानों से आज़माएँ&quot;</span>,
+        <span class="hljs-string">&quot;samples_hint&quot;</span>: <span class="hljs-string">&quot;संदर्भित सेलों के लिए उदाहरण मान लिखें, तो हर चरण का मध्यवर्ती परिणाम गणना होगा।&quot;</span>,
+        <span class="hljs-string">&quot;evaluate&quot;</span>: <span class="hljs-string">&quot;गणना करें&quot;</span>,
+        <span class="hljs-string">&quot;risks_title&quot;</span>: <span class="hljs-string">&quot;ख़तरनाक जगहें और सावधानियाँ&quot;</span>,
+        <span class="hljs-string">&quot;no_risks&quot;</span>: <span class="hljs-string">&quot;कोई विशेष सावधानी नहीं मिली।&quot;</span>,
+        <span class="hljs-string">&quot;export_copy&quot;</span>: <span class="hljs-string">&quot;व्याख्या कॉपी करें&quot;</span>,
+        <span class="hljs-string">&quot;export_txt&quot;</span>: <span class="hljs-string">&quot;.txt में सहेजें&quot;</span>,
+        <span class="hljs-string">&quot;export_md&quot;</span>: <span class="hljs-string">&quot;.md में सहेजें&quot;</span>,
+        <span class="hljs-string">&quot;theme_blueprint&quot;</span>: <span class="hljs-string">&quot;ब्लूप्रिंट (नीला)&quot;</span>,
+        <span class="hljs-string">&quot;theme_paper&quot;</span>: <span class="hljs-string">&quot;ड्राफ़्ट पेपर (सफ़ेद)&quot;</span>,
+        <span class="hljs-string">&quot;language&quot;</span>: <span class="hljs-string">&quot;भाषा&quot;</span>,
+        <span class="hljs-string">&quot;draft_banner&quot;</span>: <span class="hljs-string">&quot;कोड की व्याख्याएँ ड्राफ़्ट हैं। जहाँ सटीकता ज़रूरी हो, वहाँ स्वयं अवश्य जाँचें।&quot;</span>,
+        <span class="hljs-string">&quot;step_looks&quot;</span>: <span class="hljs-string">&quot;देखता है&quot;</span>,
+        <span class="hljs-string">&quot;step_computes&quot;</span>: <span class="hljs-string">&quot;गणना करता है&quot;</span>,
+        <span class="hljs-string">&quot;step_result&quot;</span>: <span class="hljs-string">&quot;उदाहरण परिणाम&quot;</span>,
+        <span class="hljs-string">&quot;step_no_dict&quot;</span>: <span class="hljs-string">&quot;(इस फ़ंक्शन की शब्दकोश प्रविष्टि नहीं है; संरचना से समझाया गया है।)&quot;</span>,
+        <span class="hljs-string">&quot;step_func_generic&quot;</span>: <span class="hljs-string">&quot;{name} फ़ंक्शन को कॉल करता है।&quot;</span>,
+        <span class="hljs-string">&quot;step_binop&quot;</span>: <span class="hljs-string">&quot;{left} {opname} {right} की गणना करता है।&quot;</span>,
+        <span class="hljs-string">&quot;step_unop_neg&quot;</span>: <span class="hljs-string">&quot;चिह्न उलट देता है।&quot;</span>,
+        <span class="hljs-string">&quot;step_unop_pct&quot;</span>: <span class="hljs-string">&quot;100 से भाग देकर प्रतिशत (%) बनाता है।&quot;</span>,
+        <span class="hljs-string">&quot;step_error_note&quot;</span>: <span class="hljs-string">&quot;बीच में त्रुटि आए तो वह आमतौर पर वैसे ही ऊपर तक जाती है।&quot;</span>,
+        <span class="hljs-string">&quot;op_words&quot;</span>: {<span class="hljs-string">&quot;+&quot;</span>: <span class="hljs-string">&quot;जोड़&quot;</span>, <span class="hljs-string">&quot;-&quot;</span>: <span class="hljs-string">&quot;घटाव&quot;</span>, <span class="hljs-string">&quot;*&quot;</span>: <span class="hljs-string">&quot;गुणा&quot;</span>, <span class="hljs-string">&quot;/&quot;</span>: <span class="hljs-string">&quot;से भाग&quot;</span>, <span class="hljs-string">&quot;^&quot;</span>: <span class="hljs-string">&quot;की घात&quot;</span>, <span class="hljs-string">&quot;&amp;&quot;</span>: <span class="hljs-string">&quot;से जोड़कर&quot;</span>, <span class="hljs-string">&quot;=&quot;</span>: <span class="hljs-string">&quot;तुलना (बराबर)&quot;</span>, <span class="hljs-string">&quot;&lt;&gt;&quot;</span>: <span class="hljs-string">&quot;तुलना (बराबर नहीं)&quot;</span>, <span class="hljs-string">&quot;&lt;&quot;</span>: <span class="hljs-string">&quot;तुलना (छोटा)&quot;</span>, <span class="hljs-string">&quot;&gt;&quot;</span>: <span class="hljs-string">&quot;तुलना (बड़ा)&quot;</span>, <span class="hljs-string">&quot;&lt;=&quot;</span>: <span class="hljs-string">&quot;तुलना (अधिकतम)&quot;</span>, <span class="hljs-string">&quot;&gt;=&quot;</span>: <span class="hljs-string">&quot;तुलना (कम से कम)&quot;</span>},
+        <span class="hljs-string">&quot;summary_func&quot;</span>: <span class="hljs-string">&quot;यह फ़ॉर्मूला {refs} का उपयोग करके यह करता है: {desc}।&quot;</span>,
+        <span class="hljs-string">&quot;summary_if&quot;</span>: <span class="hljs-string">&quot;यह फ़ॉर्मूला शर्त के अनुसार परिणाम बदलता है। यदि {cond} सत्य है तो {yes} लौटाता है; अन्यथा {no}।&quot;</span>,
+        <span class="hljs-string">&quot;summary_plain&quot;</span>: <span class="hljs-string">&quot;यह फ़ॉर्मूला {refs} का उपयोग करके गणना करता है।&quot;</span>,
+        <span class="hljs-string">&quot;summary_norefs&quot;</span>: <span class="hljs-string">&quot;बिना सेल संदर्भ की गणना&quot;</span>,
+        <span class="hljs-string">&quot;eval_unavailable&quot;</span>: <span class="hljs-string">&quot;गणना नहीं हो सकती&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_no_sample&quot;</span>: <span class="hljs-string">&quot;कुछ संदर्भित सेलों में अभी उदाहरण मान नहीं है&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_unsupported_func&quot;</span>: <span class="hljs-string">&quot;यह फ़ंक्शन गणनाकर्ता द्वारा समर्थित नहीं है&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_needs_workbook&quot;</span>: <span class="hljs-string">&quot;गणना के लिए असली वर्कबुक चाहिए&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_defined_name&quot;</span>: <span class="hljs-string">&quot;परिभाषित नामों की गणना नहीं हो सकती&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_filter_condition_range&quot;</span>: <span class="hljs-string">&quot;शर्त-श्रेणी की गणना समर्थित नहीं है&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_needs_cell&quot;</span>: <span class="hljs-string">&quot;सेल की स्थिति की जानकारी चाहिए&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_unsupported_node&quot;</span>: <span class="hljs-string">&quot;यह तत्व गणनाकर्ता द्वारा समर्थित नहीं है&quot;</span>,
+        <span class="hljs-string">&quot;eval_reason_bad_operator&quot;</span>: <span class="hljs-string">&quot;ऑपरेटर की गणना नहीं हो सकती&quot;</span>,
+        <span class="hljs-string">&quot;parse_error&quot;</span>: <span class="hljs-string">&quot;फ़ॉर्मूले के रूप में पढ़ा नहीं जा सका&quot;</span>,
+        <span class="hljs-string">&quot;code_outline&quot;</span>: <span class="hljs-string">&quot;रूपरेखा (प्रक्रियाएँ)&quot;</span>,
+        <span class="hljs-string">&quot;code_blocks&quot;</span>: <span class="hljs-string">&quot;पंक्ति-दर-पंक्ति व्याख्या (ड्राफ़्ट)&quot;</span>,
+        <span class="hljs-string">&quot;code_stats&quot;</span>: <span class="hljs-string">&quot;आकार के संकेत&quot;</span>,
+        <span class="hljs-string">&quot;stat_lines&quot;</span>: <span class="hljs-string">&quot;पंक्तियाँ&quot;</span>,
+        <span class="hljs-string">&quot;stat_procs&quot;</span>: <span class="hljs-string">&quot;प्रक्रियाएँ&quot;</span>,
+        <span class="hljs-string">&quot;stat_loops&quot;</span>: <span class="hljs-string">&quot;लूप&quot;</span>,
+        <span class="hljs-string">&quot;stat_nesting&quot;</span>: <span class="hljs-string">&quot;अधिकतम नेस्टिंग गहराई&quot;</span>,
+        <span class="hljs-string">&quot;copied&quot;</span>: <span class="hljs-string">&quot;व्याख्या क्लिपबोर्ड पर कॉपी हो गई&quot;</span>,
+        <span class="hljs-string">&quot;saved&quot;</span>: <span class="hljs-string">&quot;सहेजा गया&quot;</span>,
+        <span class="hljs-string">&quot;risk_external&quot;</span>: <span class="hljs-string">&quot;दूसरी वर्कबुक का संदर्भ&quot;</span>,
+        <span class="hljs-string">&quot;risk_external_d&quot;</span>: <span class="hljs-string">&quot;दूसरी फ़ाइल ({book}) का संदर्भ है। वह फ़ाइल न हो या हट जाए तो गणना नहीं होगी।&quot;</span>,
+        <span class="hljs-string">&quot;risk_magic&quot;</span>: <span class="hljs-string">&quot;फ़ंक्शन के अंदर लिखा स्थिर मान&quot;</span>,
+        <span class="hljs-string">&quot;risk_magic_d&quot;</span>: <span class="hljs-string">&quot;स्थिर मान {value} सीधे {func} के तर्क के रूप में लिखा है। ऐसी जगहें बाद में सुधारना कठिन होता है।&quot;</span>,
+        <span class="hljs-string">&quot;risk_volatile&quot;</span>: <span class="hljs-string">&quot;हर पुनर्गणना पर बदलने वाला फ़ंक्शन&quot;</span>,
+        <span class="hljs-string">&quot;risk_volatile_d&quot;</span>: <span class="hljs-string">&quot;{func} हर पुनर्गणना पर अपना परिणाम बदलता है, इसलिए मान स्थिर नहीं रहते।&quot;</span>,
+        <span class="hljs-string">&quot;risk_approx&quot;</span>: <span class="hljs-string">&quot;अनुमानित-मिलान खोज&quot;</span>,
+        <span class="hljs-string">&quot;risk_approx_d&quot;</span>: <span class="hljs-string">&quot;{func} में सटीक-मिलान (FALSE) सेटिंग नहीं है, इसलिए यह अनुमान से खोजता है। क्रम के अनुसार ग़लत पंक्ति लौट सकती है।&quot;</span>,
+        <span class="hljs-string">&quot;risk_nesting&quot;</span>: <span class="hljs-string">&quot;गहरी नेस्टिंग&quot;</span>,
+        <span class="hljs-string">&quot;risk_nesting_d&quot;</span>: <span class="hljs-string">&quot;फ़ंक्शन {depth} स्तरों तक नेस्ट हैं। पढ़ना और सुधारना कठिन संरचना है।&quot;</span>,
+        <span class="hljs-string">&quot;risk_divzero&quot;</span>: <span class="hljs-string">&quot;शून्य से भाग की संभावना&quot;</span>,
+        <span class="hljs-string">&quot;risk_divzero_d&quot;</span>: <span class="hljs-string">&quot;भाग का हर कोई सेल या व्यंजक है। यदि वह 0 हो तो परिणाम #DIV/0! त्रुटि होगा।&quot;</span>,
+        <span class="hljs-string">&quot;risk_iferror&quot;</span>: <span class="hljs-string">&quot;त्रुटियाँ छिपाई जा रही हैं&quot;</span>,
+        <span class="hljs-string">&quot;risk_iferror_d&quot;</span>: <span class="hljs-string">&quot;IFERROR असली त्रुटि को छिपाता है, जिससे असली समस्याएँ भी छिप जाती हैं।&quot;</span>,
+        <span class="hljs-string">&quot;risk_wholecol&quot;</span>: <span class="hljs-string">&quot;पूरे कॉलम / पंक्ति का संदर्भ&quot;</span>,
+        <span class="hljs-string">&quot;risk_wholecol_d&quot;</span>: <span class="hljs-string">&quot;{ref} पूरे कॉलम (या पंक्ति) का संदर्भ है। यह धीमा हो सकता है और अनचाहे सेल भी शामिल हो सकते हैं।&quot;</span>,
+        <span class="hljs-string">&quot;risk_array&quot;</span>: <span class="hljs-string">&quot;ऐरे स्थिरांक&quot;</span>,
+        <span class="hljs-string">&quot;risk_array_d&quot;</span>: <span class="hljs-string">&quot;मानों की सूची (ऐरे स्थिरांक) फ़ॉर्मूले के अंदर सीधे लिखी है।&quot;</span>,
+        <span class="hljs-string">&quot;blk_declaration&quot;</span>: <span class="hljs-string">&quot;घोषणा&quot;</span>,
+        <span class="hljs-string">&quot;blk_assignment&quot;</span>: <span class="hljs-string">&quot;असाइनमेंट&quot;</span>,
+        <span class="hljs-string">&quot;blk_condition&quot;</span>: <span class="hljs-string">&quot;शर्त&quot;</span>,
+        <span class="hljs-string">&quot;blk_loop&quot;</span>: <span class="hljs-string">&quot;लूप&quot;</span>,
+        <span class="hljs-string">&quot;blk_error&quot;</span>: <span class="hljs-string">&quot;त्रुटि प्रबंधन&quot;</span>,
+        <span class="hljs-string">&quot;blk_call&quot;</span>: <span class="hljs-string">&quot;कॉल&quot;</span>,
+        <span class="hljs-string">&quot;blk_comment&quot;</span>: <span class="hljs-string">&quot;टिप्पणी&quot;</span>,
+        <span class="hljs-string">&quot;blk_other&quot;</span>: <span class="hljs-string">&quot;कथन&quot;</span>,
+        <span class="hljs-string">&quot;blk_return&quot;</span>: <span class="hljs-string">&quot;रिटर्न&quot;</span>,
+        <span class="hljs-string">&quot;risk_code_file_delete&quot;</span>: <span class="hljs-string">&quot;फ़ाइलें हटाता है&quot;</span>,
+        <span class="hljs-string">&quot;risk_code_shell&quot;</span>: <span class="hljs-string">&quot;बाहरी प्रोग्राम चलाता है&quot;</span>,
+        <span class="hljs-string">&quot;risk_code_network&quot;</span>: <span class="hljs-string">&quot;नेटवर्क पर संचार करता है&quot;</span>,
+        <span class="hljs-string">&quot;risk_code_appsetting&quot;</span>: <span class="hljs-string">&quot;पूरे ऐप की सेटिंग बदलता है&quot;</span>,
+        <span class="hljs-string">&quot;risk_code_eval&quot;</span>: <span class="hljs-string">&quot;स्ट्रिंग को कोड के रूप में चलाता है (eval/exec)&quot;</span>,
+        <span class="hljs-string">&quot;risk_code_write&quot;</span>: <span class="hljs-string">&quot;फ़ाइलों में लिखता है&quot;</span>,
+        <span class="hljs-string">&quot;purpose_guess&quot;</span>: <span class="hljs-string">&quot;नाम से अनुमान&quot;</span>,
+        <span class="hljs-string">&quot;input_placeholder&quot;</span>: <span class="hljs-string">&quot;उदा.) =IFERROR(VLOOKUP(A2,Sheet1!B:D,3,FALSE),\&quot;कोई नहीं\&quot;)&quot;</span>,
+        <span class="hljs-string">&quot;no_input&quot;</span>: <span class="hljs-string">&quot;पहले फ़ॉर्मूला या कोड दर्ज करें।&quot;</span>,
+        <span class="hljs-string">&quot;refs_none&quot;</span>: <span class="hljs-string">&quot;कोई संदर्भित सेल नहीं&quot;</span>,
+        <span class="hljs-string">&quot;step_n&quot;</span>: <span class="hljs-string">&quot;चरण {n}&quot;</span>,
+        <span class="hljs-string">&quot;func_depth_color&quot;</span>: <span class="hljs-string">&quot;रंग = नेस्टिंग गहराई (गहरा = बाहरी)&quot;</span>,
     },
     <span class="hljs-string">&quot;id&quot;</span>: {
         <span class="hljs-string">&quot;app_tagline&quot;</span>: <span class="hljs-string">&quot;Baca rumus dan kode seperti membaca cetak biru&quot;</span>,
@@ -5750,7 +5956,7 @@ VENV_PY=<span class="hljs-string">&quot;<span class="hljs-variable">$VENV_DIR</s
 </section>
 <section class="filesec" id="file-tests-test-all-py">
 <h2>tests/test_all.py</h2>
-<div class="fmeta" data-lines="293" data-size="9.0 KB">293 行 ／ 9.0 KB</div>
+<div class="fmeta" data-lines="293" data-size="9.1 KB">293 行 ／ 9.1 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
 <span class="hljs-string">&quot;&quot;&quot;Unit tests: parser, evaluator, explanations, risks, classifiers.&quot;&quot;&quot;</span>
 
@@ -5941,8 +6147,8 @@ sys.path.insert(<span class="hljs-number">0</span>, os.path.dirname(os.path.dirn
 
 <span class="hljs-keyword">def</span> <span class="hljs-title function_">test_explain_all_languages</span>():
     root, src = fxengine.parse_formula(<span class="hljs-string">&quot;=SUM(A1:A10)&quot;</span>)
-    <span class="hljs-keyword">for</span> lang <span class="hljs-keyword">in</span> (<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>,
-                 <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>):
+    <span class="hljs-keyword">for</span> lang <span class="hljs-keyword">in</span> (<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>,
+                 <span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>):
         ex = fxexplain.explain_formula(root, src, lang)
         <span class="hljs-keyword">assert</span> ex[<span class="hljs-string">&quot;summary&quot;</span>] <span class="hljs-keyword">and</span> ex[<span class="hljs-string">&quot;steps&quot;</span>][<span class="hljs-number">0</span>][<span class="hljs-string">&quot;text&quot;</span>]
 
@@ -6051,7 +6257,7 @@ sys.path.insert(<span class="hljs-number">0</span>, os.path.dirname(os.path.dirn
 <div class="fmeta" data-lines="54" data-size="1.7 KB">54 行 ／ 1.7 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
 <span class="hljs-string">&quot;&quot;&quot;Offscreen GUI smoke test: build the window, analyze, switch all
-13 languages and both themes, export.  Run with QT_QPA_PLATFORM=offscreen.&quot;&quot;&quot;</span>
+15 languages and both themes, export.  Run with QT_QPA_PLATFORM=offscreen.&quot;&quot;&quot;</span>
 
 <span class="hljs-keyword">import</span> os
 <span class="hljs-keyword">import</span> sys
