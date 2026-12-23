@@ -144,7 +144,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-assets-icon-png">assets/icon.png</a><span class="sz">541.2 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-bands-py">bands.py</a><span class="sz">10.8 KB</span></li>
 <li><a href="#file-data-py">data.py</a><span class="sz">9.5 KB</span></li>
-<li><a href="#file-fonts-py">fonts.py</a><span class="sz">5.1 KB</span></li>
+<li><a href="#file-fonts-py">fonts.py</a><span class="sz">5.3 KB</span></li>
 <li><a href="#file-fonts-FONTS-txt">fonts/FONTS.txt</a><span class="sz">889 B</span></li>
 <li><a href="#file-fonts-Inter-Bold-ttf">fonts/Inter-Bold.ttf</a><span class="sz">410.6 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-fonts-Inter-Medium-ttf">fonts/Inter-Medium.ttf</a><span class="sz">407.5 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
@@ -155,7 +155,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-fonts-NotoSansJP-Regular-otf">fonts/NotoSansJP-Regular.otf</a><span class="sz">4.3 MB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-fonts-OFL-Inter-txt">fonts/OFL-Inter.txt</a><span class="sz">4.3 KB</span></li>
 <li><a href="#file-fonts-OFL-NotoSansJP-txt">fonts/OFL-NotoSansJP.txt</a><span class="sz">4.2 KB</span></li>
-<li><a href="#file-i18n-py">i18n.py</a><span class="sz">38.1 KB</span></li>
+<li><a href="#file-i18n-py">i18n.py</a><span class="sz">45.0 KB</span></li>
 <li><a href="#file-MakeApp-Mac-command">MakeApp-Mac.command</a><span class="sz">3.1 KB</span></li>
 <li><a href="#file-README-SOURCE-txt">README-SOURCE.txt</a><span class="sz">901 B</span></li>
 <li><a href="#file-README-txt">README.txt</a><span class="sz">1.7 KB</span></li>
@@ -1581,7 +1581,7 @@ cursor. Qt&#x27;s RTL mirroring still applies to the surrounding layout
 Each country entry:
   code     ISO 3166-1 alpha-2 (also the `holidays` library code)
   name     English display name
-  lang     default proposal-template language (one of the 13 UI
+  lang     default proposal-template language (one of the 15 UI
            languages; falls back to &quot;en&quot;)
   weekend  tuple of Python weekday numbers (Mon=0 .. Sun=6) that are
            non-working weekend days in that country
@@ -1606,7 +1606,7 @@ COUNTRIES = [
                 (<span class="hljs-string">&quot;Shenzhen&quot;</span>, <span class="hljs-string">&quot;Asia/Shanghai&quot;</span>)]},
     {<span class="hljs-string">&quot;code&quot;</span>: <span class="hljs-string">&quot;HK&quot;</span>, <span class="hljs-string">&quot;name&quot;</span>: <span class="hljs-string">&quot;Hong Kong&quot;</span>, <span class="hljs-string">&quot;lang&quot;</span>: <span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;weekend&quot;</span>: WEEKEND_SAT_SUN,
      <span class="hljs-string">&quot;cities&quot;</span>: [(<span class="hljs-string">&quot;Hong Kong&quot;</span>, <span class="hljs-string">&quot;Asia/Hong_Kong&quot;</span>)]},
-    {<span class="hljs-string">&quot;code&quot;</span>: <span class="hljs-string">&quot;TW&quot;</span>, <span class="hljs-string">&quot;name&quot;</span>: <span class="hljs-string">&quot;Taiwan&quot;</span>, <span class="hljs-string">&quot;lang&quot;</span>: <span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;weekend&quot;</span>: WEEKEND_SAT_SUN,
+    {<span class="hljs-string">&quot;code&quot;</span>: <span class="hljs-string">&quot;TW&quot;</span>, <span class="hljs-string">&quot;name&quot;</span>: <span class="hljs-string">&quot;Taiwan&quot;</span>, <span class="hljs-string">&quot;lang&quot;</span>: <span class="hljs-string">&quot;zh_TW&quot;</span>, <span class="hljs-string">&quot;weekend&quot;</span>: WEEKEND_SAT_SUN,
      <span class="hljs-string">&quot;cities&quot;</span>: [(<span class="hljs-string">&quot;Taipei&quot;</span>, <span class="hljs-string">&quot;Asia/Taipei&quot;</span>)]},
     {<span class="hljs-string">&quot;code&quot;</span>: <span class="hljs-string">&quot;SG&quot;</span>, <span class="hljs-string">&quot;name&quot;</span>: <span class="hljs-string">&quot;Singapore&quot;</span>, <span class="hljs-string">&quot;lang&quot;</span>: <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;weekend&quot;</span>: WEEKEND_SAT_SUN,
      <span class="hljs-string">&quot;cities&quot;</span>: [(<span class="hljs-string">&quot;Singapore&quot;</span>, <span class="hljs-string">&quot;Asia/Singapore&quot;</span>)]},
@@ -1740,7 +1740,7 @@ _BY_CODE = {c[<span class="hljs-string">&quot;code&quot;</span>]: c <span class=
 </section>
 <section class="filesec" id="file-fonts-py">
 <h2>fonts.py</h2>
-<div class="fmeta" data-lines="147" data-size="5.1 KB">147 行 ／ 5.1 KB</div>
+<div class="fmeta" data-lines="150" data-size="5.3 KB">150 行 ／ 5.3 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
 <span class="hljs-string">&quot;&quot;&quot;Bundled fonts: Inter (Latin / digits) + Noto Sans JP (Japanese).
 
@@ -1834,6 +1834,9 @@ STACKS = {
            <span class="hljs-string">&quot;Noto Sans CJK JP&quot;</span>],
     <span class="hljs-string">&quot;zh&quot;</span>: [_INTER, _NOTO_JP, <span class="hljs-string">&quot;Microsoft YaHei UI&quot;</span>, <span class="hljs-string">&quot;PingFang SC&quot;</span>,
            <span class="hljs-string">&quot;Noto Sans CJK SC&quot;</span>],
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: [_INTER, _NOTO_JP, <span class="hljs-string">&quot;Microsoft JhengHei UI&quot;</span>, <span class="hljs-string">&quot;PingFang TC&quot;</span>,
+              <span class="hljs-string">&quot;Noto Sans CJK TC&quot;</span>],
+    <span class="hljs-string">&quot;hi&quot;</span>: [_INTER, <span class="hljs-string">&quot;Noto Sans Devanagari&quot;</span>, <span class="hljs-string">&quot;Mangal&quot;</span>, <span class="hljs-string">&quot;DejaVu Sans&quot;</span>],
     <span class="hljs-string">&quot;ko&quot;</span>: [_INTER, _NOTO_JP, <span class="hljs-string">&quot;Malgun Gothic&quot;</span>, <span class="hljs-string">&quot;Apple SD Gothic Neo&quot;</span>,
            <span class="hljs-string">&quot;Noto Sans CJK KR&quot;</span>],
     <span class="hljs-string">&quot;ar&quot;</span>: [_INTER, <span class="hljs-string">&quot;Noto Naskh Arabic&quot;</span>, <span class="hljs-string">&quot;Amiri&quot;</span>, <span class="hljs-string">&quot;Segoe UI&quot;</span>, <span class="hljs-string">&quot;Tahoma&quot;</span>],
@@ -2148,9 +2151,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </section>
 <section class="filesec" id="file-i18n-py">
 <h2>i18n.py</h2>
-<div class="fmeta" data-lines="651" data-size="38.1 KB">651 行 ／ 38.1 KB</div>
+<div class="fmeta" data-lines="783" data-size="45.0 KB">783 行 ／ 45.0 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
-<span class="hljs-string">&quot;&quot;&quot;UI strings and proposal templates in 13 languages for CityHours.
+<span class="hljs-string">&quot;&quot;&quot;UI strings and proposal templates in 15 languages for CityHours.
 
 LANGS lists the supported UI languages in display order. STRINGS maps
 language -&gt; key -&gt; text; missing keys fall back to English.
@@ -2161,9 +2164,10 @@ placeholders {name}, {own_time}, {own_city}, {partner_time},
 
 LANGS = [
     (<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;日本語&quot;</span>), (<span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;English&quot;</span>), (<span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;Español&quot;</span>),
-    (<span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;简体中文&quot;</span>), (<span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;Français&quot;</span>), (<span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;Deutsch&quot;</span>),
+    (<span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;简体中文&quot;</span>),
+    (<span class="hljs-string">&quot;zh_TW&quot;</span>, <span class="hljs-string">&quot;繁體中文&quot;</span>), (<span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;Français&quot;</span>), (<span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;Deutsch&quot;</span>),
     (<span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;Português&quot;</span>), (<span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;Русский&quot;</span>), (<span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;Italiano&quot;</span>),
-    (<span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;Türkçe&quot;</span>), (<span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;العربية&quot;</span>), (<span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>),
+    (<span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;Türkçe&quot;</span>), (<span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;العربية&quot;</span>), (<span class="hljs-string">&quot;hi&quot;</span>, <span class="hljs-string">&quot;हिन्दी&quot;</span>), (<span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>),
     (<span class="hljs-string">&quot;ko&quot;</span>, <span class="hljs-string">&quot;한국어&quot;</span>),
 ]
 LANG_CODES = [c <span class="hljs-keyword">for</span> c, _n <span class="hljs-keyword">in</span> LANGS]
@@ -2292,6 +2296,60 @@ STRINGS = {
         <span class="hljs-string">&quot;select_partner&quot;</span>: <span class="hljs-string">&quot;请选择联系人&quot;</span>,
         <span class="hljs-string">&quot;save&quot;</span>: <span class="hljs-string">&quot;保存&quot;</span>, <span class="hljs-string">&quot;cancel&quot;</span>: <span class="hljs-string">&quot;取消&quot;</span>,
         <span class="hljs-string">&quot;use_slot&quot;</span>: <span class="hljs-string">&quot;在提议中使用此时间段&quot;</span>,
+        <span class="hljs-string">&quot;own_label&quot;</span>: <span class="hljs-string">&quot;您&quot;</span>,
+    },
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: {
+        <span class="hljs-string">&quot;own_group&quot;</span>: <span class="hljs-string">&quot;您的位置&quot;</span>,
+        <span class="hljs-string">&quot;own_zone&quot;</span>: <span class="hljs-string">&quot;您的時區&quot;</span>,
+        <span class="hljs-string">&quot;own_country&quot;</span>: <span class="hljs-string">&quot;您的國家&quot;</span>,
+        <span class="hljs-string">&quot;work_hours&quot;</span>: <span class="hljs-string">&quot;營業時間&quot;</span>,
+        <span class="hljs-string">&quot;start&quot;</span>: <span class="hljs-string">&quot;開始&quot;</span>,
+        <span class="hljs-string">&quot;end&quot;</span>: <span class="hljs-string">&quot;結束&quot;</span>,
+        <span class="hljs-string">&quot;partners_group&quot;</span>: <span class="hljs-string">&quot;聯絡人&quot;</span>,
+        <span class="hljs-string">&quot;add&quot;</span>: <span class="hljs-string">&quot;新增&quot;</span>,
+        <span class="hljs-string">&quot;edit&quot;</span>: <span class="hljs-string">&quot;編輯&quot;</span>,
+        <span class="hljs-string">&quot;delete&quot;</span>: <span class="hljs-string">&quot;刪除&quot;</span>,
+        <span class="hljs-string">&quot;check_group&quot;</span>: <span class="hljs-string">&quot;檢查日期和時間&quot;</span>,
+        <span class="hljs-string">&quot;date_time&quot;</span>: <span class="hljs-string">&quot;您的日期和時間&quot;</span>,
+        <span class="hljs-string">&quot;now_button&quot;</span>: <span class="hljs-string">&quot;現在&quot;</span>,
+        <span class="hljs-string">&quot;check_button&quot;</span>: <span class="hljs-string">&quot;檢查&quot;</span>,
+        <span class="hljs-string">&quot;col_partner&quot;</span>: <span class="hljs-string">&quot;聯絡人&quot;</span>,
+        <span class="hljs-string">&quot;col_local_time&quot;</span>: <span class="hljs-string">&quot;當地時間&quot;</span>,
+        <span class="hljs-string">&quot;col_offset&quot;</span>: <span class="hljs-string">&quot;時差&quot;</span>,
+        <span class="hljs-string">&quot;col_status&quot;</span>: <span class="hljs-string">&quot;狀態&quot;</span>,
+        <span class="hljs-string">&quot;status_ok&quot;</span>: <span class="hljs-string">&quot;營業時間內&quot;</span>,
+        <span class="hljs-string">&quot;status_outside&quot;</span>: <span class="hljs-string">&quot;營業時間外&quot;</span>,
+        <span class="hljs-string">&quot;status_weekend&quot;</span>: <span class="hljs-string">&quot;週末&quot;</span>,
+        <span class="hljs-string">&quot;status_holiday&quot;</span>: <span class="hljs-string">&quot;節假日&quot;</span>,
+        <span class="hljs-string">&quot;dst_warning&quot;</span>: <span class="hljs-string">&quot;{date} 夏令時切換&quot;</span>,
+        <span class="hljs-string">&quot;slots_group&quot;</span>: <span class="hljs-string">&quot;候選時間段&quot;</span>,
+        <span class="hljs-string">&quot;from_date&quot;</span>: <span class="hljs-string">&quot;開始日期&quot;</span>,
+        <span class="hljs-string">&quot;days&quot;</span>: <span class="hljs-string">&quot;天數&quot;</span>,
+        <span class="hljs-string">&quot;duration&quot;</span>: <span class="hljs-string">&quot;時長（分鐘）&quot;</span>,
+        <span class="hljs-string">&quot;find_slots&quot;</span>: <span class="hljs-string">&quot;查詢時間段&quot;</span>,
+        <span class="hljs-string">&quot;no_slots&quot;</span>: <span class="hljs-string">&quot;沒有同時符合雙方營業時間的時間段。&quot;</span>,
+        <span class="hljs-string">&quot;slot_count&quot;</span>: <span class="hljs-string">&quot;找到 {count} 個時間段&quot;</span>,
+        <span class="hljs-string">&quot;col_own_time&quot;</span>: <span class="hljs-string">&quot;您的時間&quot;</span>,
+        <span class="hljs-string">&quot;col_partner_time&quot;</span>: <span class="hljs-string">&quot;對方的時間&quot;</span>,
+        <span class="hljs-string">&quot;proposal_group&quot;</span>: <span class="hljs-string">&quot;提議訊息&quot;</span>,
+        <span class="hljs-string">&quot;partner_label&quot;</span>: <span class="hljs-string">&quot;聯絡人&quot;</span>,
+        <span class="hljs-string">&quot;language_label&quot;</span>: <span class="hljs-string">&quot;語言&quot;</span>,
+        <span class="hljs-string">&quot;copy_button&quot;</span>: <span class="hljs-string">&quot;複製&quot;</span>,
+        <span class="hljs-string">&quot;copied&quot;</span>: <span class="hljs-string">&quot;已複製&quot;</span>,
+        <span class="hljs-string">&quot;dlg_add&quot;</span>: <span class="hljs-string">&quot;新增聯絡人&quot;</span>,
+        <span class="hljs-string">&quot;dlg_edit&quot;</span>: <span class="hljs-string">&quot;編輯聯絡人&quot;</span>,
+        <span class="hljs-string">&quot;f_name&quot;</span>: <span class="hljs-string">&quot;名稱&quot;</span>,
+        <span class="hljs-string">&quot;f_country&quot;</span>: <span class="hljs-string">&quot;國家&quot;</span>,
+        <span class="hljs-string">&quot;f_city&quot;</span>: <span class="hljs-string">&quot;城市&quot;</span>,
+        <span class="hljs-string">&quot;f_zone&quot;</span>: <span class="hljs-string">&quot;時區&quot;</span>,
+        <span class="hljs-string">&quot;f_lang&quot;</span>: <span class="hljs-string">&quot;提議語言&quot;</span>,
+        <span class="hljs-string">&quot;auto&quot;</span>: <span class="hljs-string">&quot;自動&quot;</span>,
+        <span class="hljs-string">&quot;delete_confirm&quot;</span>: <span class="hljs-string">&quot;刪除此聯絡人？&quot;</span>,
+        <span class="hljs-string">&quot;no_partners&quot;</span>: <span class="hljs-string">&quot;尚未註冊聯絡人。新增後即可開始檢查。&quot;</span>,
+        <span class="hljs-string">&quot;select_partner&quot;</span>: <span class="hljs-string">&quot;請選擇聯絡人&quot;</span>,
+        <span class="hljs-string">&quot;save&quot;</span>: <span class="hljs-string">&quot;儲存&quot;</span>,
+        <span class="hljs-string">&quot;cancel&quot;</span>: <span class="hljs-string">&quot;取消&quot;</span>,
+        <span class="hljs-string">&quot;use_slot&quot;</span>: <span class="hljs-string">&quot;在提議中使用此時間段&quot;</span>,
         <span class="hljs-string">&quot;own_label&quot;</span>: <span class="hljs-string">&quot;您&quot;</span>,
     },
     <span class="hljs-string">&quot;fr&quot;</span>: {
@@ -2512,6 +2570,60 @@ STRINGS = {
         <span class="hljs-string">&quot;use_slot&quot;</span>: <span class="hljs-string">&quot;استخدام هذا الوقت في الاقتراح&quot;</span>,
         <span class="hljs-string">&quot;own_label&quot;</span>: <span class="hljs-string">&quot;أنت&quot;</span>,
     },
+    <span class="hljs-string">&quot;hi&quot;</span>: {
+        <span class="hljs-string">&quot;own_group&quot;</span>: <span class="hljs-string">&quot;आपका स्थान&quot;</span>,
+        <span class="hljs-string">&quot;own_zone&quot;</span>: <span class="hljs-string">&quot;आपका समय क्षेत्र&quot;</span>,
+        <span class="hljs-string">&quot;own_country&quot;</span>: <span class="hljs-string">&quot;आपका देश&quot;</span>,
+        <span class="hljs-string">&quot;work_hours&quot;</span>: <span class="hljs-string">&quot;कार्य समय&quot;</span>,
+        <span class="hljs-string">&quot;start&quot;</span>: <span class="hljs-string">&quot;शुरुआत&quot;</span>,
+        <span class="hljs-string">&quot;end&quot;</span>: <span class="hljs-string">&quot;समाप्ति&quot;</span>,
+        <span class="hljs-string">&quot;partners_group&quot;</span>: <span class="hljs-string">&quot;साझेदार&quot;</span>,
+        <span class="hljs-string">&quot;add&quot;</span>: <span class="hljs-string">&quot;जोड़ें&quot;</span>,
+        <span class="hljs-string">&quot;edit&quot;</span>: <span class="hljs-string">&quot;बदलें&quot;</span>,
+        <span class="hljs-string">&quot;delete&quot;</span>: <span class="hljs-string">&quot;हटाएँ&quot;</span>,
+        <span class="hljs-string">&quot;check_group&quot;</span>: <span class="hljs-string">&quot;तारीख़ और समय जाँचें&quot;</span>,
+        <span class="hljs-string">&quot;date_time&quot;</span>: <span class="hljs-string">&quot;आपकी तारीख़ और समय&quot;</span>,
+        <span class="hljs-string">&quot;now_button&quot;</span>: <span class="hljs-string">&quot;अभी&quot;</span>,
+        <span class="hljs-string">&quot;check_button&quot;</span>: <span class="hljs-string">&quot;जाँचें&quot;</span>,
+        <span class="hljs-string">&quot;col_partner&quot;</span>: <span class="hljs-string">&quot;साझेदार&quot;</span>,
+        <span class="hljs-string">&quot;col_local_time&quot;</span>: <span class="hljs-string">&quot;स्थानीय समय&quot;</span>,
+        <span class="hljs-string">&quot;col_offset&quot;</span>: <span class="hljs-string">&quot;अंतर&quot;</span>,
+        <span class="hljs-string">&quot;col_status&quot;</span>: <span class="hljs-string">&quot;स्थिति&quot;</span>,
+        <span class="hljs-string">&quot;status_ok&quot;</span>: <span class="hljs-string">&quot;कार्य समय के अंदर&quot;</span>,
+        <span class="hljs-string">&quot;status_outside&quot;</span>: <span class="hljs-string">&quot;कार्य समय के बाहर&quot;</span>,
+        <span class="hljs-string">&quot;status_weekend&quot;</span>: <span class="hljs-string">&quot;सप्ताहांत&quot;</span>,
+        <span class="hljs-string">&quot;status_holiday&quot;</span>: <span class="hljs-string">&quot;छुट्टी&quot;</span>,
+        <span class="hljs-string">&quot;dst_warning&quot;</span>: <span class="hljs-string">&quot;{date} को डेलाइट सेविंग बदलता है&quot;</span>,
+        <span class="hljs-string">&quot;slots_group&quot;</span>: <span class="hljs-string">&quot;उपयुक्त समय विकल्प&quot;</span>,
+        <span class="hljs-string">&quot;from_date&quot;</span>: <span class="hljs-string">&quot;शुरुआत&quot;</span>,
+        <span class="hljs-string">&quot;days&quot;</span>: <span class="hljs-string">&quot;दिन&quot;</span>,
+        <span class="hljs-string">&quot;duration&quot;</span>: <span class="hljs-string">&quot;अवधि (मिनट)&quot;</span>,
+        <span class="hljs-string">&quot;find_slots&quot;</span>: <span class="hljs-string">&quot;समय खोजें&quot;</span>,
+        <span class="hljs-string">&quot;no_slots&quot;</span>: <span class="hljs-string">&quot;दोनों पक्षों के कार्य समय में कोई समय नहीं आता।&quot;</span>,
+        <span class="hljs-string">&quot;slot_count&quot;</span>: <span class="hljs-string">&quot;{count} समय विकल्प मिले&quot;</span>,
+        <span class="hljs-string">&quot;col_own_time&quot;</span>: <span class="hljs-string">&quot;आपका समय&quot;</span>,
+        <span class="hljs-string">&quot;col_partner_time&quot;</span>: <span class="hljs-string">&quot;साझेदार का समय&quot;</span>,
+        <span class="hljs-string">&quot;proposal_group&quot;</span>: <span class="hljs-string">&quot;प्रस्ताव संदेश&quot;</span>,
+        <span class="hljs-string">&quot;partner_label&quot;</span>: <span class="hljs-string">&quot;साझेदार&quot;</span>,
+        <span class="hljs-string">&quot;language_label&quot;</span>: <span class="hljs-string">&quot;भाषा&quot;</span>,
+        <span class="hljs-string">&quot;copy_button&quot;</span>: <span class="hljs-string">&quot;कॉपी करें&quot;</span>,
+        <span class="hljs-string">&quot;copied&quot;</span>: <span class="hljs-string">&quot;कॉपी हो गया&quot;</span>,
+        <span class="hljs-string">&quot;dlg_add&quot;</span>: <span class="hljs-string">&quot;साझेदार जोड़ें&quot;</span>,
+        <span class="hljs-string">&quot;dlg_edit&quot;</span>: <span class="hljs-string">&quot;साझेदार बदलें&quot;</span>,
+        <span class="hljs-string">&quot;f_name&quot;</span>: <span class="hljs-string">&quot;नाम&quot;</span>,
+        <span class="hljs-string">&quot;f_country&quot;</span>: <span class="hljs-string">&quot;देश&quot;</span>,
+        <span class="hljs-string">&quot;f_city&quot;</span>: <span class="hljs-string">&quot;शहर&quot;</span>,
+        <span class="hljs-string">&quot;f_zone&quot;</span>: <span class="hljs-string">&quot;समय क्षेत्र&quot;</span>,
+        <span class="hljs-string">&quot;f_lang&quot;</span>: <span class="hljs-string">&quot;प्रस्ताव की भाषा&quot;</span>,
+        <span class="hljs-string">&quot;auto&quot;</span>: <span class="hljs-string">&quot;स्वतः&quot;</span>,
+        <span class="hljs-string">&quot;delete_confirm&quot;</span>: <span class="hljs-string">&quot;क्या यह साझेदार हटाएँ?&quot;</span>,
+        <span class="hljs-string">&quot;no_partners&quot;</span>: <span class="hljs-string">&quot;अभी कोई साझेदार दर्ज नहीं है। जाँच शुरू करने के लिए एक जोड़ें।&quot;</span>,
+        <span class="hljs-string">&quot;select_partner&quot;</span>: <span class="hljs-string">&quot;एक साझेदार चुनें&quot;</span>,
+        <span class="hljs-string">&quot;save&quot;</span>: <span class="hljs-string">&quot;सहेजें&quot;</span>,
+        <span class="hljs-string">&quot;cancel&quot;</span>: <span class="hljs-string">&quot;रद्द करें&quot;</span>,
+        <span class="hljs-string">&quot;use_slot&quot;</span>: <span class="hljs-string">&quot;इस समय को प्रस्ताव में उपयोग करें&quot;</span>,
+        <span class="hljs-string">&quot;own_label&quot;</span>: <span class="hljs-string">&quot;आप&quot;</span>,
+    },
     <span class="hljs-string">&quot;id&quot;</span>: {
         <span class="hljs-string">&quot;own_group&quot;</span>: <span class="hljs-string">&quot;Lokasi Anda&quot;</span>, <span class="hljs-string">&quot;own_zone&quot;</span>: <span class="hljs-string">&quot;Zona waktu Anda&quot;</span>,
         <span class="hljs-string">&quot;own_country&quot;</span>: <span class="hljs-string">&quot;Negara Anda&quot;</span>, <span class="hljs-string">&quot;work_hours&quot;</span>: <span class="hljs-string">&quot;Jam kerja&quot;</span>,
@@ -2616,6 +2728,7 @@ PROPOSALS = {
            <span class="hljs-string">&quot;- 我方时间：{own_time}（{own_city}）\n\n&quot;</span>
            <span class="hljs-string">&quot;如该时间合适，请告知。\n&quot;</span>
            <span class="hljs-string">&quot;非常感谢。&quot;</span>),
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: (<span class="hljs-string">&quot;{name} 團隊，您好：\n\n我想提議以下會議時間：\n\n- 貴方時間：{partner_time}（{partner_city}）\n- 我方時間：{own_time}（{own_city}）\n\n如該時間合適，請告知。\n非常感謝。&quot;</span>),
     <span class="hljs-string">&quot;fr&quot;</span>: (<span class="hljs-string">&quot;Bonjour à l&#x27;équipe de {name},\n\n&quot;</span>
            <span class="hljs-string">&quot;Je vous propose l&#x27;horaire suivant pour notre réunion :\n\n&quot;</span>
            <span class="hljs-string">&quot;- Votre heure : {partner_time} ({partner_city})\n&quot;</span>
@@ -2658,6 +2771,7 @@ PROPOSALS = {
            <span class="hljs-string">&quot;- وقتي: {own_time} ({own_city})\n\n&quot;</span>
            <span class="hljs-string">&quot;يرجى إعلامي إذا كان هذا الموعد مناسبًا لكم.\n&quot;</span>
            <span class="hljs-string">&quot;شكرًا جزيلًا.&quot;</span>),
+    <span class="hljs-string">&quot;hi&quot;</span>: (<span class="hljs-string">&quot;{name} टीम के लिए,\n\nहमारी बैठक के लिए निम्नलिखित समय प्रस्तावित है:\n\n- आपका समय: {partner_time} ({partner_city})\n- मेरा समय: {own_time} ({own_city})\n\nकृपया बताएँ कि क्या यह समय आपके लिए उपयुक्त है।\nबहुत धन्यवाद।&quot;</span>),
     <span class="hljs-string">&quot;id&quot;</span>: (<span class="hljs-string">&quot;Tim {name} yang terhormat,\n\n&quot;</span>
            <span class="hljs-string">&quot;Saya ingin mengusulkan waktu berikut untuk pertemuan kita:\n\n&quot;</span>
            <span class="hljs-string">&quot;- Waktu Anda: {partner_time} ({partner_city})\n&quot;</span>
@@ -2695,6 +2809,11 @@ _EXTRA = {
     <span class="hljs-string">&quot;zh&quot;</span>: {<span class="hljs-string">&quot;time_gap&quot;</span>: <span class="hljs-string">&quot;注意：该时间不存在（夏令时向前跳过的时段）。请选择其他时间。&quot;</span>,
            <span class="hljs-string">&quot;time_ambiguous&quot;</span>: <span class="hljs-string">&quot;注意：该时间会出现两次（夏令时结束时的重叠时段）。&quot;</span>,
            <span class="hljs-string">&quot;invalid_zone&quot;</span>: <span class="hljs-string">&quot;时区名称无效。&quot;</span>},
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: {
+        <span class="hljs-string">&quot;time_gap&quot;</span>: <span class="hljs-string">&quot;注意：該時間不存在（夏令時向前跳過的時段）。請選擇其他時間。&quot;</span>,
+        <span class="hljs-string">&quot;time_ambiguous&quot;</span>: <span class="hljs-string">&quot;注意：該時間會出現兩次（夏令時結束時的重疊時段）。&quot;</span>,
+        <span class="hljs-string">&quot;invalid_zone&quot;</span>: <span class="hljs-string">&quot;時區名稱無效。&quot;</span>,
+    },
     <span class="hljs-string">&quot;fr&quot;</span>: {<span class="hljs-string">&quot;time_gap&quot;</span>: <span class="hljs-string">&quot;Remarque : cette heure n&#x27;existe pas (saut de l&#x27;heure d&#x27;été). Choisissez une autre heure.&quot;</span>,
            <span class="hljs-string">&quot;time_ambiguous&quot;</span>: <span class="hljs-string">&quot;Remarque : cette heure se produit deux fois (chevauchement à la fin de l&#x27;heure d&#x27;été).&quot;</span>,
            <span class="hljs-string">&quot;invalid_zone&quot;</span>: <span class="hljs-string">&quot;Ce nom de fuseau horaire n&#x27;est pas valide.&quot;</span>},
@@ -2716,6 +2835,11 @@ _EXTRA = {
     <span class="hljs-string">&quot;ar&quot;</span>: {<span class="hljs-string">&quot;time_gap&quot;</span>: <span class="hljs-string">&quot;ملاحظة: هذا الوقت غير موجود (فجوة الانتقال إلى التوقيت الصيفي). يرجى اختيار وقت آخر.&quot;</span>,
            <span class="hljs-string">&quot;time_ambiguous&quot;</span>: <span class="hljs-string">&quot;ملاحظة: هذا الوقت يحدث مرتين (تداخل نهاية التوقيت الصيفي).&quot;</span>,
            <span class="hljs-string">&quot;invalid_zone&quot;</span>: <span class="hljs-string">&quot;اسم المنطقة الزمنية غير صالح.&quot;</span>},
+    <span class="hljs-string">&quot;hi&quot;</span>: {
+        <span class="hljs-string">&quot;time_gap&quot;</span>: <span class="hljs-string">&quot;नोट: वह समय मौजूद नहीं है (डेलाइट सेविंग आगे बढ़ने का अंतराल)। कृपया कोई दूसरा समय चुनें।&quot;</span>,
+        <span class="hljs-string">&quot;time_ambiguous&quot;</span>: <span class="hljs-string">&quot;नोट: वह समय दो बार आता है (डेलाइट सेविंग समाप्ति का ओवरलैप)।&quot;</span>,
+        <span class="hljs-string">&quot;invalid_zone&quot;</span>: <span class="hljs-string">&quot;वह समय क्षेत्र नाम मान्य नहीं है।&quot;</span>,
+    },
     <span class="hljs-string">&quot;id&quot;</span>: {<span class="hljs-string">&quot;time_gap&quot;</span>: <span class="hljs-string">&quot;Catatan: waktu itu tidak ada (lompatan waktu musim panas). Silakan pilih waktu lain.&quot;</span>,
            <span class="hljs-string">&quot;time_ambiguous&quot;</span>: <span class="hljs-string">&quot;Catatan: waktu itu terjadi dua kali (tumpang tindih akhir waktu musim panas).&quot;</span>,
            <span class="hljs-string">&quot;invalid_zone&quot;</span>: <span class="hljs-string">&quot;Nama zona waktu tidak valid.&quot;</span>},
@@ -2740,6 +2864,11 @@ _EXTRA_THEME = {
            <span class="hljs-string">&quot;theme_dark&quot;</span>: <span class="hljs-string">&quot;Oscuro&quot;</span>, <span class="hljs-string">&quot;theme_light&quot;</span>: <span class="hljs-string">&quot;Claro&quot;</span>},
     <span class="hljs-string">&quot;zh&quot;</span>: {<span class="hljs-string">&quot;theme_button&quot;</span>: <span class="hljs-string">&quot;切换显示主题（深色/浅色）&quot;</span>,
            <span class="hljs-string">&quot;theme_dark&quot;</span>: <span class="hljs-string">&quot;深色&quot;</span>, <span class="hljs-string">&quot;theme_light&quot;</span>: <span class="hljs-string">&quot;浅色&quot;</span>},
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: {
+        <span class="hljs-string">&quot;theme_button&quot;</span>: <span class="hljs-string">&quot;切換顯示主題（深色/淺色）&quot;</span>,
+        <span class="hljs-string">&quot;theme_dark&quot;</span>: <span class="hljs-string">&quot;深色&quot;</span>,
+        <span class="hljs-string">&quot;theme_light&quot;</span>: <span class="hljs-string">&quot;淺色&quot;</span>,
+    },
     <span class="hljs-string">&quot;fr&quot;</span>: {<span class="hljs-string">&quot;theme_button&quot;</span>: <span class="hljs-string">&quot;Changer le thème d&#x27;affichage (sombre / clair)&quot;</span>,
            <span class="hljs-string">&quot;theme_dark&quot;</span>: <span class="hljs-string">&quot;Sombre&quot;</span>, <span class="hljs-string">&quot;theme_light&quot;</span>: <span class="hljs-string">&quot;Clair&quot;</span>},
     <span class="hljs-string">&quot;de&quot;</span>: {<span class="hljs-string">&quot;theme_button&quot;</span>: <span class="hljs-string">&quot;Anzeigethema wechseln (dunkel / hell)&quot;</span>,
@@ -2754,6 +2883,11 @@ _EXTRA_THEME = {
            <span class="hljs-string">&quot;theme_dark&quot;</span>: <span class="hljs-string">&quot;Koyu&quot;</span>, <span class="hljs-string">&quot;theme_light&quot;</span>: <span class="hljs-string">&quot;Açık&quot;</span>},
     <span class="hljs-string">&quot;ar&quot;</span>: {<span class="hljs-string">&quot;theme_button&quot;</span>: <span class="hljs-string">&quot;تبديل سمة العرض (داكنة / فاتحة)&quot;</span>,
            <span class="hljs-string">&quot;theme_dark&quot;</span>: <span class="hljs-string">&quot;داكنة&quot;</span>, <span class="hljs-string">&quot;theme_light&quot;</span>: <span class="hljs-string">&quot;فاتحة&quot;</span>},
+    <span class="hljs-string">&quot;hi&quot;</span>: {
+        <span class="hljs-string">&quot;theme_button&quot;</span>: <span class="hljs-string">&quot;प्रदर्शन थीम बदलें (डार्क / लाइट)&quot;</span>,
+        <span class="hljs-string">&quot;theme_dark&quot;</span>: <span class="hljs-string">&quot;डार्क&quot;</span>,
+        <span class="hljs-string">&quot;theme_light&quot;</span>: <span class="hljs-string">&quot;लाइट&quot;</span>,
+    },
     <span class="hljs-string">&quot;id&quot;</span>: {<span class="hljs-string">&quot;theme_button&quot;</span>: <span class="hljs-string">&quot;Ganti tema tampilan (gelap / terang)&quot;</span>,
            <span class="hljs-string">&quot;theme_dark&quot;</span>: <span class="hljs-string">&quot;Gelap&quot;</span>, <span class="hljs-string">&quot;theme_light&quot;</span>: <span class="hljs-string">&quot;Terang&quot;</span>},
     <span class="hljs-string">&quot;ko&quot;</span>: {<span class="hljs-string">&quot;theme_button&quot;</span>: <span class="hljs-string">&quot;화면 테마 전환(다크/라이트)&quot;</span>,
@@ -2769,8 +2903,9 @@ _EXTRA_THEME = {
 
 BABEL_LOCALES = {
     <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;ja_JP&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;en_US&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh&quot;</span>: <span class="hljs-string">&quot;zh_Hans_CN&quot;</span>,
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: <span class="hljs-string">&quot;zh_Hant_TW&quot;</span>,
     <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>: <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>: <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>: <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;it&quot;</span>,
-    <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;ko&quot;</span>,
+    <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>: <span class="hljs-string">&quot;hi_IN&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;ko&quot;</span>,
 }
 
 <span class="hljs-keyword">try</span>:
