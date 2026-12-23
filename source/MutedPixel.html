@@ -136,7 +136,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-assets-icon-png">assets/icon.png</a><span class="sz">35.1 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-detect-py">detect.py</a><span class="sz">15.4 KB</span></li>
 <li><a href="#file-effects-py">effects.py</a><span class="sz">3.8 KB</span></li>
-<li><a href="#file-fonts-py">fonts.py</a><span class="sz">3.1 KB</span></li>
+<li><a href="#file-fonts-py">fonts.py</a><span class="sz">3.3 KB</span></li>
 <li><a href="#file-fonts-FONTS-txt">fonts/FONTS.txt</a><span class="sz">889 B</span></li>
 <li><a href="#file-fonts-Inter-Bold-ttf">fonts/Inter-Bold.ttf</a><span class="sz">410.6 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-fonts-Inter-Medium-ttf">fonts/Inter-Medium.ttf</a><span class="sz">407.5 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
@@ -147,9 +147,9 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-fonts-NotoSansJP-Regular-otf">fonts/NotoSansJP-Regular.otf</a><span class="sz">4.3 MB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-fonts-OFL-Inter-txt">fonts/OFL-Inter.txt</a><span class="sz">4.3 KB</span></li>
 <li><a href="#file-fonts-OFL-NotoSansJP-txt">fonts/OFL-NotoSansJP.txt</a><span class="sz">4.2 KB</span></li>
-<li><a href="#file-i18n-py">i18n.py</a><span class="sz">53.0 KB</span></li>
+<li><a href="#file-i18n-py">i18n.py</a><span class="sz">63.4 KB</span></li>
 <li><a href="#file-MakeApp-Mac-command">MakeApp-Mac.command</a><span class="sz">3.2 KB</span></li>
-<li><a href="#file-ocr-py">ocr.py</a><span class="sz">8.7 KB</span></li>
+<li><a href="#file-ocr-py">ocr.py</a><span class="sz">8.8 KB</span></li>
 <li><a href="#file-README-SOURCE-txt">README-SOURCE.txt</a><span class="sz">1.1 KB</span></li>
 <li><a href="#file-README-txt">README.txt</a><span class="sz">8.7 KB</span></li>
 <li><a href="#file-requirements-txt">requirements.txt</a><span class="sz">26 B</span></li>
@@ -1561,7 +1561,7 @@ VERSION = <span class="hljs-string">&quot;1.0.0&quot;</span>
 </section>
 <section class="filesec" id="file-detect-py">
 <h2>detect.py</h2>
-<div class="fmeta" data-lines="397" data-size="15.4 KB">397 行 ／ 15.4 KB</div>
+<div class="fmeta" data-lines="398" data-size="15.4 KB">398 行 ／ 15.4 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
 <span class="hljs-string">&quot;&quot;&quot;Deterministic detection engine for sensitive candidates in OCR words.
 
@@ -1621,7 +1621,7 @@ CATEGORIES = [<span class="hljs-string">&quot;email&quot;</span>, <span class="h
 
 
 <span class="hljs-comment"># ---------------------------------------------------------------------------</span>
-<span class="hljs-comment"># Password label set (13 languages). Stored in raw form and normalised</span>
+<span class="hljs-comment"># Password label set (15 languages). Stored in raw form and normalised</span>
 <span class="hljs-comment"># on comparison so fullwidth / case variants still match exactly.</span>
 <span class="hljs-comment"># ---------------------------------------------------------------------------</span>
 _PASSWORD_LABELS_RAW = [
@@ -1640,6 +1640,7 @@ _PASSWORD_LABELS_RAW = [
     <span class="hljs-string">&quot;şifre&quot;</span>,
     <span class="hljs-string">&quot;sifre&quot;</span>,
     <span class="hljs-string">&quot;كلمة المرور&quot;</span>,
+    <span class="hljs-string">&quot;पासवर्ड&quot;</span>,
     <span class="hljs-string">&quot;kata sandi&quot;</span>,
     <span class="hljs-string">&quot;비밀번호&quot;</span>,
 ]
@@ -2076,7 +2077,7 @@ PIXELATE_FIXED_BLOCK = <span class="hljs-number">2</span> + PIXELATE_FIXED_STREN
 </section>
 <section class="filesec" id="file-fonts-py">
 <h2>fonts.py</h2>
-<div class="fmeta" data-lines="93" data-size="3.1 KB">93 行 ／ 3.1 KB</div>
+<div class="fmeta" data-lines="97" data-size="3.3 KB">97 行 ／ 3.3 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
 <span class="hljs-string">&quot;&quot;&quot;Bundled fonts: Inter (Latin / digits) + Noto Sans JP (Japanese).
 
@@ -2117,6 +2118,10 @@ STACKS = {
            <span class="hljs-string">&quot;Noto Sans CJK JP&quot;</span>],
     <span class="hljs-string">&quot;zh&quot;</span>: [_INTER, _NOTO_JP, <span class="hljs-string">&quot;Microsoft YaHei UI&quot;</span>, <span class="hljs-string">&quot;PingFang SC&quot;</span>,
            <span class="hljs-string">&quot;Noto Sans CJK SC&quot;</span>],
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: [_INTER, _NOTO_JP, <span class="hljs-string">&quot;Microsoft JhengHei UI&quot;</span>, <span class="hljs-string">&quot;PingFang TC&quot;</span>,
+              <span class="hljs-string">&quot;Noto Sans CJK TC&quot;</span>],
+    <span class="hljs-string">&quot;hi&quot;</span>: [_INTER, <span class="hljs-string">&quot;Noto Sans Devanagari&quot;</span>, <span class="hljs-string">&quot;Mangal&quot;</span>, <span class="hljs-string">&quot;Segoe UI&quot;</span>,
+           <span class="hljs-string">&quot;Noto Sans CJK JP&quot;</span>],
     <span class="hljs-string">&quot;ko&quot;</span>: [_INTER, _NOTO_JP, <span class="hljs-string">&quot;Malgun Gothic&quot;</span>, <span class="hljs-string">&quot;Apple SD Gothic Neo&quot;</span>,
            <span class="hljs-string">&quot;Noto Sans CJK KR&quot;</span>],
     <span class="hljs-string">&quot;ar&quot;</span>: [_INTER, <span class="hljs-string">&quot;Noto Naskh Arabic&quot;</span>, <span class="hljs-string">&quot;Amiri&quot;</span>, <span class="hljs-string">&quot;Segoe UI&quot;</span>, <span class="hljs-string">&quot;Tahoma&quot;</span>],
@@ -2430,22 +2435,22 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </section>
 <section class="filesec" id="file-i18n-py">
 <h2>i18n.py</h2>
-<div class="fmeta" data-lines="562" data-size="53.0 KB">562 行 ／ 53.0 KB</div>
+<div class="fmeta" data-lines="708" data-size="63.4 KB">708 行 ／ 63.4 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
-<span class="hljs-string">&quot;&quot;&quot;i18n for RedactShot - 13 languages.
+<span class="hljs-string">&quot;&quot;&quot;i18n for MutedPixel - 15 languages.
 
 Structure: STRINGS[lang][key] -&gt; str
 Helpers: LANG_ORDER, LANG_NAMES, RTL_LANGS, is_rtl(lang), tr(lang, key, **kw)
 The app display name is NOT stored here; use appinfo.display_name(lang).
-Language codes: ja, en, es, zh, fr, de, pt, ru, it, tr, ar, id, ko
-(zh = Simplified Chinese)
+Language codes: ja, en, es, zh, zh_TW, fr, de, pt, ru, it, tr, ar, hi, id, ko
+(zh = Simplified Chinese, zh_TW = Traditional Chinese)
 &quot;&quot;&quot;</span>
 
-LANG_ORDER = [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
+LANG_ORDER = [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
 LANG_NAMES = {
-    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;日本語&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;English&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;Español&quot;</span>, <span class="hljs-string">&quot;zh&quot;</span>: <span class="hljs-string">&quot;简体中文&quot;</span>,
+    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;日本語&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;English&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;Español&quot;</span>, <span class="hljs-string">&quot;zh&quot;</span>: <span class="hljs-string">&quot;简体中文&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>: <span class="hljs-string">&quot;繁體中文&quot;</span>,
     <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;Français&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>: <span class="hljs-string">&quot;Deutsch&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>: <span class="hljs-string">&quot;Português&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>: <span class="hljs-string">&quot;Русский&quot;</span>,
-    <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;Italiano&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;Türkçe&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;العربية&quot;</span>,
+    <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;Italiano&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;Türkçe&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;العربية&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>: <span class="hljs-string">&quot;हिन्दी&quot;</span>,
     <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;한국어&quot;</span>,
 }
 RTL_LANGS = {<span class="hljs-string">&quot;ar&quot;</span>}
@@ -2661,6 +2666,78 @@ ZH = {
     <span class="hljs-string">&quot;default_effect&quot;</span>: <span class="hljs-string">&quot;默认效果&quot;</span>, <span class="hljs-string">&quot;initial_categories&quot;</span>: <span class="hljs-string">&quot;初始启用的类别&quot;</span>, <span class="hljs-string">&quot;load_error&quot;</span>: <span class="hljs-string">&quot;无法加载：{error}&quot;</span>,
     <span class="hljs-string">&quot;clipboard_no_image&quot;</span>: <span class="hljs-string">&quot;剪贴板中没有图片&quot;</span>, <span class="hljs-string">&quot;delete_hint&quot;</span>: <span class="hljs-string">&quot;按 Delete 删除所选区域&quot;</span>,
     <span class="hljs-string">&quot;candidate_count&quot;</span>: <span class="hljs-string">&quot;{count} 个候选项&quot;</span>, <span class="hljs-string">&quot;settings_title&quot;</span>: <span class="hljs-string">&quot;设置&quot;</span>, <span class="hljs-string">&quot;manual_region_text&quot;</span>: <span class="hljs-string">&quot;（手动区域）&quot;</span>,
+}
+
+ZH_TW = {
+    <span class="hljs-string">&quot;open_image&quot;</span>: <span class="hljs-string">&quot;開啟圖片&quot;</span>,
+    <span class="hljs-string">&quot;paste_image&quot;</span>: <span class="hljs-string">&quot;貼上&quot;</span>,
+    <span class="hljs-string">&quot;add_region&quot;</span>: <span class="hljs-string">&quot;新增區域&quot;</span>,
+    <span class="hljs-string">&quot;export&quot;</span>: <span class="hljs-string">&quot;匯出&quot;</span>,
+    <span class="hljs-string">&quot;copy_clipboard&quot;</span>: <span class="hljs-string">&quot;複製到剪貼簿&quot;</span>,
+    <span class="hljs-string">&quot;settings&quot;</span>: <span class="hljs-string">&quot;設定&quot;</span>,
+    <span class="hljs-string">&quot;effect&quot;</span>: <span class="hljs-string">&quot;效果&quot;</span>,
+    <span class="hljs-string">&quot;effect_pixelate&quot;</span>: <span class="hljs-string">&quot;馬賽克&quot;</span>,
+    <span class="hljs-string">&quot;effect_blur&quot;</span>: <span class="hljs-string">&quot;模糊&quot;</span>,
+    <span class="hljs-string">&quot;effect_blackout&quot;</span>: <span class="hljs-string">&quot;塗黑&quot;</span>,
+    <span class="hljs-string">&quot;strength_fixed_note&quot;</span>: <span class="hljs-string">&quot;為安全起見，效果強度已固定為無法辨讀的等級，無法更改。&quot;</span>,
+    <span class="hljs-string">&quot;candidates&quot;</span>: <span class="hljs-string">&quot;候選項&quot;</span>,
+    <span class="hljs-string">&quot;category&quot;</span>: <span class="hljs-string">&quot;類別&quot;</span>,
+    <span class="hljs-string">&quot;detected_text&quot;</span>: <span class="hljs-string">&quot;檢測到的文字&quot;</span>,
+    <span class="hljs-string">&quot;reason&quot;</span>: <span class="hljs-string">&quot;依據&quot;</span>,
+    <span class="hljs-string">&quot;select_all_cat&quot;</span>: <span class="hljs-string">&quot;切換此類別的全部項&quot;</span>,
+    <span class="hljs-string">&quot;final_preview&quot;</span>: <span class="hljs-string">&quot;最終預覽&quot;</span>,
+    <span class="hljs-string">&quot;confirm_export&quot;</span>: <span class="hljs-string">&quot;確認並儲存&quot;</span>,
+    <span class="hljs-string">&quot;save_as&quot;</span>: <span class="hljs-string">&quot;另存為&quot;</span>,
+    <span class="hljs-string">&quot;overwrite_blocked&quot;</span>: <span class="hljs-string">&quot;不能覆蓋儲存到原圖相同位置。為保護原圖，請選擇其他名稱或資料夾。&quot;</span>,
+    <span class="hljs-string">&quot;ocr_unavailable&quot;</span>: <span class="hljs-string">&quot;未找到 OCR 用的 Tesseract，無法自動檢測。您仍可手動新增區域進行遮蓋。Mac 請使用 Homebrew 執行 &#x27;brew install tesseract&#x27;。Windows 請安裝 Tesseract OCR 並加入 PATH，或將其放在應用旁邊。&quot;</span>,
+    <span class="hljs-string">&quot;custom_terms&quot;</span>: <span class="hljs-string">&quot;機密用語（自定義用語）&quot;</span>,
+    <span class="hljs-string">&quot;add_term&quot;</span>: <span class="hljs-string">&quot;新增用語&quot;</span>,
+    <span class="hljs-string">&quot;remove_term&quot;</span>: <span class="hljs-string">&quot;刪除用語&quot;</span>,
+    <span class="hljs-string">&quot;default_settings&quot;</span>: <span class="hljs-string">&quot;預設設定&quot;</span>,
+    <span class="hljs-string">&quot;cat_email&quot;</span>: <span class="hljs-string">&quot;電子郵箱&quot;</span>,
+    <span class="hljs-string">&quot;cat_phone&quot;</span>: <span class="hljs-string">&quot;電話號碼&quot;</span>,
+    <span class="hljs-string">&quot;cat_card&quot;</span>: <span class="hljs-string">&quot;銀行卡號&quot;</span>,
+    <span class="hljs-string">&quot;cat_money&quot;</span>: <span class="hljs-string">&quot;金額&quot;</span>,
+    <span class="hljs-string">&quot;cat_password&quot;</span>: <span class="hljs-string">&quot;密碼類（推測）&quot;</span>,
+    <span class="hljs-string">&quot;cat_masked&quot;</span>: <span class="hljs-string">&quot;掩碼字元&quot;</span>,
+    <span class="hljs-string">&quot;cat_custom&quot;</span>: <span class="hljs-string">&quot;自定義用語&quot;</span>,
+    <span class="hljs-string">&quot;cat_manual&quot;</span>: <span class="hljs-string">&quot;手動區域&quot;</span>,
+    <span class="hljs-string">&quot;reason_email_pattern&quot;</span>: <span class="hljs-string">&quot;符合電子郵箱格式&quot;</span>,
+    <span class="hljs-string">&quot;reason_phone_pattern&quot;</span>: <span class="hljs-string">&quot;符合電話號碼格式&quot;</span>,
+    <span class="hljs-string">&quot;reason_card_luhn_pass&quot;</span>: <span class="hljs-string">&quot;符合卡號格式且透過 Luhn 校驗（{digits}位）&quot;</span>,
+    <span class="hljs-string">&quot;reason_card_luhn_fail&quot;</span>: <span class="hljs-string">&quot;看似卡號但未透過 Luhn 校驗（{digits}位）&quot;</span>,
+    <span class="hljs-string">&quot;reason_money_pattern&quot;</span>: <span class="hljs-string">&quot;符合金額格式&quot;</span>,
+    <span class="hljs-string">&quot;reason_mask_chars&quot;</span>: <span class="hljs-string">&quot;連續的掩碼字元（如 ● 或 *）&quot;</span>,
+    <span class="hljs-string">&quot;reason_password_estimate&quot;</span>: <span class="hljs-string">&quot;因靠近密碼輸入框而推測（候選項）&quot;</span>,
+    <span class="hljs-string">&quot;reason_custom_term&quot;</span>: <span class="hljs-string">&quot;與已登記的機密用語一致&quot;</span>,
+    <span class="hljs-string">&quot;reason_manual&quot;</span>: <span class="hljs-string">&quot;手動新增的區域&quot;</span>,
+    <span class="hljs-string">&quot;no_image&quot;</span>: <span class="hljs-string">&quot;尚未載入圖片&quot;</span>,
+    <span class="hljs-string">&quot;drop_hint&quot;</span>: <span class="hljs-string">&quot;將圖片拖放到此處（PNG / JPG / BMP / WebP）&quot;</span>,
+    <span class="hljs-string">&quot;preview_check_message&quot;</span>: <span class="hljs-string">&quot;匯出前請仔細確認：是否有敏感內容未遮蓋？是否有效果太弱仍可辨認？確認無誤後請點選“確認並儲存”。&quot;</span>,
+    <span class="hljs-string">&quot;saved&quot;</span>: <span class="hljs-string">&quot;已儲存&quot;</span>,
+    <span class="hljs-string">&quot;language&quot;</span>: <span class="hljs-string">&quot;語言&quot;</span>,
+    <span class="hljs-string">&quot;subtitle&quot;</span>: <span class="hljs-string">&quot;分享截圖前，先隱藏其中的隱私資訊&quot;</span>,
+    <span class="hljs-string">&quot;open_title&quot;</span>: <span class="hljs-string">&quot;選擇圖片&quot;</span>,
+    <span class="hljs-string">&quot;open_filter&quot;</span>: <span class="hljs-string">&quot;圖片 (*.png *.jpg *.jpeg *.bmp *.webp)&quot;</span>,
+    <span class="hljs-string">&quot;save_title&quot;</span>: <span class="hljs-string">&quot;儲存處理後的圖片&quot;</span>,
+    <span class="hljs-string">&quot;cancel&quot;</span>: <span class="hljs-string">&quot;取消&quot;</span>,
+    <span class="hljs-string">&quot;close&quot;</span>: <span class="hljs-string">&quot;關閉&quot;</span>,
+    <span class="hljs-string">&quot;ok&quot;</span>: <span class="hljs-string">&quot;OK&quot;</span>,
+    <span class="hljs-string">&quot;status_ready&quot;</span>: <span class="hljs-string">&quot;開啟圖片、貼上圖片，或將其拖放到此處&quot;</span>,
+    <span class="hljs-string">&quot;status_loaded&quot;</span>: <span class="hljs-string">&quot;已載入“{name}”（{count} 個候選項）&quot;</span>,
+    <span class="hljs-string">&quot;copied&quot;</span>: <span class="hljs-string">&quot;已複製到剪貼簿&quot;</span>,
+    <span class="hljs-string">&quot;no_candidates&quot;</span>: <span class="hljs-string">&quot;暫無候選項&quot;</span>,
+    <span class="hljs-string">&quot;password_note&quot;</span>: <span class="hljs-string">&quot;候選項（推測）&quot;</span>,
+    <span class="hljs-string">&quot;add_region_on&quot;</span>: <span class="hljs-string">&quot;新增區域：在圖片上拖動&quot;</span>,
+    <span class="hljs-string">&quot;term_placeholder&quot;</span>: <span class="hljs-string">&quot;輸入要隱藏的用語&quot;</span>,
+    <span class="hljs-string">&quot;default_effect&quot;</span>: <span class="hljs-string">&quot;預設效果&quot;</span>,
+    <span class="hljs-string">&quot;initial_categories&quot;</span>: <span class="hljs-string">&quot;初始啟用的類別&quot;</span>,
+    <span class="hljs-string">&quot;load_error&quot;</span>: <span class="hljs-string">&quot;無法載入：{error}&quot;</span>,
+    <span class="hljs-string">&quot;clipboard_no_image&quot;</span>: <span class="hljs-string">&quot;剪貼簿中沒有圖片&quot;</span>,
+    <span class="hljs-string">&quot;delete_hint&quot;</span>: <span class="hljs-string">&quot;按 Delete 刪除所選區域&quot;</span>,
+    <span class="hljs-string">&quot;candidate_count&quot;</span>: <span class="hljs-string">&quot;{count} 個候選項&quot;</span>,
+    <span class="hljs-string">&quot;settings_title&quot;</span>: <span class="hljs-string">&quot;設定&quot;</span>,
+    <span class="hljs-string">&quot;manual_region_text&quot;</span>: <span class="hljs-string">&quot;（手動區域）&quot;</span>
 }
 
 FR = {
@@ -2889,6 +2966,78 @@ AR = {
     <span class="hljs-string">&quot;candidate_count&quot;</span>: <span class="hljs-string">&quot;{count} مرشحًا&quot;</span>, <span class="hljs-string">&quot;settings_title&quot;</span>: <span class="hljs-string">&quot;الإعدادات&quot;</span>, <span class="hljs-string">&quot;manual_region_text&quot;</span>: <span class="hljs-string">&quot;(منطقة يدوية)&quot;</span>,
 }
 
+HI = {
+    <span class="hljs-string">&quot;open_image&quot;</span>: <span class="hljs-string">&quot;छवि खोलें&quot;</span>,
+    <span class="hljs-string">&quot;paste_image&quot;</span>: <span class="hljs-string">&quot;चिपकाएँ&quot;</span>,
+    <span class="hljs-string">&quot;add_region&quot;</span>: <span class="hljs-string">&quot;क्षेत्र जोड़ें&quot;</span>,
+    <span class="hljs-string">&quot;export&quot;</span>: <span class="hljs-string">&quot;निर्यात करें&quot;</span>,
+    <span class="hljs-string">&quot;copy_clipboard&quot;</span>: <span class="hljs-string">&quot;क्लिपबोर्ड पर कॉपी करें&quot;</span>,
+    <span class="hljs-string">&quot;settings&quot;</span>: <span class="hljs-string">&quot;सेटिंग्स&quot;</span>,
+    <span class="hljs-string">&quot;effect&quot;</span>: <span class="hljs-string">&quot;प्रभाव&quot;</span>,
+    <span class="hljs-string">&quot;effect_pixelate&quot;</span>: <span class="hljs-string">&quot;पिक्सेलेट (मोज़ेक)&quot;</span>,
+    <span class="hljs-string">&quot;effect_blur&quot;</span>: <span class="hljs-string">&quot;धुंधला करें&quot;</span>,
+    <span class="hljs-string">&quot;effect_blackout&quot;</span>: <span class="hljs-string">&quot;काला करें&quot;</span>,
+    <span class="hljs-string">&quot;strength_fixed_note&quot;</span>: <span class="hljs-string">&quot;सुरक्षा के लिए, प्रभाव की तीव्रता ऐसे स्तर पर निश्चित है जिसे वापस पढ़ा नहीं जा सकता और बदला नहीं जा सकता।&quot;</span>,
+    <span class="hljs-string">&quot;candidates&quot;</span>: <span class="hljs-string">&quot;उम्मीदवार&quot;</span>,
+    <span class="hljs-string">&quot;category&quot;</span>: <span class="hljs-string">&quot;श्रेणी&quot;</span>,
+    <span class="hljs-string">&quot;detected_text&quot;</span>: <span class="hljs-string">&quot;पहचाना गया पाठ&quot;</span>,
+    <span class="hljs-string">&quot;reason&quot;</span>: <span class="hljs-string">&quot;कारण&quot;</span>,
+    <span class="hljs-string">&quot;select_all_cat&quot;</span>: <span class="hljs-string">&quot;इस श्रेणी के सभी को चालू/बंद करें&quot;</span>,
+    <span class="hljs-string">&quot;final_preview&quot;</span>: <span class="hljs-string">&quot;अंतिम पूर्वावलोकन&quot;</span>,
+    <span class="hljs-string">&quot;confirm_export&quot;</span>: <span class="hljs-string">&quot;पुष्टि करके सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;save_as&quot;</span>: <span class="hljs-string">&quot;इस नाम से सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;overwrite_blocked&quot;</span>: <span class="hljs-string">&quot;मूल छवि के ऊपर सहेजा नहीं जा सकता। मूल छवि की सुरक्षा के लिए कोई अन्य नाम या फ़ोल्डर चुनें।&quot;</span>,
+    <span class="hljs-string">&quot;ocr_unavailable&quot;</span>: <span class="hljs-string">&quot;OCR के लिए Tesseract नहीं मिला, इसलिए स्वचालित पहचान उपलब्ध नहीं है। आप फिर भी छिपाने के लिए क्षेत्र मैन्युअल रूप से जोड़ सकते हैं। Mac पर Homebrew से &#x27;brew install tesseract&#x27; चलाएँ। Windows पर Tesseract OCR इंस्टॉल करके PATH में जोड़ें, या उसे ऐप के पास रखें।&quot;</span>,
+    <span class="hljs-string">&quot;custom_terms&quot;</span>: <span class="hljs-string">&quot;गोपनीय / कस्टम शब्द&quot;</span>,
+    <span class="hljs-string">&quot;add_term&quot;</span>: <span class="hljs-string">&quot;शब्द जोड़ें&quot;</span>,
+    <span class="hljs-string">&quot;remove_term&quot;</span>: <span class="hljs-string">&quot;शब्द हटाएँ&quot;</span>,
+    <span class="hljs-string">&quot;default_settings&quot;</span>: <span class="hljs-string">&quot;डिफ़ॉल्ट सेटिंग्स&quot;</span>,
+    <span class="hljs-string">&quot;cat_email&quot;</span>: <span class="hljs-string">&quot;ईमेल पता&quot;</span>,
+    <span class="hljs-string">&quot;cat_phone&quot;</span>: <span class="hljs-string">&quot;फ़ोन नंबर&quot;</span>,
+    <span class="hljs-string">&quot;cat_card&quot;</span>: <span class="hljs-string">&quot;कार्ड नंबर&quot;</span>,
+    <span class="hljs-string">&quot;cat_money&quot;</span>: <span class="hljs-string">&quot;राशि&quot;</span>,
+    <span class="hljs-string">&quot;cat_password&quot;</span>: <span class="hljs-string">&quot;पासवर्ड जैसा (अनुमानित)&quot;</span>,
+    <span class="hljs-string">&quot;cat_masked&quot;</span>: <span class="hljs-string">&quot;छिपाए गए वर्ण&quot;</span>,
+    <span class="hljs-string">&quot;cat_custom&quot;</span>: <span class="hljs-string">&quot;कस्टम शब्द&quot;</span>,
+    <span class="hljs-string">&quot;cat_manual&quot;</span>: <span class="hljs-string">&quot;मैन्युअल क्षेत्र&quot;</span>,
+    <span class="hljs-string">&quot;reason_email_pattern&quot;</span>: <span class="hljs-string">&quot;ईमेल पते के प्रारूप से मेल खाता है&quot;</span>,
+    <span class="hljs-string">&quot;reason_phone_pattern&quot;</span>: <span class="hljs-string">&quot;फ़ोन नंबर के प्रारूप से मेल खाता है&quot;</span>,
+    <span class="hljs-string">&quot;reason_card_luhn_pass&quot;</span>: <span class="hljs-string">&quot;कार्ड नंबर प्रारूप है और Luhn जाँच पास करता है ({digits} अंक)&quot;</span>,
+    <span class="hljs-string">&quot;reason_card_luhn_fail&quot;</span>: <span class="hljs-string">&quot;कार्ड नंबर जैसा लगता है लेकिन Luhn जाँच पास नहीं करता ({digits} अंक)&quot;</span>,
+    <span class="hljs-string">&quot;reason_money_pattern&quot;</span>: <span class="hljs-string">&quot;राशि के प्रारूप से मेल खाता है&quot;</span>,
+    <span class="hljs-string">&quot;reason_mask_chars&quot;</span>: <span class="hljs-string">&quot;छिपाने वाले वर्णों (जैसे ● या *) की शृंखला&quot;</span>,
+    <span class="hljs-string">&quot;reason_password_estimate&quot;</span>: <span class="hljs-string">&quot;पासवर्ड फ़ील्ड के पास होने के कारण अनुमानित (उम्मीदवार)&quot;</span>,
+    <span class="hljs-string">&quot;reason_custom_term&quot;</span>: <span class="hljs-string">&quot;पंजीकृत गोपनीय शब्द से मेल खाता है&quot;</span>,
+    <span class="hljs-string">&quot;reason_manual&quot;</span>: <span class="hljs-string">&quot;मैन्युअल रूप से जोड़ा गया क्षेत्र&quot;</span>,
+    <span class="hljs-string">&quot;no_image&quot;</span>: <span class="hljs-string">&quot;कोई छवि लोड नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;drop_hint&quot;</span>: <span class="hljs-string">&quot;छवि को यहाँ खींचकर छोड़ें (PNG / JPG / BMP / WebP)&quot;</span>,
+    <span class="hljs-string">&quot;preview_check_message&quot;</span>: <span class="hljs-string">&quot;निर्यात करने से पहले ध्यान से जाँचें। क्या कुछ संवेदनशील बिना छिपाए रह गया है? क्या कोई प्रभाव बहुत कमज़ोर है और फिर भी पढ़ा जा सकता है? यदि सब ठीक है, तो &#x27;पुष्टि करके सहेजें&#x27; दबाएँ।&quot;</span>,
+    <span class="hljs-string">&quot;saved&quot;</span>: <span class="hljs-string">&quot;सहेजा गया&quot;</span>,
+    <span class="hljs-string">&quot;language&quot;</span>: <span class="hljs-string">&quot;भाषा&quot;</span>,
+    <span class="hljs-string">&quot;subtitle&quot;</span>: <span class="hljs-string">&quot;स्क्रीनशॉट साझा करने से पहले उनमें निजी जानकारी छिपाएँ&quot;</span>,
+    <span class="hljs-string">&quot;open_title&quot;</span>: <span class="hljs-string">&quot;छवि चुनें&quot;</span>,
+    <span class="hljs-string">&quot;open_filter&quot;</span>: <span class="hljs-string">&quot;छवियाँ (*.png *.jpg *.jpeg *.bmp *.webp)&quot;</span>,
+    <span class="hljs-string">&quot;save_title&quot;</span>: <span class="hljs-string">&quot;छिपाई गई छवि सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;cancel&quot;</span>: <span class="hljs-string">&quot;रद्द करें&quot;</span>,
+    <span class="hljs-string">&quot;close&quot;</span>: <span class="hljs-string">&quot;बंद करें&quot;</span>,
+    <span class="hljs-string">&quot;ok&quot;</span>: <span class="hljs-string">&quot;OK&quot;</span>,
+    <span class="hljs-string">&quot;status_ready&quot;</span>: <span class="hljs-string">&quot;कोई छवि खोलें, चिपकाएँ, या यहाँ खींचकर छोड़ें&quot;</span>,
+    <span class="hljs-string">&quot;status_loaded&quot;</span>: <span class="hljs-string">&quot;&#x27;{name}&#x27; लोड हुआ ({count} उम्मीदवार)&quot;</span>,
+    <span class="hljs-string">&quot;copied&quot;</span>: <span class="hljs-string">&quot;क्लिपबोर्ड पर कॉपी किया गया&quot;</span>,
+    <span class="hljs-string">&quot;no_candidates&quot;</span>: <span class="hljs-string">&quot;अभी कोई उम्मीदवार नहीं&quot;</span>,
+    <span class="hljs-string">&quot;password_note&quot;</span>: <span class="hljs-string">&quot;उम्मीदवार (अनुमानित)&quot;</span>,
+    <span class="hljs-string">&quot;add_region_on&quot;</span>: <span class="hljs-string">&quot;क्षेत्र जोड़ें: छवि पर खींचें&quot;</span>,
+    <span class="hljs-string">&quot;term_placeholder&quot;</span>: <span class="hljs-string">&quot;छिपाने के लिए शब्द लिखें&quot;</span>,
+    <span class="hljs-string">&quot;default_effect&quot;</span>: <span class="hljs-string">&quot;डिफ़ॉल्ट प्रभाव&quot;</span>,
+    <span class="hljs-string">&quot;initial_categories&quot;</span>: <span class="hljs-string">&quot;शुरू में चालू श्रेणियाँ&quot;</span>,
+    <span class="hljs-string">&quot;load_error&quot;</span>: <span class="hljs-string">&quot;लोड नहीं हो सका: {error}&quot;</span>,
+    <span class="hljs-string">&quot;clipboard_no_image&quot;</span>: <span class="hljs-string">&quot;क्लिपबोर्ड में कोई छवि नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;delete_hint&quot;</span>: <span class="hljs-string">&quot;चुने गए क्षेत्र को हटाने के लिए Delete दबाएँ&quot;</span>,
+    <span class="hljs-string">&quot;candidate_count&quot;</span>: <span class="hljs-string">&quot;{count} उम्मीदवार&quot;</span>,
+    <span class="hljs-string">&quot;settings_title&quot;</span>: <span class="hljs-string">&quot;सेटिंग्स&quot;</span>,
+    <span class="hljs-string">&quot;manual_region_text&quot;</span>: <span class="hljs-string">&quot;(मैन्युअल क्षेत्र)&quot;</span>
+}
+
 ID = {
     <span class="hljs-string">&quot;open_image&quot;</span>: <span class="hljs-string">&quot;Buka gambar&quot;</span>, <span class="hljs-string">&quot;paste_image&quot;</span>: <span class="hljs-string">&quot;Tempel&quot;</span>, <span class="hljs-string">&quot;add_region&quot;</span>: <span class="hljs-string">&quot;Tambah area&quot;</span>, <span class="hljs-string">&quot;export&quot;</span>: <span class="hljs-string">&quot;Ekspor&quot;</span>,
     <span class="hljs-string">&quot;copy_clipboard&quot;</span>: <span class="hljs-string">&quot;Salin ke papan klip&quot;</span>, <span class="hljs-string">&quot;settings&quot;</span>: <span class="hljs-string">&quot;Pengaturan&quot;</span>, <span class="hljs-string">&quot;effect&quot;</span>: <span class="hljs-string">&quot;Efek&quot;</span>,
@@ -2954,8 +3103,8 @@ KO = {
 }
 
 STRINGS = {
-    <span class="hljs-string">&quot;ja&quot;</span>: JA, <span class="hljs-string">&quot;en&quot;</span>: EN, <span class="hljs-string">&quot;es&quot;</span>: ES, <span class="hljs-string">&quot;zh&quot;</span>: ZH, <span class="hljs-string">&quot;fr&quot;</span>: FR, <span class="hljs-string">&quot;de&quot;</span>: DE, <span class="hljs-string">&quot;pt&quot;</span>: PT,
-    <span class="hljs-string">&quot;ru&quot;</span>: RU, <span class="hljs-string">&quot;it&quot;</span>: IT, <span class="hljs-string">&quot;tr&quot;</span>: TR, <span class="hljs-string">&quot;ar&quot;</span>: AR, <span class="hljs-string">&quot;id&quot;</span>: ID, <span class="hljs-string">&quot;ko&quot;</span>: KO,
+    <span class="hljs-string">&quot;ja&quot;</span>: JA, <span class="hljs-string">&quot;en&quot;</span>: EN, <span class="hljs-string">&quot;es&quot;</span>: ES, <span class="hljs-string">&quot;zh&quot;</span>: ZH, <span class="hljs-string">&quot;zh_TW&quot;</span>: ZH_TW, <span class="hljs-string">&quot;fr&quot;</span>: FR, <span class="hljs-string">&quot;de&quot;</span>: DE, <span class="hljs-string">&quot;pt&quot;</span>: PT,
+    <span class="hljs-string">&quot;ru&quot;</span>: RU, <span class="hljs-string">&quot;it&quot;</span>: IT, <span class="hljs-string">&quot;tr&quot;</span>: TR, <span class="hljs-string">&quot;ar&quot;</span>: AR, <span class="hljs-string">&quot;hi&quot;</span>: HI, <span class="hljs-string">&quot;id&quot;</span>: ID, <span class="hljs-string">&quot;ko&quot;</span>: KO,
 }
 
 <span class="hljs-comment"># Backwards-compatible alias</span>
@@ -2981,6 +3130,7 @@ _EXTRA = {
     <span class="hljs-string">&quot;en&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;Detecting…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;The image is too large to load.&quot;</span>},
     <span class="hljs-string">&quot;es&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;Detectando…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;La imagen es demasiado grande para cargarla.&quot;</span>},
     <span class="hljs-string">&quot;zh&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;正在检测…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;图片太大，无法加载。&quot;</span>},
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;正在檢測…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;圖片太大，無法載入。&quot;</span>},
     <span class="hljs-string">&quot;fr&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;Détection en cours…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;L&#x27;image est trop grande pour être chargée.&quot;</span>},
     <span class="hljs-string">&quot;de&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;Erkennung läuft…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;Das Bild ist zu groß zum Laden.&quot;</span>},
     <span class="hljs-string">&quot;pt&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;Detectando…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;A imagem é grande demais para carregar.&quot;</span>},
@@ -2988,6 +3138,7 @@ _EXTRA = {
     <span class="hljs-string">&quot;it&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;Rilevamento in corso…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;L&#x27;immagine è troppo grande da caricare.&quot;</span>},
     <span class="hljs-string">&quot;tr&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;Algılanıyor…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;Görüntü yüklenemeyecek kadar büyük.&quot;</span>},
     <span class="hljs-string">&quot;ar&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;جارٍ الكشف…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;الصورة كبيرة جدًا بحيث لا يمكن تحميلها.&quot;</span>},
+    <span class="hljs-string">&quot;hi&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;पहचान हो रही है…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;छवि लोड करने के लिए बहुत बड़ी है।&quot;</span>},
     <span class="hljs-string">&quot;id&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;Mendeteksi…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;Gambar terlalu besar untuk dimuat.&quot;</span>},
     <span class="hljs-string">&quot;ko&quot;</span>: {<span class="hljs-string">&quot;detecting&quot;</span>: <span class="hljs-string">&quot;감지 중…&quot;</span>, <span class="hljs-string">&quot;image_too_large&quot;</span>: <span class="hljs-string">&quot;이미지가 너무 커서 불러올 수 없습니다.&quot;</span>},
 }
@@ -3097,7 +3248,7 @@ APP_PATH=<span class="hljs-string">&quot;<span class="hljs-variable">$SCRIPT_DIR
 </section>
 <section class="filesec" id="file-ocr-py">
 <h2>ocr.py</h2>
-<div class="fmeta" data-lines="273" data-size="8.7 KB">273 行 ／ 8.7 KB</div>
+<div class="fmeta" data-lines="275" data-size="8.8 KB">275 行 ／ 8.8 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
 <span class="hljs-string">&quot;&quot;&quot;Local Tesseract OCR wrapper.
 
@@ -3130,6 +3281,7 @@ _UI_TO_TESSERACT = {
     <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;eng&quot;</span>,
     <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;spa&quot;</span>,
     <span class="hljs-string">&quot;zh&quot;</span>: <span class="hljs-string">&quot;chi_sim&quot;</span>,
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: <span class="hljs-string">&quot;chi_tra&quot;</span>,
     <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;fra&quot;</span>,
     <span class="hljs-string">&quot;de&quot;</span>: <span class="hljs-string">&quot;deu&quot;</span>,
     <span class="hljs-string">&quot;pt&quot;</span>: <span class="hljs-string">&quot;por&quot;</span>,
@@ -3137,6 +3289,7 @@ _UI_TO_TESSERACT = {
     <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;ita&quot;</span>,
     <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;tur&quot;</span>,
     <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;ara&quot;</span>,
+    <span class="hljs-string">&quot;hi&quot;</span>: <span class="hljs-string">&quot;hin&quot;</span>,
     <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;ind&quot;</span>,
     <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;kor&quot;</span>,
 }
