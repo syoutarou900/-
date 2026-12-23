@@ -127,7 +127,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-assets-icon-ico">assets/icon.ico</a><span class="sz">31.5 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-assets-icon-png">assets/icon.png</a><span class="sz">60.4 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-core-py">core.py</a><span class="sz">20.1 KB</span></li>
-<li><a href="#file-i18n-py">i18n.py</a><span class="sz">42.6 KB</span></li>
+<li><a href="#file-i18n-py">i18n.py</a><span class="sz">50.7 KB</span></li>
 <li><a href="#file-MakeApp-Mac-command">MakeApp-Mac.command</a><span class="sz">3.5 KB</span></li>
 <li><a href="#file-normalize-py">normalize.py</a><span class="sz">8.5 KB</span></li>
 <li><a href="#file-README-SOURCE-txt">README-SOURCE.txt</a><span class="sz">893 B</span></li>
@@ -1426,18 +1426,18 @@ _PHONE_RE = re.<span class="hljs-built_in">compile</span>(<span class="hljs-stri
 </section>
 <section class="filesec" id="file-i18n-py">
 <h2>i18n.py</h2>
-<div class="fmeta" data-lines="861" data-size="42.6 KB">861 行 ／ 42.6 KB</div>
+<div class="fmeta" data-lines="987" data-size="50.7 KB">987 行 ／ 50.7 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
-<span class="hljs-string">&quot;&quot;&quot;i18n for UniList - 13 languages, same structure/order as the
+<span class="hljs-string">&quot;&quot;&quot;i18n for UniList - 15 languages, same structure/order as the
 user&#x27;s other apps. The app title itself comes from appinfo.py
 (Japanese UI: UniList; other languages: UniList).&quot;&quot;&quot;</span>
 
-LANG_ORDER = [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>,
-              <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
+LANG_ORDER = [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>,
+              <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
 LANG_NAMES = {
-    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;日本語&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;English&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;Español&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>: <span class="hljs-string">&quot;简体中文&quot;</span>,
+    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;日本語&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;English&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;Español&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>: <span class="hljs-string">&quot;简体中文&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>: <span class="hljs-string">&quot;繁體中文&quot;</span>,
     <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;Français&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>: <span class="hljs-string">&quot;Deutsch&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>: <span class="hljs-string">&quot;Português&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>: <span class="hljs-string">&quot;Русский&quot;</span>,
-    <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;Italiano&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;Türkçe&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;العربية&quot;</span>,
+    <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;Italiano&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;Türkçe&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;العربية&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>: <span class="hljs-string">&quot;हिन्दी&quot;</span>,
     <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;한국어&quot;</span>,
 }
 RTL_LANGS = {<span class="hljs-string">&quot;ar&quot;</span>}
@@ -1698,6 +1698,69 @@ ZH = {
     <span class="hljs-string">&quot;msg_error&quot;</span>: <span class="hljs-string">&quot;错误: {detail}&quot;</span>,
 }
 
+ZH_TW = {
+    <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;將客戶/供應商名單中的重複項合併為一條，每次合併都由人工確認&quot;</span>,
+    <span class="hljs-string">&quot;lang_label&quot;</span>: <span class="hljs-string">&quot;顯示語言:&quot;</span>,
+    <span class="hljs-string">&quot;btn_open&quot;</span>: <span class="hljs-string">&quot;📂 開啟名單&quot;</span>,
+    <span class="hljs-string">&quot;btn_save_session&quot;</span>: <span class="hljs-string">&quot;儲存會話&quot;</span>,
+    <span class="hljs-string">&quot;btn_load_session&quot;</span>: <span class="hljs-string">&quot;開啟會話&quot;</span>,
+    <span class="hljs-string">&quot;lbl_no_file&quot;</span>: <span class="hljs-string">&quot;尚未載入檔案&quot;</span>,
+    <span class="hljs-string">&quot;lbl_rows_count&quot;</span>: <span class="hljs-string">&quot;{count} 行&quot;</span>,
+    <span class="hljs-string">&quot;hdr_columns&quot;</span>: <span class="hljs-string">&quot;列的作用&quot;</span>,
+    <span class="hljs-string">&quot;col_column_name&quot;</span>: <span class="hljs-string">&quot;列名&quot;</span>,
+    <span class="hljs-string">&quot;col_role&quot;</span>: <span class="hljs-string">&quot;作用&quot;</span>,
+    <span class="hljs-string">&quot;role_name&quot;</span>: <span class="hljs-string">&quot;名稱&quot;</span>,
+    <span class="hljs-string">&quot;role_address&quot;</span>: <span class="hljs-string">&quot;地址&quot;</span>,
+    <span class="hljs-string">&quot;role_phone&quot;</span>: <span class="hljs-string">&quot;電話&quot;</span>,
+    <span class="hljs-string">&quot;role_email&quot;</span>: <span class="hljs-string">&quot;郵箱&quot;</span>,
+    <span class="hljs-string">&quot;role_id&quot;</span>: <span class="hljs-string">&quot;ID/編號&quot;</span>,
+    <span class="hljs-string">&quot;role_other&quot;</span>: <span class="hljs-string">&quot;其他&quot;</span>,
+    <span class="hljs-string">&quot;btn_detect&quot;</span>: <span class="hljs-string">&quot;🔍 查詢重複項&quot;</span>,
+    <span class="hljs-string">&quot;hdr_groups&quot;</span>: <span class="hljs-string">&quot;疑似重複分組&quot;</span>,
+    <span class="hljs-string">&quot;grp_col_tier&quot;</span>: <span class="hljs-string">&quot;等級&quot;</span>,
+    <span class="hljs-string">&quot;grp_col_reason&quot;</span>: <span class="hljs-string">&quot;成為候選的原因（完全一致的欄位）&quot;</span>,
+    <span class="hljs-string">&quot;grp_col_count&quot;</span>: <span class="hljs-string">&quot;數量&quot;</span>,
+    <span class="hljs-string">&quot;grp_col_representative&quot;</span>: <span class="hljs-string">&quot;代表名稱&quot;</span>,
+    <span class="hljs-string">&quot;tier_A&quot;</span>: <span class="hljs-string">&quot;A（強候選）&quot;</span>,
+    <span class="hljs-string">&quot;tier_B&quot;</span>: <span class="hljs-string">&quot;B（候選）&quot;</span>,
+    <span class="hljs-string">&quot;tier_C&quot;</span>: <span class="hljs-string">&quot;C（弱候選）&quot;</span>,
+    <span class="hljs-string">&quot;reason_matched&quot;</span>: <span class="hljs-string">&quot;完全一致: {fields}&quot;</span>,
+    <span class="hljs-string">&quot;tier_c_note&quot;</span>: <span class="hljs-string">&quot;名稱不一致（公司可能已更名）&quot;</span>,
+    <span class="hljs-string">&quot;hdr_preview&quot;</span>: <span class="hljs-string">&quot;合併預覽（為每個欄位選擇要保留的值）&quot;</span>,
+    <span class="hljs-string">&quot;lbl_select_group&quot;</span>: <span class="hljs-string">&quot;選擇左側的候選分組後，可在此處對比各條記錄&quot;</span>,
+    <span class="hljs-string">&quot;col_field&quot;</span>: <span class="hljs-string">&quot;欄位&quot;</span>,
+    <span class="hljs-string">&quot;col_merged&quot;</span>: <span class="hljs-string">&quot;合併後&quot;</span>,
+    <span class="hljs-string">&quot;member_label&quot;</span>: <span class="hljs-string">&quot;第 {n} 行&quot;</span>,
+    <span class="hljs-string">&quot;btn_apply_merge&quot;</span>: <span class="hljs-string">&quot;✓ 合併此分組&quot;</span>,
+    <span class="hljs-string">&quot;btn_not_dup&quot;</span>: <span class="hljs-string">&quot;不是重複&quot;</span>,
+    <span class="hljs-string">&quot;btn_undo&quot;</span>: <span class="hljs-string">&quot;↩ 撤銷合併&quot;</span>,
+    <span class="hljs-string">&quot;btn_export&quot;</span>: <span class="hljs-string">&quot;💾 匯出合併後的名單&quot;</span>,
+    <span class="hljs-string">&quot;btn_export_log&quot;</span>: <span class="hljs-string">&quot;匯出合併日誌&quot;</span>,
+    <span class="hljs-string">&quot;lbl_merged_count&quot;</span>: <span class="hljs-string">&quot;已合併: {count} 組&quot;</span>,
+    <span class="hljs-string">&quot;hint_human&quot;</span>: <span class="hljs-string">&quot;只有人工批准的分組才會被合併。原始檔案不會被修改。&quot;</span>,
+    <span class="hljs-string">&quot;dlg_open_title&quot;</span>: <span class="hljs-string">&quot;開啟名單檔案&quot;</span>,
+    <span class="hljs-string">&quot;dlg_save_session&quot;</span>: <span class="hljs-string">&quot;儲存會話&quot;</span>,
+    <span class="hljs-string">&quot;dlg_load_session&quot;</span>: <span class="hljs-string">&quot;開啟會話&quot;</span>,
+    <span class="hljs-string">&quot;dlg_export_title&quot;</span>: <span class="hljs-string">&quot;選擇匯出位置&quot;</span>,
+    <span class="hljs-string">&quot;filter_data&quot;</span>: <span class="hljs-string">&quot;名單 (*.csv *.tsv *.txt *.xlsx)&quot;</span>,
+    <span class="hljs-string">&quot;filter_session&quot;</span>: <span class="hljs-string">&quot;會話 (*.json)&quot;</span>,
+    <span class="hljs-string">&quot;filter_export&quot;</span>: <span class="hljs-string">&quot;Excel (*.xlsx);;CSV (*.csv)&quot;</span>,
+    <span class="hljs-string">&quot;msg_loaded&quot;</span>: <span class="hljs-string">&quot;已載入 {name}（{count} 行）&quot;</span>,
+    <span class="hljs-string">&quot;msg_groups_found&quot;</span>: <span class="hljs-string">&quot;候選分組: {count} 組&quot;</span>,
+    <span class="hljs-string">&quot;msg_no_groups&quot;</span>: <span class="hljs-string">&quot;未找到重複候選&quot;</span>,
+    <span class="hljs-string">&quot;msg_merged&quot;</span>: <span class="hljs-string">&quot;已合併。可以撤銷&quot;</span>,
+    <span class="hljs-string">&quot;msg_undone&quot;</span>: <span class="hljs-string">&quot;已撤銷合併&quot;</span>,
+    <span class="hljs-string">&quot;msg_notdup&quot;</span>: <span class="hljs-string">&quot;已記錄為“不是重複”。下次載入時也不會再作為候選出現&quot;</span>,
+    <span class="hljs-string">&quot;msg_exported&quot;</span>: <span class="hljs-string">&quot;已匯出: {name}&quot;</span>,
+    <span class="hljs-string">&quot;msg_log_exported&quot;</span>: <span class="hljs-string">&quot;已匯出合併日誌: {name}&quot;</span>,
+    <span class="hljs-string">&quot;msg_session_saved&quot;</span>: <span class="hljs-string">&quot;會話已儲存&quot;</span>,
+    <span class="hljs-string">&quot;msg_session_loaded&quot;</span>: <span class="hljs-string">&quot;會話已載入&quot;</span>,
+    <span class="hljs-string">&quot;msg_role_unresolved&quot;</span>: <span class="hljs-string">&quot;無法判斷“{text}”的作用，已設為“其他”&quot;</span>,
+    <span class="hljs-string">&quot;msg_select_group&quot;</span>: <span class="hljs-string">&quot;請先選擇一個候選分組&quot;</span>,
+    <span class="hljs-string">&quot;msg_overwrite_blocked&quot;</span>: <span class="hljs-string">&quot;不能覆蓋原始檔案。請選擇其他檔名&quot;</span>,
+    <span class="hljs-string">&quot;msg_no_key_col&quot;</span>: <span class="hljs-string">&quot;至少需要一列是名稱、電話、郵箱或 ID 作用&quot;</span>,
+    <span class="hljs-string">&quot;msg_error&quot;</span>: <span class="hljs-string">&quot;錯誤: {detail}&quot;</span>,
+}
 FR = {
     <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;Fusionnez les doublons clients/fournisseurs en un seul enregistrement, chaque fusion étant approuvée par une personne&quot;</span>,
     <span class="hljs-string">&quot;lang_label&quot;</span>: <span class="hljs-string">&quot;Langue :&quot;</span>,
@@ -2146,6 +2209,69 @@ AR = {
     <span class="hljs-string">&quot;msg_error&quot;</span>: <span class="hljs-string">&quot;خطأ: {detail}&quot;</span>,
 }
 
+HI = {
+    <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;ग्राहक / आपूर्तिकर्ता सूची के डुप्लिकेट को एक रिकॉर्ड में मिलाएँ — हर मिलान को एक व्यक्ति स्वीकृत करता है&quot;</span>,
+    <span class="hljs-string">&quot;lang_label&quot;</span>: <span class="hljs-string">&quot;भाषा:&quot;</span>,
+    <span class="hljs-string">&quot;btn_open&quot;</span>: <span class="hljs-string">&quot;📂 सूची खोलें&quot;</span>,
+    <span class="hljs-string">&quot;btn_save_session&quot;</span>: <span class="hljs-string">&quot;सत्र सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;btn_load_session&quot;</span>: <span class="hljs-string">&quot;सत्र खोलें&quot;</span>,
+    <span class="hljs-string">&quot;lbl_no_file&quot;</span>: <span class="hljs-string">&quot;कोई फ़ाइल लोड नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;lbl_rows_count&quot;</span>: <span class="hljs-string">&quot;{count} पंक्तियाँ&quot;</span>,
+    <span class="hljs-string">&quot;hdr_columns&quot;</span>: <span class="hljs-string">&quot;स्तंभों की भूमिकाएँ&quot;</span>,
+    <span class="hljs-string">&quot;col_column_name&quot;</span>: <span class="hljs-string">&quot;स्तंभ&quot;</span>,
+    <span class="hljs-string">&quot;col_role&quot;</span>: <span class="hljs-string">&quot;भूमिका&quot;</span>,
+    <span class="hljs-string">&quot;role_name&quot;</span>: <span class="hljs-string">&quot;नाम&quot;</span>,
+    <span class="hljs-string">&quot;role_address&quot;</span>: <span class="hljs-string">&quot;पता&quot;</span>,
+    <span class="hljs-string">&quot;role_phone&quot;</span>: <span class="hljs-string">&quot;फ़ोन&quot;</span>,
+    <span class="hljs-string">&quot;role_email&quot;</span>: <span class="hljs-string">&quot;ईमेल&quot;</span>,
+    <span class="hljs-string">&quot;role_id&quot;</span>: <span class="hljs-string">&quot;ID / नंबर&quot;</span>,
+    <span class="hljs-string">&quot;role_other&quot;</span>: <span class="hljs-string">&quot;अन्य&quot;</span>,
+    <span class="hljs-string">&quot;btn_detect&quot;</span>: <span class="hljs-string">&quot;🔍 डुप्लिकेट उम्मीदवार खोजें&quot;</span>,
+    <span class="hljs-string">&quot;hdr_groups&quot;</span>: <span class="hljs-string">&quot;डुप्लिकेट उम्मीदवार समूह&quot;</span>,
+    <span class="hljs-string">&quot;grp_col_tier&quot;</span>: <span class="hljs-string">&quot;स्तर&quot;</span>,
+    <span class="hljs-string">&quot;grp_col_reason&quot;</span>: <span class="hljs-string">&quot;उम्मीदवार का कारण (बिल्कुल मेल खाने वाले फ़ील्ड)&quot;</span>,
+    <span class="hljs-string">&quot;grp_col_count&quot;</span>: <span class="hljs-string">&quot;संख्या&quot;</span>,
+    <span class="hljs-string">&quot;grp_col_representative&quot;</span>: <span class="hljs-string">&quot;प्रतिनिधि नाम&quot;</span>,
+    <span class="hljs-string">&quot;tier_A&quot;</span>: <span class="hljs-string">&quot;A (मज़बूत)&quot;</span>,
+    <span class="hljs-string">&quot;tier_B&quot;</span>: <span class="hljs-string">&quot;B (उम्मीदवार)&quot;</span>,
+    <span class="hljs-string">&quot;tier_C&quot;</span>: <span class="hljs-string">&quot;C (कमज़ोर)&quot;</span>,
+    <span class="hljs-string">&quot;reason_matched&quot;</span>: <span class="hljs-string">&quot;बिल्कुल मेल: {fields}&quot;</span>,
+    <span class="hljs-string">&quot;tier_c_note&quot;</span>: <span class="hljs-string">&quot;नाम मेल नहीं खाते (कंपनी का नाम बदला हो सकता है)&quot;</span>,
+    <span class="hljs-string">&quot;hdr_preview&quot;</span>: <span class="hljs-string">&quot;मिलान पूर्वावलोकन (हर फ़ील्ड के लिए रखने वाला मान चुनें)&quot;</span>,
+    <span class="hljs-string">&quot;lbl_select_group&quot;</span>: <span class="hljs-string">&quot;यहाँ रिकॉर्डों की तुलना करने के लिए बाईं ओर से एक उम्मीदवार समूह चुनें&quot;</span>,
+    <span class="hljs-string">&quot;col_field&quot;</span>: <span class="hljs-string">&quot;फ़ील्ड&quot;</span>,
+    <span class="hljs-string">&quot;col_merged&quot;</span>: <span class="hljs-string">&quot;मिलान के बाद&quot;</span>,
+    <span class="hljs-string">&quot;member_label&quot;</span>: <span class="hljs-string">&quot;पंक्ति {n}&quot;</span>,
+    <span class="hljs-string">&quot;btn_apply_merge&quot;</span>: <span class="hljs-string">&quot;✓ इस समूह को मिलाएँ&quot;</span>,
+    <span class="hljs-string">&quot;btn_not_dup&quot;</span>: <span class="hljs-string">&quot;डुप्लिकेट नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;btn_undo&quot;</span>: <span class="hljs-string">&quot;↩ मिलान पूर्ववत करें&quot;</span>,
+    <span class="hljs-string">&quot;btn_export&quot;</span>: <span class="hljs-string">&quot;💾 मिली हुई सूची निर्यात करें&quot;</span>,
+    <span class="hljs-string">&quot;btn_export_log&quot;</span>: <span class="hljs-string">&quot;मिलान लॉग निर्यात करें&quot;</span>,
+    <span class="hljs-string">&quot;lbl_merged_count&quot;</span>: <span class="hljs-string">&quot;मिलाए गए: {count}&quot;</span>,
+    <span class="hljs-string">&quot;hint_human&quot;</span>: <span class="hljs-string">&quot;केवल वही समूह मिलाए जाते हैं जिन्हें एक व्यक्ति स्वीकृत करे। मूल फ़ाइल कभी नहीं बदली जाती।&quot;</span>,
+    <span class="hljs-string">&quot;dlg_open_title&quot;</span>: <span class="hljs-string">&quot;सूची फ़ाइल खोलें&quot;</span>,
+    <span class="hljs-string">&quot;dlg_save_session&quot;</span>: <span class="hljs-string">&quot;सत्र सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;dlg_load_session&quot;</span>: <span class="hljs-string">&quot;सत्र खोलें&quot;</span>,
+    <span class="hljs-string">&quot;dlg_export_title&quot;</span>: <span class="hljs-string">&quot;निर्यात गंतव्य चुनें&quot;</span>,
+    <span class="hljs-string">&quot;filter_data&quot;</span>: <span class="hljs-string">&quot;सूचियाँ (*.csv *.tsv *.txt *.xlsx)&quot;</span>,
+    <span class="hljs-string">&quot;filter_session&quot;</span>: <span class="hljs-string">&quot;सत्र (*.json)&quot;</span>,
+    <span class="hljs-string">&quot;filter_export&quot;</span>: <span class="hljs-string">&quot;Excel (*.xlsx);;CSV (*.csv)&quot;</span>,
+    <span class="hljs-string">&quot;msg_loaded&quot;</span>: <span class="hljs-string">&quot;{name} लोड हुआ ({count} पंक्तियाँ)&quot;</span>,
+    <span class="hljs-string">&quot;msg_groups_found&quot;</span>: <span class="hljs-string">&quot;उम्मीदवार समूह: {count}&quot;</span>,
+    <span class="hljs-string">&quot;msg_no_groups&quot;</span>: <span class="hljs-string">&quot;कोई डुप्लिकेट उम्मीदवार नहीं मिला&quot;</span>,
+    <span class="hljs-string">&quot;msg_merged&quot;</span>: <span class="hljs-string">&quot;मिला दिया गया। आप इसे पूर्ववत कर सकते हैं&quot;</span>,
+    <span class="hljs-string">&quot;msg_undone&quot;</span>: <span class="hljs-string">&quot;मिलान पूर्ववत किया गया&quot;</span>,
+    <span class="hljs-string">&quot;msg_notdup&quot;</span>: <span class="hljs-string">&quot;“डुप्लिकेट नहीं है” के रूप में दर्ज किया गया। अगली बार लोड करने पर भी यह उम्मीदवार नहीं बनेगा&quot;</span>,
+    <span class="hljs-string">&quot;msg_exported&quot;</span>: <span class="hljs-string">&quot;निर्यात किया गया: {name}&quot;</span>,
+    <span class="hljs-string">&quot;msg_log_exported&quot;</span>: <span class="hljs-string">&quot;मिलान लॉग निर्यात किया गया: {name}&quot;</span>,
+    <span class="hljs-string">&quot;msg_session_saved&quot;</span>: <span class="hljs-string">&quot;सत्र सहेजा गया&quot;</span>,
+    <span class="hljs-string">&quot;msg_session_loaded&quot;</span>: <span class="hljs-string">&quot;सत्र लोड किया गया&quot;</span>,
+    <span class="hljs-string">&quot;msg_role_unresolved&quot;</span>: <span class="hljs-string">&quot;“{text}” की भूमिका समझ नहीं आई। &#x27;अन्य&#x27; पर सेट किया गया&quot;</span>,
+    <span class="hljs-string">&quot;msg_select_group&quot;</span>: <span class="hljs-string">&quot;पहले एक उम्मीदवार समूह चुनें&quot;</span>,
+    <span class="hljs-string">&quot;msg_overwrite_blocked&quot;</span>: <span class="hljs-string">&quot;मूल फ़ाइल के ऊपर निर्यात नहीं किया जा सकता। कोई दूसरा फ़ाइल नाम चुनें&quot;</span>,
+    <span class="hljs-string">&quot;msg_no_key_col&quot;</span>: <span class="hljs-string">&quot;कम से कम एक स्तंभ की भूमिका नाम, फ़ोन, ईमेल या ID होनी चाहिए&quot;</span>,
+    <span class="hljs-string">&quot;msg_error&quot;</span>: <span class="hljs-string">&quot;त्रुटि: {detail}&quot;</span>,
+}
 ID = {
     <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;Gabungkan pelanggan/pemasok duplikat menjadi satu catatan — setiap penggabungan disetujui oleh manusia&quot;</span>,
     <span class="hljs-string">&quot;lang_label&quot;</span>: <span class="hljs-string">&quot;Bahasa:&quot;</span>,
@@ -2275,8 +2401,8 @@ KO = {
 }
 
 STRINGS = {
-    <span class="hljs-string">&quot;ja&quot;</span>: JA, <span class="hljs-string">&quot;en&quot;</span>: EN, <span class="hljs-string">&quot;es&quot;</span>: ES, <span class="hljs-string">&quot;zh_CN&quot;</span>: ZH, <span class="hljs-string">&quot;fr&quot;</span>: FR, <span class="hljs-string">&quot;de&quot;</span>: DE,
-    <span class="hljs-string">&quot;pt&quot;</span>: PT, <span class="hljs-string">&quot;ru&quot;</span>: RU, <span class="hljs-string">&quot;it&quot;</span>: IT, <span class="hljs-string">&quot;tr&quot;</span>: TR, <span class="hljs-string">&quot;ar&quot;</span>: AR, <span class="hljs-string">&quot;id&quot;</span>: ID, <span class="hljs-string">&quot;ko&quot;</span>: KO,
+    <span class="hljs-string">&quot;ja&quot;</span>: JA, <span class="hljs-string">&quot;en&quot;</span>: EN, <span class="hljs-string">&quot;es&quot;</span>: ES, <span class="hljs-string">&quot;zh_CN&quot;</span>: ZH, <span class="hljs-string">&quot;zh_TW&quot;</span>: ZH_TW, <span class="hljs-string">&quot;fr&quot;</span>: FR, <span class="hljs-string">&quot;de&quot;</span>: DE,
+    <span class="hljs-string">&quot;pt&quot;</span>: PT, <span class="hljs-string">&quot;ru&quot;</span>: RU, <span class="hljs-string">&quot;it&quot;</span>: IT, <span class="hljs-string">&quot;tr&quot;</span>: TR, <span class="hljs-string">&quot;ar&quot;</span>: AR, <span class="hljs-string">&quot;hi&quot;</span>: HI, <span class="hljs-string">&quot;id&quot;</span>: ID, <span class="hljs-string">&quot;ko&quot;</span>: KO,
 }
 
 
