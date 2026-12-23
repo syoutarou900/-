@@ -126,7 +126,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-assets-icon-ico">assets/icon.ico</a><span class="sz">25.8 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-assets-icon-png">assets/icon.png</a><span class="sz">38.9 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-core-py">core.py</a><span class="sz">17.7 KB</span></li>
-<li><a href="#file-i18n-py">i18n.py</a><span class="sz">40.0 KB</span></li>
+<li><a href="#file-i18n-py">i18n.py</a><span class="sz">47.5 KB</span></li>
 <li><a href="#file-MakeApp-Mac-command">MakeApp-Mac.command</a><span class="sz">3.1 KB</span></li>
 <li><a href="#file-README-SOURCE-txt">README-SOURCE.txt</a><span class="sz">1.1 KB</span></li>
 <li><a href="#file-README-txt">README.txt</a><span class="sz">10.3 KB</span></li>
@@ -1280,9 +1280,9 @@ _MAC_TESSERACT_PATHS = (
 )
 
 UI_TO_TESS = {
-    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;jpn&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;eng&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;spa&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>: <span class="hljs-string">&quot;chi_sim&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;fra&quot;</span>,
+    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;jpn&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;eng&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;spa&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>: <span class="hljs-string">&quot;chi_sim&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>: <span class="hljs-string">&quot;chi_tra&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;fra&quot;</span>,
     <span class="hljs-string">&quot;de&quot;</span>: <span class="hljs-string">&quot;deu&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>: <span class="hljs-string">&quot;por&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>: <span class="hljs-string">&quot;rus&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;ita&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;tur&quot;</span>,
-    <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;ara&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;ind&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;kor&quot;</span>,
+    <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;ara&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>: <span class="hljs-string">&quot;hin&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;ind&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;kor&quot;</span>,
 }
 
 
@@ -1505,17 +1505,17 @@ UI_TO_TESS = {
 </section>
 <section class="filesec" id="file-i18n-py">
 <h2>i18n.py</h2>
-<div class="fmeta" data-lines="742" data-size="40.0 KB">742 行 ／ 40.0 KB</div>
+<div class="fmeta" data-lines="850" data-size="47.5 KB">850 行 ／ 47.5 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
-<span class="hljs-string">&quot;&quot;&quot;i18n for TranscribeGuard - 13 languages, same structure/order as the
+<span class="hljs-string">&quot;&quot;&quot;i18n for TranscribeGuard - 15 languages, same structure/order as the
 user&#x27;s other apps (DropLauncher / ContextStruct). Sample data values are
 content, not UI strings, and are not translated here.&quot;&quot;&quot;</span>
 
-LANG_ORDER = [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
+LANG_ORDER = [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
 LANG_NAMES = {
-    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;日本語&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;English&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;Español&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>: <span class="hljs-string">&quot;简体中文&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;Français&quot;</span>,
+    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;日本語&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;English&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;Español&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>: <span class="hljs-string">&quot;简体中文&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>: <span class="hljs-string">&quot;繁體中文&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;Français&quot;</span>,
     <span class="hljs-string">&quot;de&quot;</span>: <span class="hljs-string">&quot;Deutsch&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>: <span class="hljs-string">&quot;Português&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>: <span class="hljs-string">&quot;Русский&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;Italiano&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;Türkçe&quot;</span>,
-    <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;العربية&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;한국어&quot;</span>,
+    <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;العربية&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>: <span class="hljs-string">&quot;हिन्दी&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;한국어&quot;</span>,
 }
 RTL_LANGS = {<span class="hljs-string">&quot;ar&quot;</span>}
 
@@ -1739,6 +1739,60 @@ ZH = {
     <span class="hljs-string">&quot;no_items_from_file&quot;</span>: <span class="hljs-string">&quot;无法从此文件提取项目。可以用“添加项目”手动输入。&quot;</span>,
 }
 
+ZH_TW = {
+    <span class="hljs-string">&quot;app_title&quot;</span>: <span class="hljs-string">&quot;TranscribeGuard&quot;</span>,
+    <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;對照原文，看守您的人工錄入&quot;</span>,
+    <span class="hljs-string">&quot;lang_label&quot;</span>: <span class="hljs-string">&quot;顯示語言：&quot;</span>,
+    <span class="hljs-string">&quot;stat_total&quot;</span>: <span class="hljs-string">&quot;共{count}項&quot;</span>,
+    <span class="hljs-string">&quot;stat_done&quot;</span>: <span class="hljs-string">&quot;已完成 {count}&quot;</span>,
+    <span class="hljs-string">&quot;stat_remaining&quot;</span>: <span class="hljs-string">&quot;還剩{count}項未輸入&quot;</span>,
+    <span class="hljs-string">&quot;stat_mismatch&quot;</span>: <span class="hljs-string">&quot;不一致 {count}&quot;</span>,
+    <span class="hljs-string">&quot;btn_open&quot;</span>: <span class="hljs-string">&quot;📂 開啟檔案&quot;</span>,
+    <span class="hljs-string">&quot;btn_sample&quot;</span>: <span class="hljs-string">&quot;🧾 試用示例&quot;</span>,
+    <span class="hljs-string">&quot;btn_paste&quot;</span>: <span class="hljs-string">&quot;📋 貼上文字&quot;</span>,
+    <span class="hljs-string">&quot;btn_add&quot;</span>: <span class="hljs-string">&quot;＋ 新增專案&quot;</span>,
+    <span class="hljs-string">&quot;btn_clear_inputs&quot;</span>: <span class="hljs-string">&quot;清空輸入&quot;</span>,
+    <span class="hljs-string">&quot;drop_hint&quot;</span>: <span class="hljs-string">&quot;也可以將 PDF / Excel / CSV / TXT / 圖片拖放到這裡&quot;</span>,
+    <span class="hljs-string">&quot;left_title&quot;</span>: <span class="hljs-string">&quot;原始專案（雙擊數值可修改）&quot;</span>,
+    <span class="hljs-string">&quot;right_title&quot;</span>: <span class="hljs-string">&quot;輸入欄（回車跳到下一項）&quot;</span>,
+    <span class="hljs-string">&quot;empty_left&quot;</span>: <span class="hljs-string">&quot;請開啟檔案或試用示例。\n原始專案會在這裡被拆分顯示。&quot;</span>,
+    <span class="hljs-string">&quot;totals_title&quot;</span>: <span class="hljs-string">&quot;合計核對（按欄位）&quot;</span>,
+    <span class="hljs-string">&quot;totals_field&quot;</span>: <span class="hljs-string">&quot;欄位&quot;</span>,
+    <span class="hljs-string">&quot;totals_source&quot;</span>: <span class="hljs-string">&quot;原始合計&quot;</span>,
+    <span class="hljs-string">&quot;totals_typed&quot;</span>: <span class="hljs-string">&quot;輸入合計&quot;</span>,
+    <span class="hljs-string">&quot;completion&quot;</span>: <span class="hljs-string">&quot;🎉 全部已輸入且沒有不一致。辛苦了。&quot;</span>,
+    <span class="hljs-string">&quot;btn_copy_tsv&quot;</span>: <span class="hljs-string">&quot;📋 以TSV複製結果&quot;</span>,
+    <span class="hljs-string">&quot;btn_save_xlsx&quot;</span>: <span class="hljs-string">&quot;儲存為Excel&quot;</span>,
+    <span class="hljs-string">&quot;btn_save_csv&quot;</span>: <span class="hljs-string">&quot;儲存為CSV&quot;</span>,
+    <span class="hljs-string">&quot;btn_save_session&quot;</span>: <span class="hljs-string">&quot;儲存作業&quot;</span>,
+    <span class="hljs-string">&quot;btn_load_session&quot;</span>: <span class="hljs-string">&quot;開啟作業&quot;</span>,
+    <span class="hljs-string">&quot;footer_note&quot;</span>: <span class="hljs-string">&quot;本應用只負責核對和看守。錄入公司系統這一最後環節，必須由人親自完成。&quot;</span>,
+    <span class="hljs-string">&quot;reason_digits&quot;</span>: <span class="hljs-string">&quot;位數不同（原文 {src}位 / 輸入 {inp}位）&quot;</span>,
+    <span class="hljs-string">&quot;reason_number&quot;</span>: <span class="hljs-string">&quot;數值不同（長度 原文{src} / 輸入{inp}）&quot;</span>,
+    <span class="hljs-string">&quot;reason_text&quot;</span>: <span class="hljs-string">&quot;不同（原文 {src}字 / 輸入 {inp}字，第一個不同在第{pos}字）&quot;</span>,
+    <span class="hljs-string">&quot;ocr_notice&quot;</span>: <span class="hljs-string">&quot;這臺電腦未找到 OCR 用的 Tesseract，無法自動讀取圖片。可以用“新增專案”手動輸入。&quot;</span>,
+    <span class="hljs-string">&quot;copied&quot;</span>: <span class="hljs-string">&quot;結果已複製到剪貼簿&quot;</span>,
+    <span class="hljs-string">&quot;saved&quot;</span>: <span class="hljs-string">&quot;已儲存&quot;</span>,
+    <span class="hljs-string">&quot;open_title&quot;</span>: <span class="hljs-string">&quot;選擇原始檔案&quot;</span>,
+    <span class="hljs-string">&quot;open_filter&quot;</span>: <span class="hljs-string">&quot;原始資料 (*.pdf *.xlsx *.csv *.txt *.png *.jpg *.jpeg)&quot;</span>,
+    <span class="hljs-string">&quot;save_xlsx_title&quot;</span>: <span class="hljs-string">&quot;儲存為Excel&quot;</span>,
+    <span class="hljs-string">&quot;save_csv_title&quot;</span>: <span class="hljs-string">&quot;儲存為CSV&quot;</span>,
+    <span class="hljs-string">&quot;save_session_title&quot;</span>: <span class="hljs-string">&quot;儲存作業&quot;</span>,
+    <span class="hljs-string">&quot;load_session_title&quot;</span>: <span class="hljs-string">&quot;開啟作業&quot;</span>,
+    <span class="hljs-string">&quot;paste_title&quot;</span>: <span class="hljs-string">&quot;貼上文字載入&quot;</span>,
+    <span class="hljs-string">&quot;paste_hint&quot;</span>: <span class="hljs-string">&quot;請貼上發票等文字（支援製表符/逗號分隔或“欄位: 值”的行）&quot;</span>,
+    <span class="hljs-string">&quot;add_title&quot;</span>: <span class="hljs-string">&quot;新增專案&quot;</span>,
+    <span class="hljs-string">&quot;add_group&quot;</span>: <span class="hljs-string">&quot;分組（行名稱）&quot;</span>,
+    <span class="hljs-string">&quot;add_field&quot;</span>: <span class="hljs-string">&quot;欄位名&quot;</span>,
+    <span class="hljs-string">&quot;add_value&quot;</span>: <span class="hljs-string">&quot;原始值&quot;</span>,
+    <span class="hljs-string">&quot;btn_ok&quot;</span>: <span class="hljs-string">&quot;OK&quot;</span>,
+    <span class="hljs-string">&quot;btn_cancel&quot;</span>: <span class="hljs-string">&quot;取消&quot;</span>,
+    <span class="hljs-string">&quot;btn_delete&quot;</span>: <span class="hljs-string">&quot;刪除&quot;</span>,
+    <span class="hljs-string">&quot;edit_value_title&quot;</span>: <span class="hljs-string">&quot;修改原始值&quot;</span>,
+    <span class="hljs-string">&quot;edit_value_label&quot;</span>: <span class="hljs-string">&quot;值：&quot;</span>,
+    <span class="hljs-string">&quot;load_error&quot;</span>: <span class="hljs-string">&quot;無法載入：{error}&quot;</span>,
+    <span class="hljs-string">&quot;no_items_from_file&quot;</span>: <span class="hljs-string">&quot;無法從此檔案提取專案。可以用“新增專案”手動輸入。&quot;</span>,
+}
 FR = {
     <span class="hljs-string">&quot;app_title&quot;</span>: <span class="hljs-string">&quot;TranscribeGuard&quot;</span>,
     <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;Surveille votre saisie manuelle face à l&#x27;original&quot;</span>,
@@ -2124,6 +2178,60 @@ AR = {
     <span class="hljs-string">&quot;no_items_from_file&quot;</span>: <span class="hljs-string">&quot;تعذر استخراج عناصر من هذا الملف. يمكنك إضافتها يدويًا عبر «إضافة عنصر».&quot;</span>,
 }
 
+HI = {
+    <span class="hljs-string">&quot;app_title&quot;</span>: <span class="hljs-string">&quot;TranscribeGuard&quot;</span>,
+    <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;मूल से मिलान करते हुए आपकी हाथ से की गई प्रविष्टि पर नज़र रखता है&quot;</span>,
+    <span class="hljs-string">&quot;lang_label&quot;</span>: <span class="hljs-string">&quot;भाषा:&quot;</span>,
+    <span class="hljs-string">&quot;stat_total&quot;</span>: <span class="hljs-string">&quot;कुल {count} आइटम&quot;</span>,
+    <span class="hljs-string">&quot;stat_done&quot;</span>: <span class="hljs-string">&quot;पूर्ण {count}&quot;</span>,
+    <span class="hljs-string">&quot;stat_remaining&quot;</span>: <span class="hljs-string">&quot;{count} आइटम बाकी हैं&quot;</span>,
+    <span class="hljs-string">&quot;stat_mismatch&quot;</span>: <span class="hljs-string">&quot;अमेल {count}&quot;</span>,
+    <span class="hljs-string">&quot;btn_open&quot;</span>: <span class="hljs-string">&quot;📂 फ़ाइल खोलें&quot;</span>,
+    <span class="hljs-string">&quot;btn_sample&quot;</span>: <span class="hljs-string">&quot;🧾 नमूना आज़माएँ&quot;</span>,
+    <span class="hljs-string">&quot;btn_paste&quot;</span>: <span class="hljs-string">&quot;📋 पाठ चिपकाएँ&quot;</span>,
+    <span class="hljs-string">&quot;btn_add&quot;</span>: <span class="hljs-string">&quot;＋ आइटम जोड़ें&quot;</span>,
+    <span class="hljs-string">&quot;btn_clear_inputs&quot;</span>: <span class="hljs-string">&quot;प्रविष्टियाँ साफ़ करें&quot;</span>,
+    <span class="hljs-string">&quot;drop_hint&quot;</span>: <span class="hljs-string">&quot;आप PDF / Excel / CSV / TXT / छवि को यहाँ भी छोड़ सकते हैं&quot;</span>,
+    <span class="hljs-string">&quot;left_title&quot;</span>: <span class="hljs-string">&quot;मूल आइटम (मान ठीक करने के लिए डबल-क्लिक करें)&quot;</span>,
+    <span class="hljs-string">&quot;right_title&quot;</span>: <span class="hljs-string">&quot;प्रविष्टि फ़ील्ड (Enter = अगला)&quot;</span>,
+    <span class="hljs-string">&quot;empty_left&quot;</span>: <span class="hljs-string">&quot;कोई फ़ाइल खोलें या नमूना आज़माएँ।\nमूल आइटम यहाँ विभाजित करके दिखाए जाएँगे।&quot;</span>,
+    <span class="hljs-string">&quot;totals_title&quot;</span>: <span class="hljs-string">&quot;योग जाँच (हर फ़ील्ड के अनुसार)&quot;</span>,
+    <span class="hljs-string">&quot;totals_field&quot;</span>: <span class="hljs-string">&quot;फ़ील्ड&quot;</span>,
+    <span class="hljs-string">&quot;totals_source&quot;</span>: <span class="hljs-string">&quot;मूल योग&quot;</span>,
+    <span class="hljs-string">&quot;totals_typed&quot;</span>: <span class="hljs-string">&quot;प्रविष्ट योग&quot;</span>,
+    <span class="hljs-string">&quot;completion&quot;</span>: <span class="hljs-string">&quot;🎉 सब कुछ दर्ज हो गया है और कोई अमेल नहीं है। बहुत बढ़िया।&quot;</span>,
+    <span class="hljs-string">&quot;btn_copy_tsv&quot;</span>: <span class="hljs-string">&quot;📋 परिणाम TSV कॉपी करें&quot;</span>,
+    <span class="hljs-string">&quot;btn_save_xlsx&quot;</span>: <span class="hljs-string">&quot;Excel के रूप में सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;btn_save_csv&quot;</span>: <span class="hljs-string">&quot;CSV के रूप में सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;btn_save_session&quot;</span>: <span class="hljs-string">&quot;कार्य सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;btn_load_session&quot;</span>: <span class="hljs-string">&quot;कार्य खोलें&quot;</span>,
+    <span class="hljs-string">&quot;footer_note&quot;</span>: <span class="hljs-string">&quot;यह ऐप केवल जाँच करता है और नज़र रखता है। आपकी कंपनी के सिस्टम में अंतिम स्थानांतरण हमेशा किसी व्यक्ति को ही करना चाहिए।&quot;</span>,
+    <span class="hljs-string">&quot;reason_digits&quot;</span>: <span class="hljs-string">&quot;अंकों की संख्या अलग है (मूल {src} अंक / प्रविष्ट {inp} अंक)&quot;</span>,
+    <span class="hljs-string">&quot;reason_number&quot;</span>: <span class="hljs-string">&quot;संख्या अलग है (लंबाई मूल {src} / प्रविष्ट {inp})&quot;</span>,
+    <span class="hljs-string">&quot;reason_text&quot;</span>: <span class="hljs-string">&quot;अलग है (मूल {src} अक्षर / प्रविष्ट {inp} अक्षर, पहला अंतर अक्षर {pos} पर)&quot;</span>,
+    <span class="hljs-string">&quot;ocr_notice&quot;</span>: <span class="hljs-string">&quot;इस PC पर Tesseract (OCR) नहीं मिला, इसलिए छवि स्वतः पढ़ी नहीं जा सकी। आप “आइटम जोड़ें” से आइटम हाथ से जोड़ सकते हैं।&quot;</span>,
+    <span class="hljs-string">&quot;copied&quot;</span>: <span class="hljs-string">&quot;परिणाम क्लिपबोर्ड पर कॉपी किया गया&quot;</span>,
+    <span class="hljs-string">&quot;saved&quot;</span>: <span class="hljs-string">&quot;सहेजा गया&quot;</span>,
+    <span class="hljs-string">&quot;open_title&quot;</span>: <span class="hljs-string">&quot;मूल फ़ाइल चुनें&quot;</span>,
+    <span class="hljs-string">&quot;open_filter&quot;</span>: <span class="hljs-string">&quot;मूल डेटा (*.pdf *.xlsx *.csv *.txt *.png *.jpg *.jpeg)&quot;</span>,
+    <span class="hljs-string">&quot;save_xlsx_title&quot;</span>: <span class="hljs-string">&quot;Excel के रूप में सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;save_csv_title&quot;</span>: <span class="hljs-string">&quot;CSV के रूप में सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;save_session_title&quot;</span>: <span class="hljs-string">&quot;कार्य सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;load_session_title&quot;</span>: <span class="hljs-string">&quot;कार्य खोलें&quot;</span>,
+    <span class="hljs-string">&quot;paste_title&quot;</span>: <span class="hljs-string">&quot;लोड करने के लिए पाठ चिपकाएँ&quot;</span>,
+    <span class="hljs-string">&quot;paste_hint&quot;</span>: <span class="hljs-string">&quot;चालान जैसा पाठ चिपकाएँ (टैब/अल्पविराम से अलग, या “फ़ील्ड: मान” वाली पंक्तियाँ)&quot;</span>,
+    <span class="hljs-string">&quot;add_title&quot;</span>: <span class="hljs-string">&quot;आइटम जोड़ें&quot;</span>,
+    <span class="hljs-string">&quot;add_group&quot;</span>: <span class="hljs-string">&quot;समूह (पंक्ति का नाम)&quot;</span>,
+    <span class="hljs-string">&quot;add_field&quot;</span>: <span class="hljs-string">&quot;फ़ील्ड का नाम&quot;</span>,
+    <span class="hljs-string">&quot;add_value&quot;</span>: <span class="hljs-string">&quot;मूल मान&quot;</span>,
+    <span class="hljs-string">&quot;btn_ok&quot;</span>: <span class="hljs-string">&quot;OK&quot;</span>,
+    <span class="hljs-string">&quot;btn_cancel&quot;</span>: <span class="hljs-string">&quot;रद्द करें&quot;</span>,
+    <span class="hljs-string">&quot;btn_delete&quot;</span>: <span class="hljs-string">&quot;हटाएँ&quot;</span>,
+    <span class="hljs-string">&quot;edit_value_title&quot;</span>: <span class="hljs-string">&quot;मूल मान ठीक करें&quot;</span>,
+    <span class="hljs-string">&quot;edit_value_label&quot;</span>: <span class="hljs-string">&quot;मान:&quot;</span>,
+    <span class="hljs-string">&quot;load_error&quot;</span>: <span class="hljs-string">&quot;लोड नहीं हो सका: {error}&quot;</span>,
+    <span class="hljs-string">&quot;no_items_from_file&quot;</span>: <span class="hljs-string">&quot;इस फ़ाइल से कोई आइटम नहीं निकाला जा सका। आप “आइटम जोड़ें” से आइटम हाथ से जोड़ सकते हैं।&quot;</span>,
+}
 ID = {
     <span class="hljs-string">&quot;app_title&quot;</span>: <span class="hljs-string">&quot;TranscribeGuard&quot;</span>,
     <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;Mengawasi penyalinan manual Anda terhadap sumbernya&quot;</span>,
@@ -2235,8 +2343,8 @@ KO = {
 }
 
 TRANSLATIONS = {
-    <span class="hljs-string">&quot;ja&quot;</span>: JA, <span class="hljs-string">&quot;en&quot;</span>: EN, <span class="hljs-string">&quot;es&quot;</span>: ES, <span class="hljs-string">&quot;zh_CN&quot;</span>: ZH, <span class="hljs-string">&quot;fr&quot;</span>: FR, <span class="hljs-string">&quot;de&quot;</span>: DE, <span class="hljs-string">&quot;pt&quot;</span>: PT,
-    <span class="hljs-string">&quot;ru&quot;</span>: RU, <span class="hljs-string">&quot;it&quot;</span>: IT, <span class="hljs-string">&quot;tr&quot;</span>: TR, <span class="hljs-string">&quot;ar&quot;</span>: AR, <span class="hljs-string">&quot;id&quot;</span>: ID, <span class="hljs-string">&quot;ko&quot;</span>: KO,
+    <span class="hljs-string">&quot;ja&quot;</span>: JA, <span class="hljs-string">&quot;en&quot;</span>: EN, <span class="hljs-string">&quot;es&quot;</span>: ES, <span class="hljs-string">&quot;zh_CN&quot;</span>: ZH, <span class="hljs-string">&quot;zh_TW&quot;</span>: ZH_TW, <span class="hljs-string">&quot;fr&quot;</span>: FR, <span class="hljs-string">&quot;de&quot;</span>: DE, <span class="hljs-string">&quot;pt&quot;</span>: PT,
+    <span class="hljs-string">&quot;ru&quot;</span>: RU, <span class="hljs-string">&quot;it&quot;</span>: IT, <span class="hljs-string">&quot;tr&quot;</span>: TR, <span class="hljs-string">&quot;ar&quot;</span>: AR, <span class="hljs-string">&quot;hi&quot;</span>: HI, <span class="hljs-string">&quot;id&quot;</span>: ID, <span class="hljs-string">&quot;ko&quot;</span>: KO,
 }
 
 
