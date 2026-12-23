@@ -126,7 +126,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-assets-icon-ico">assets/icon.ico</a><span class="sz">92.1 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-assets-icon-png">assets/icon.png</a><span class="sz">402.8 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-cleaner-py">cleaner.py</a><span class="sz">6.6 KB</span></li>
-<li><a href="#file-i18n-data-py">i18n_data.py</a><span class="sz">45.9 KB</span></li>
+<li><a href="#file-i18n-data-py">i18n_data.py</a><span class="sz">54.8 KB</span></li>
 <li><a href="#file-MakeApp-Mac-command">MakeApp-Mac.command</a><span class="sz">3.1 KB</span></li>
 <li><a href="#file-MakeExe-Plaina-bat">MakeExe-Plaina.bat</a><span class="sz">770 B</span></li>
 <li><a href="#file-README-SOURCE-txt">README-SOURCE.txt</a><span class="sz">889 B</span></li>
@@ -150,7 +150,7 @@ Plaina
 - タスクトレイに常駐し、クリップボードの変化を監視
 - 変な改行 / 不必要なスペース / 全角半角の混在 を自動整形
 - ウィンドウを閉じてもトレイに残る（終了はトレイメニューから）
-- 画面表示は13言語に切替可能（i18n_data.py）
+- 画面表示は15言語に切替可能（i18n_data.py）
 &quot;&quot;&quot;</span>
 <span class="hljs-keyword">import</span> json
 <span class="hljs-keyword">import</span> os
@@ -825,14 +825,15 @@ _HALFWIDTH_KANA = re.<span class="hljs-built_in">compile</span>(<span class="hlj
 </section>
 <section class="filesec" id="file-i18n-data-py">
 <h2>i18n_data.py</h2>
-<div class="fmeta" data-lines="563" data-size="45.9 KB">563 行 ／ 45.9 KB</div>
+<div class="fmeta" data-lines="648" data-size="54.8 KB">648 行 ／ 54.8 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
-<span class="hljs-string">&quot;&quot;&quot;i18n dictionary for Plaina - 13 languages in the user&#x27;s specified order.&quot;&quot;&quot;</span>
-LANG_ORDER = [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
+<span class="hljs-string">&quot;&quot;&quot;i18n dictionary for Plaina - 15 languages in the user&#x27;s specified order.&quot;&quot;&quot;</span>
+LANG_ORDER = [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
 LANG_NAMES = {
-    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;日本語&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;English&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;Español&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>: <span class="hljs-string">&quot;简体中文&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;Français&quot;</span>,
+    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;日本語&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;English&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;Español&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>: <span class="hljs-string">&quot;简体中文&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>: <span class="hljs-string">&quot;繁體中文&quot;</span>,
+    <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;Français&quot;</span>,
     <span class="hljs-string">&quot;de&quot;</span>: <span class="hljs-string">&quot;Deutsch&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>: <span class="hljs-string">&quot;Português&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>: <span class="hljs-string">&quot;Русский&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;Italiano&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;Türkçe&quot;</span>,
-    <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;العربية&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;한국어&quot;</span>,
+    <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;العربية&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>: <span class="hljs-string">&quot;हिन्दी&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;한국어&quot;</span>,
 }
 <span class="hljs-comment"># Keys: every UI string goes through this dict.</span>
 <span class="hljs-comment"># Rule keys reuse the cleaner.py setting names; each rule also has a &quot;&lt;key&gt;_desc&quot; description.</span>
@@ -1004,6 +1005,48 @@ TRANSLATIONS = {
         <span class="hljs-string">&quot;notify_cleaned&quot;</span>: <span class="hljs-string">&quot;已整理文字&quot;</span>,
         <span class="hljs-string">&quot;notify_none&quot;</span>: <span class="hljs-string">&quot;尚无可恢复的文字&quot;</span>,
         <span class="hljs-string">&quot;language_label&quot;</span>: <span class="hljs-string">&quot;语言&quot;</span>,
+    },
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: {
+        <span class="hljs-string">&quot;subtitle&quot;</span>: <span class="hljs-string">&quot;複製的瞬間自動整理換行、空格和全形/半形混雜。平時駐留在系統匣中。&quot;</span>,
+        <span class="hljs-string">&quot;onoff_on&quot;</span>: <span class="hljs-string">&quot;● 自動整理：ON（複製後立即整理）&quot;</span>,
+        <span class="hljs-string">&quot;onoff_off&quot;</span>: <span class="hljs-string">&quot;○ 自動整理：OFF（已暫停）&quot;</span>,
+        <span class="hljs-string">&quot;options_title&quot;</span>: <span class="hljs-string">&quot;整理內容（只需開啟需要的項目）&quot;</span>,
+        <span class="hljs-string">&quot;join_lines&quot;</span>: <span class="hljs-string">&quot;去除多餘的換行&quot;</span>,
+        <span class="hljs-string">&quot;join_lines_desc&quot;</span>: <span class="hljs-string">&quot;連接 PDF 或網頁中在句子中間斷開的行。保留段落分隔（空行）和清單。&quot;</span>,
+        <span class="hljs-string">&quot;collapse_spaces&quot;</span>: <span class="hljs-string">&quot;連續空格/定位字元合併為一個&quot;</span>,
+        <span class="hljs-string">&quot;collapse_spaces_desc&quot;</span>: <span class="hljs-string">&quot;將多處連續的空格或定位字元合併為一個。&quot;</span>,
+        <span class="hljs-string">&quot;trim_lines&quot;</span>: <span class="hljs-string">&quot;去除行首和行尾的空格&quot;</span>,
+        <span class="hljs-string">&quot;trim_lines_desc&quot;</span>: <span class="hljs-string">&quot;刪除每行開頭和結尾多餘的空格。&quot;</span>,
+        <span class="hljs-string">&quot;fullwidth_alnum_half&quot;</span>: <span class="hljs-string">&quot;全形英數字改為半形&quot;</span>,
+        <span class="hljs-string">&quot;fullwidth_alnum_half_desc&quot;</span>: <span class="hljs-string">&quot;統一為 Ｔｅｓｔ１２３ → Test123 這樣的形式。&quot;</span>,
+        <span class="hljs-string">&quot;halfwidth_kana_full&quot;</span>: <span class="hljs-string">&quot;半形假名改為全形假名&quot;</span>,
+        <span class="hljs-string">&quot;halfwidth_kana_full_desc&quot;</span>: <span class="hljs-string">&quot;統一為 ｱｲｳｴｵ → アイウエオ 這樣的形式。&quot;</span>,
+        <span class="hljs-string">&quot;fullwidth_space_half&quot;</span>: <span class="hljs-string">&quot;全形空格改為半形空格&quot;</span>,
+        <span class="hljs-string">&quot;fullwidth_space_half_desc&quot;</span>: <span class="hljs-string">&quot;將不易察覺的全形空格（　）改為半形空格。&quot;</span>,
+        <span class="hljs-string">&quot;remove_jp_spaces&quot;</span>: <span class="hljs-string">&quot;去除日文字元之間的空格&quot;</span>,
+        <span class="hljs-string">&quot;remove_jp_spaces_desc&quot;</span>: <span class="hljs-string">&quot;去除從 PDF 複製時容易混入的日文字元之間的空格，如「こ ん に ち は」。&quot;</span>,
+        <span class="hljs-string">&quot;collapse_blank_lines&quot;</span>: <span class="hljs-string">&quot;連續空行合併為一行&quot;</span>,
+        <span class="hljs-string">&quot;collapse_blank_lines_desc&quot;</span>: <span class="hljs-string">&quot;將 3 行以上的空行合併為一個段落分隔。&quot;</span>,
+        <span class="hljs-string">&quot;notify&quot;</span>: <span class="hljs-string">&quot;整理後通知&quot;</span>,
+        <span class="hljs-string">&quot;notify_desc&quot;</span>: <span class="hljs-string">&quot;透過系統匣通知告知「已整理」。&quot;</span>,
+        <span class="hljs-string">&quot;autostart_label&quot;</span>: <span class="hljs-string">&quot;Windows 啟動時自動啟動本應用程式&quot;</span>,
+        <span class="hljs-string">&quot;test_title&quot;</span>: <span class="hljs-string">&quot;操作測試（貼到這裡即可立即看到整理結果）&quot;</span>,
+        <span class="hljs-string">&quot;input_placeholder&quot;</span>: <span class="hljs-string">&quot;把想測試的文字貼到這裡…&quot;</span>,
+        <span class="hljs-string">&quot;output_placeholder&quot;</span>: <span class="hljs-string">&quot;整理後的文字顯示在這裡&quot;</span>,
+        <span class="hljs-string">&quot;sample_btn&quot;</span>: <span class="hljs-string">&quot;插入範例&quot;</span>,
+        <span class="hljs-string">&quot;copy_btn&quot;</span>: <span class="hljs-string">&quot;複製整理後的文字&quot;</span>,
+        <span class="hljs-string">&quot;status_started&quot;</span>: <span class="hljs-string">&quot;狀態：已啟動&quot;</span>,
+        <span class="hljs-string">&quot;status_cleaned&quot;</span>: <span class="hljs-string">&quot;狀態：到目前為止已整理 {count} 次（上次：{before} 字元 → {after} 字元，{diff:+d} 字元）&quot;</span>,
+        <span class="hljs-string">&quot;status_restored&quot;</span>: <span class="hljs-string">&quot;狀態：已還原為上一次的原文&quot;</span>,
+        <span class="hljs-string">&quot;note_resident&quot;</span>: <span class="hljs-string">&quot;關閉視窗不會結束應用程式（駐留在系統匣）。要完全結束，請右鍵點選系統匣圖示 →「結束」。&quot;</span>,
+        <span class="hljs-string">&quot;tray_open_settings&quot;</span>: <span class="hljs-string">&quot;開啟設定&quot;</span>,
+        <span class="hljs-string">&quot;tray_pause_resume&quot;</span>: <span class="hljs-string">&quot;暫停 / 繼續&quot;</span>,
+        <span class="hljs-string">&quot;tray_restore&quot;</span>: <span class="hljs-string">&quot;還原為上一次的原文&quot;</span>,
+        <span class="hljs-string">&quot;tray_quit&quot;</span>: <span class="hljs-string">&quot;結束&quot;</span>,
+        <span class="hljs-string">&quot;tray_resident_msg&quot;</span>: <span class="hljs-string">&quot;已駐留在系統匣中。複製文字後將自動整理。&quot;</span>,
+        <span class="hljs-string">&quot;notify_cleaned&quot;</span>: <span class="hljs-string">&quot;已整理文字&quot;</span>,
+        <span class="hljs-string">&quot;notify_none&quot;</span>: <span class="hljs-string">&quot;尚無可還原的文字&quot;</span>,
+        <span class="hljs-string">&quot;language_label&quot;</span>: <span class="hljs-string">&quot;語言&quot;</span>,
     },
     <span class="hljs-string">&quot;fr&quot;</span>: {
         <span class="hljs-string">&quot;subtitle&quot;</span>: <span class="hljs-string">&quot;Nettoie instantanément les retours à la ligne, les espaces et le mélange pleine chasse/demi-chasse dès que vous copiez. Réside habituellement dans la zone de notification.&quot;</span>,
@@ -1298,6 +1341,48 @@ TRANSLATIONS = {
         <span class="hljs-string">&quot;notify_cleaned&quot;</span>: <span class="hljs-string">&quot;تم تنظيف النص&quot;</span>,
         <span class="hljs-string">&quot;notify_none&quot;</span>: <span class="hljs-string">&quot;لا يوجد نص لاستعادته بعد&quot;</span>,
         <span class="hljs-string">&quot;language_label&quot;</span>: <span class="hljs-string">&quot;اللغة&quot;</span>,
+    },
+    <span class="hljs-string">&quot;hi&quot;</span>: {
+        <span class="hljs-string">&quot;subtitle&quot;</span>: <span class="hljs-string">&quot;कॉपी करते ही लाइन ब्रेक, स्पेस और पूर्ण-चौड़ाई/आधी-चौड़ाई के मिश्रण को अपने आप साफ़ करता है। आमतौर पर यह टास्क ट्रे में रहता है।&quot;</span>,
+        <span class="hljs-string">&quot;onoff_on&quot;</span>: <span class="hljs-string">&quot;● स्वतः सफ़ाई: चालू (कॉपी करते ही साफ़ करता है)&quot;</span>,
+        <span class="hljs-string">&quot;onoff_off&quot;</span>: <span class="hljs-string">&quot;○ स्वतः सफ़ाई: बंद (रोका गया है)&quot;</span>,
+        <span class="hljs-string">&quot;options_title&quot;</span>: <span class="hljs-string">&quot;सफ़ाई के नियम (केवल वही चालू करें जिनकी ज़रूरत है)&quot;</span>,
+        <span class="hljs-string">&quot;join_lines&quot;</span>: <span class="hljs-string">&quot;अनावश्यक लाइन ब्रेक हटाएँ&quot;</span>,
+        <span class="hljs-string">&quot;join_lines_desc&quot;</span>: <span class="hljs-string">&quot;PDF या वेब पेजों में वाक्य के बीच टूटी पंक्तियों को जोड़ता है। पैराग्राफ़ के अलगाव (खाली पंक्तियाँ) और सूचियाँ बनी रहती हैं।&quot;</span>,
+        <span class="hljs-string">&quot;collapse_spaces&quot;</span>: <span class="hljs-string">&quot;दोहराए गए स्पेस/टैब को एक में समेटें&quot;</span>,
+        <span class="hljs-string">&quot;collapse_spaces_desc&quot;</span>: <span class="hljs-string">&quot;लगातार आए कई स्पेस या टैब को एक स्पेस में बदलता है।&quot;</span>,
+        <span class="hljs-string">&quot;trim_lines&quot;</span>: <span class="hljs-string">&quot;पंक्ति के आरंभ/अंत के स्पेस हटाएँ&quot;</span>,
+        <span class="hljs-string">&quot;trim_lines_desc&quot;</span>: <span class="hljs-string">&quot;प्रत्येक पंक्ति के आरंभ और अंत के अतिरिक्त स्पेस हटाता है।&quot;</span>,
+        <span class="hljs-string">&quot;fullwidth_alnum_half&quot;</span>: <span class="hljs-string">&quot;पूर्ण-चौड़ाई अक्षर-अंकों को आधी चौड़ाई में बदलें&quot;</span>,
+        <span class="hljs-string">&quot;fullwidth_alnum_half_desc&quot;</span>: <span class="hljs-string">&quot;Ｔｅｓｔ１２３ → Test123 जैसे वर्णों को एक समान बनाता है।&quot;</span>,
+        <span class="hljs-string">&quot;halfwidth_kana_full&quot;</span>: <span class="hljs-string">&quot;आधी-चौड़ाई काना को पूर्ण-चौड़ाई काना में बदलें&quot;</span>,
+        <span class="hljs-string">&quot;halfwidth_kana_full_desc&quot;</span>: <span class="hljs-string">&quot;ｱｲｳｴｵ → アイウエオ जैसे वर्णों को एक समान बनाता है।&quot;</span>,
+        <span class="hljs-string">&quot;fullwidth_space_half&quot;</span>: <span class="hljs-string">&quot;पूर्ण-चौड़ाई स्पेस को आधी चौड़ाई में बदलें&quot;</span>,
+        <span class="hljs-string">&quot;fullwidth_space_half_desc&quot;</span>: <span class="hljs-string">&quot;दिखने में कठिन पूर्ण-चौड़ाई स्पेस (　) को सामान्य स्पेस में बदलता है।&quot;</span>,
+        <span class="hljs-string">&quot;remove_jp_spaces&quot;</span>: <span class="hljs-string">&quot;जापानी वर्णों के बीच के स्पेस हटाएँ&quot;</span>,
+        <span class="hljs-string">&quot;remove_jp_spaces_desc&quot;</span>: <span class="hljs-string">&quot;PDF से कॉपी करते समय जापानी वर्णों के बीच आ जाने वाले स्पेस हटाता है, जैसे 「こ ん に ち は」।&quot;</span>,
+        <span class="hljs-string">&quot;collapse_blank_lines&quot;</span>: <span class="hljs-string">&quot;दोहराई गई खाली पंक्तियों को एक में समेटें&quot;</span>,
+        <span class="hljs-string">&quot;collapse_blank_lines_desc&quot;</span>: <span class="hljs-string">&quot;3 या अधिक खाली पंक्तियों को एक पैराग्राफ़ अलगाव में बदलता है।&quot;</span>,
+        <span class="hljs-string">&quot;notify&quot;</span>: <span class="hljs-string">&quot;सफ़ाई होने पर सूचित करें&quot;</span>,
+        <span class="hljs-string">&quot;notify_desc&quot;</span>: <span class="hljs-string">&quot;ट्रे सूचना के द्वारा बताता है कि पाठ साफ़ किया गया।&quot;</span>,
+        <span class="hljs-string">&quot;autostart_label&quot;</span>: <span class="hljs-string">&quot;Windows शुरू होने पर इस ऐप को भी अपने आप शुरू करें&quot;</span>,
+        <span class="hljs-string">&quot;test_title&quot;</span>: <span class="hljs-string">&quot;कार्य परीक्षण (यहाँ चिपकाएँ और साफ़ किया गया परिणाम तुरंत देखें)&quot;</span>,
+        <span class="hljs-string">&quot;input_placeholder&quot;</span>: <span class="hljs-string">&quot;जिस पाठ का परीक्षण करना है, उसे यहाँ चिपकाएँ…&quot;</span>,
+        <span class="hljs-string">&quot;output_placeholder&quot;</span>: <span class="hljs-string">&quot;साफ़ किया गया पाठ यहाँ दिखाई देता है&quot;</span>,
+        <span class="hljs-string">&quot;sample_btn&quot;</span>: <span class="hljs-string">&quot;नमूना डालें&quot;</span>,
+        <span class="hljs-string">&quot;copy_btn&quot;</span>: <span class="hljs-string">&quot;साफ़ किया गया पाठ कॉपी करें&quot;</span>,
+        <span class="hljs-string">&quot;status_started&quot;</span>: <span class="hljs-string">&quot;स्थिति: शुरू हो गया&quot;</span>,
+        <span class="hljs-string">&quot;status_cleaned&quot;</span>: <span class="hljs-string">&quot;स्थिति: अब तक {count} बार सफ़ाई हुई (पिछली बार: {before} वर्ण → {after} वर्ण, {diff:+d} वर्ण)&quot;</span>,
+        <span class="hljs-string">&quot;status_restored&quot;</span>: <span class="hljs-string">&quot;स्थिति: पिछला मूल पाठ बहाल किया गया&quot;</span>,
+        <span class="hljs-string">&quot;note_resident&quot;</span>: <span class="hljs-string">&quot;विंडो बंद करने से ऐप बंद नहीं होता (यह टास्क ट्रे में रहता है)। पूरी तरह बंद करने के लिए ट्रे आइकन पर दायाँ क्लिक करें → “बंद करें”।&quot;</span>,
+        <span class="hljs-string">&quot;tray_open_settings&quot;</span>: <span class="hljs-string">&quot;सेटिंग खोलें&quot;</span>,
+        <span class="hljs-string">&quot;tray_pause_resume&quot;</span>: <span class="hljs-string">&quot;रोकें / फिर शुरू करें&quot;</span>,
+        <span class="hljs-string">&quot;tray_restore&quot;</span>: <span class="hljs-string">&quot;पिछला मूल पाठ बहाल करें&quot;</span>,
+        <span class="hljs-string">&quot;tray_quit&quot;</span>: <span class="hljs-string">&quot;बंद करें&quot;</span>,
+        <span class="hljs-string">&quot;tray_resident_msg&quot;</span>: <span class="hljs-string">&quot;टास्क ट्रे में चल रहा है। पाठ कॉपी करें, वह अपने आप साफ़ हो जाएगा।&quot;</span>,
+        <span class="hljs-string">&quot;notify_cleaned&quot;</span>: <span class="hljs-string">&quot;पाठ साफ़ किया गया&quot;</span>,
+        <span class="hljs-string">&quot;notify_none&quot;</span>: <span class="hljs-string">&quot;अभी बहाल करने के लिए कोई पाठ नहीं है&quot;</span>,
+        <span class="hljs-string">&quot;language_label&quot;</span>: <span class="hljs-string">&quot;भाषा&quot;</span>,
     },
     <span class="hljs-string">&quot;id&quot;</span>: {
         <span class="hljs-string">&quot;subtitle&quot;</span>: <span class="hljs-string">&quot;Membersihkan jeda baris, spasi, dan campuran huruf lebar penuh/setengah secara otomatis pada saat Anda menyalin. Biasanya menetap di baki sistem.&quot;</span>,
@@ -1839,8 +1924,8 @@ sys.path.insert(<span class="hljs-number">0</span>, os.path.join(os.path.dirname
 
 
 <span class="hljs-keyword">def</span> <span class="hljs-title function_">test_i18n_completeness</span>():
-    <span class="hljs-comment"># 13言語すべてがそろっていること</span>
-    <span class="hljs-keyword">assert</span> LANG_ORDER == [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
+    <span class="hljs-comment"># 15言語すべてがそろっていること</span>
+    <span class="hljs-keyword">assert</span> LANG_ORDER == [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
     <span class="hljs-keyword">assert</span> <span class="hljs-built_in">set</span>(TRANSLATIONS.keys()) == <span class="hljs-built_in">set</span>(LANG_ORDER)
     <span class="hljs-keyword">assert</span> <span class="hljs-built_in">set</span>(LANG_NAMES.keys()) == <span class="hljs-built_in">set</span>(LANG_ORDER)
     base_keys = <span class="hljs-built_in">set</span>(TRANSLATIONS[<span class="hljs-string">&quot;ja&quot;</span>].keys())
