@@ -128,7 +128,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-assets-icon-png">assets/icon.png</a><span class="sz">53.1 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-core-py">core.py</a><span class="sz">29.1 KB</span></li>
 <li><a href="#file-core-checks-py">core_checks.py</a><span class="sz">26.7 KB</span></li>
-<li><a href="#file-i18n-py">i18n.py</a><span class="sz">121.9 KB</span></li>
+<li><a href="#file-i18n-py">i18n.py</a><span class="sz">145.9 KB</span></li>
 <li><a href="#file-MakeApp-Mac-command">MakeApp-Mac.command</a><span class="sz">2.7 KB</span></li>
 <li><a href="#file-README-SOURCE-txt">README-SOURCE.txt</a><span class="sz">1.1 KB</span></li>
 <li><a href="#file-README-txt">README.txt</a><span class="sz">9.2 KB</span></li>
@@ -879,7 +879,7 @@ APP_VERSION = <span class="hljs-string">&quot;1.1.0&quot;</span>
 </section>
 <section class="filesec" id="file-core-py">
 <h2>core.py</h2>
-<div class="fmeta" data-lines="818" data-size="29.1 KB">818 行 ／ 29.1 KB</div>
+<div class="fmeta" data-lines="819" data-size="29.1 KB">819 行 ／ 29.1 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
 <span class="hljs-string">&quot;&quot;&quot;Pre-send checker core: extraction + file readers.
 
@@ -1243,9 +1243,10 @@ _DOC_LABEL = (<span class="hljs-string">r&quot;(?:請求書番号|請求番号|�
 _TESS_ENV_VARS = (<span class="hljs-string">&quot;TASHIKAMAIL_TESSERACT_CMD&quot;</span>, <span class="hljs-string">&quot;TASHIKAMAIL_TESSERACT&quot;</span>)
 
 UI_TO_TESS = {
-    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;jpn&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;eng&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;spa&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>: <span class="hljs-string">&quot;chi_sim&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;fra&quot;</span>,
+    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;jpn&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;eng&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;spa&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>: <span class="hljs-string">&quot;chi_sim&quot;</span>,
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: <span class="hljs-string">&quot;chi_tra&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;fra&quot;</span>,
     <span class="hljs-string">&quot;de&quot;</span>: <span class="hljs-string">&quot;deu&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>: <span class="hljs-string">&quot;por&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>: <span class="hljs-string">&quot;rus&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;ita&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;tur&quot;</span>,
-    <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;ara&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;ind&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;kor&quot;</span>,
+    <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;ara&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>: <span class="hljs-string">&quot;hin&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;ind&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;kor&quot;</span>,
 }
 
 IMAGE_EXTS = {<span class="hljs-string">&quot;.png&quot;</span>, <span class="hljs-string">&quot;.jpg&quot;</span>, <span class="hljs-string">&quot;.jpeg&quot;</span>, <span class="hljs-string">&quot;.tif&quot;</span>, <span class="hljs-string">&quot;.tiff&quot;</span>, <span class="hljs-string">&quot;.bmp&quot;</span>, <span class="hljs-string">&quot;.gif&quot;</span>,
@@ -2363,18 +2364,19 @@ _VERSION_RE = re.<span class="hljs-built_in">compile</span>(<span class="hljs-st
 </section>
 <section class="filesec" id="file-i18n-py">
 <h2>i18n.py</h2>
-<div class="fmeta" data-lines="1630" data-size="121.9 KB">1630 行 ／ 121.9 KB</div>
+<div class="fmeta" data-lines="1888" data-size="145.9 KB">1888 行 ／ 145.9 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
-<span class="hljs-string">&quot;&quot;&quot;i18n for TashikaMail - 13 languages, same structure/order as the
+<span class="hljs-string">&quot;&quot;&quot;i18n for TashikaMail - 15 languages, same structure/order as the
 user&#x27;s other apps. The app title itself comes from appinfo.py
 (Japanese UI: the Japanese name; other languages: TashikaMail).&quot;&quot;&quot;</span>
 
-LANG_ORDER = [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>,
-              <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
+LANG_ORDER = [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>,
+              <span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
 LANG_NAMES = {
     <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;日本語&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;English&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;Español&quot;</span>, <span class="hljs-string">&quot;zh_CN&quot;</span>: <span class="hljs-string">&quot;简体中文&quot;</span>,
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: <span class="hljs-string">&quot;繁體中文&quot;</span>,
     <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;Français&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>: <span class="hljs-string">&quot;Deutsch&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>: <span class="hljs-string">&quot;Português&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>: <span class="hljs-string">&quot;Русский&quot;</span>,
-    <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;Italiano&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;Türkçe&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;العربية&quot;</span>,
+    <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;Italiano&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;Türkçe&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;العربية&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>: <span class="hljs-string">&quot;हिन्दी&quot;</span>,
     <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;한국어&quot;</span>,
 }
 RTL_LANGS = {<span class="hljs-string">&quot;ar&quot;</span>}
@@ -2869,6 +2871,139 @@ ZH_CN = {
     <span class="hljs-string">&quot;ocr_badge&quot;</span>: <span class="hljs-string">&quot;（OCR读取）&quot;</span>,
     <span class="hljs-string">&quot;progress_checking&quot;</span>: <span class="hljs-string">&quot;正在检查…（OCR处理可能需要一些时间）&quot;</span>,
     <span class="hljs-string">&quot;progress_reading&quot;</span>: <span class="hljs-string">&quot;正在读取: {file}&quot;</span>,
+}
+
+ZH_TW = {
+    <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;在傳送報價單和發票郵件之前先檢查一遍&quot;</span>,
+    <span class="hljs-string">&quot;lang_label&quot;</span>: <span class="hljs-string">&quot;顯示語言:&quot;</span>,
+    <span class="hljs-string">&quot;hdr_input&quot;</span>: <span class="hljs-string">&quot;✉️ 郵件內容&quot;</span>,
+    <span class="hljs-string">&quot;hdr_attach&quot;</span>: <span class="hljs-string">&quot;📎 附件&quot;</span>,
+    <span class="hljs-string">&quot;hdr_expected&quot;</span>: <span class="hljs-string">&quot;✅ 期望值（可選）&quot;</span>,
+    <span class="hljs-string">&quot;hdr_results&quot;</span>: <span class="hljs-string">&quot;🚦 檢查結果&quot;</span>,
+    <span class="hljs-string">&quot;lbl_to&quot;</span>: <span class="hljs-string">&quot;收件人電子郵件地址&quot;</span>,
+    <span class="hljs-string">&quot;lbl_subject&quot;</span>: <span class="hljs-string">&quot;主題&quot;</span>,
+    <span class="hljs-string">&quot;lbl_body&quot;</span>: <span class="hljs-string">&quot;正文&quot;</span>,
+    <span class="hljs-string">&quot;lbl_country&quot;</span>: <span class="hljs-string">&quot;對方國家（用於檔名亂碼檢查）&quot;</span>,
+    <span class="hljs-string">&quot;lbl_exp_company&quot;</span>: <span class="hljs-string">&quot;期望的公司名稱&quot;</span>,
+    <span class="hljs-string">&quot;lbl_exp_domain&quot;</span>: <span class="hljs-string">&quot;期望的域名&quot;</span>,
+    <span class="hljs-string">&quot;lbl_exp_amount&quot;</span>: <span class="hljs-string">&quot;期望的金額&quot;</span>,
+    <span class="hljs-string">&quot;lbl_exp_date&quot;</span>: <span class="hljs-string">&quot;期望的日期&quot;</span>,
+    <span class="hljs-string">&quot;lbl_exp_docnum&quot;</span>: <span class="hljs-string">&quot;期望的單據編號&quot;</span>,
+    <span class="hljs-string">&quot;expected_hint&quot;</span>: <span class="hljs-string">&quot;填寫的專案將優先作為對照基準；留空的專案只在正文與附件之間相互核對。&quot;</span>,
+    <span class="hljs-string">&quot;ph_to&quot;</span>: <span class="hljs-string">&quot;例: taro@example.co.jp, hanako@example.com&quot;</span>,
+    <span class="hljs-string">&quot;btn_open_body&quot;</span>: <span class="hljs-string">&quot;📂 開啟正文 / EML 檔案&quot;</span>,
+    <span class="hljs-string">&quot;btn_add_files&quot;</span>: <span class="hljs-string">&quot;＋ 新增附件&quot;</span>,
+    <span class="hljs-string">&quot;btn_remove_file&quot;</span>: <span class="hljs-string">&quot;刪除所選&quot;</span>,
+    <span class="hljs-string">&quot;btn_check&quot;</span>: <span class="hljs-string">&quot;🔍 開始檢查&quot;</span>,
+    <span class="hljs-string">&quot;btn_export_rename&quot;</span>: <span class="hljs-string">&quot;💾 以安全檔名匯出副本&quot;</span>,
+    <span class="hljs-string">&quot;btn_clear&quot;</span>: <span class="hljs-string">&quot;全部清空&quot;</span>,
+    <span class="hljs-string">&quot;drop_hint&quot;</span>: <span class="hljs-string">&quot;可將檔案拖放到這裡（.eml 會自動拆分為收件人/主題/正文/附件）&quot;</span>,
+    <span class="hljs-string">&quot;overall_none&quot;</span>: <span class="hljs-string">&quot;尚未檢查&quot;</span>,
+    <span class="hljs-string">&quot;overall_green&quot;</span>: <span class="hljs-string">&quot;🟢 沒有問題&quot;</span>,
+    <span class="hljs-string">&quot;overall_yellow&quot;</span>: <span class="hljs-string">&quot;🟡 需要注意&quot;</span>,
+    <span class="hljs-string">&quot;overall_red&quot;</span>: <span class="hljs-string">&quot;🔴 建議暫緩傳送&quot;</span>,
+    <span class="hljs-string">&quot;overall_hint_green&quot;</span>: <span class="hljs-string">&quot;在已檢查的範圍內沒有發現問題。傳送前請仍由本人最後目視確認。&quot;</span>,
+    <span class="hljs-string">&quot;overall_hint_yellow&quot;</span>: <span class="hljs-string">&quot;有一些需要注意的點。請先閱讀下面的理由，再決定是否傳送。&quot;</span>,
+    <span class="hljs-string">&quot;overall_hint_red&quot;</span>: <span class="hljs-string">&quot;發現了嚴重的不一致。傳送前請務必修正。&quot;</span>,
+    <span class="hljs-string">&quot;col_level&quot;</span>: <span class="hljs-string">&quot;判定&quot;</span>,
+    <span class="hljs-string">&quot;col_check&quot;</span>: <span class="hljs-string">&quot;檢查專案&quot;</span>,
+    <span class="hljs-string">&quot;col_reason&quot;</span>: <span class="hljs-string">&quot;理由&quot;</span>,
+    <span class="hljs-string">&quot;col_evidence&quot;</span>: <span class="hljs-string">&quot;依據&quot;</span>,
+    <span class="hljs-string">&quot;level_green&quot;</span>: <span class="hljs-string">&quot;🟢 正常&quot;</span>,
+    <span class="hljs-string">&quot;level_yellow&quot;</span>: <span class="hljs-string">&quot;🟡 注意&quot;</span>,
+    <span class="hljs-string">&quot;level_red&quot;</span>: <span class="hljs-string">&quot;🔴 停止&quot;</span>,
+    <span class="hljs-string">&quot;chk_attach&quot;</span>: <span class="hljs-string">&quot;附件&quot;</span>,
+    <span class="hljs-string">&quot;chk_amount&quot;</span>: <span class="hljs-string">&quot;金額&quot;</span>,
+    <span class="hljs-string">&quot;chk_date&quot;</span>: <span class="hljs-string">&quot;日期&quot;</span>,
+    <span class="hljs-string">&quot;chk_company&quot;</span>: <span class="hljs-string">&quot;公司名稱&quot;</span>,
+    <span class="hljs-string">&quot;chk_docnum&quot;</span>: <span class="hljs-string">&quot;單據編號&quot;</span>,
+    <span class="hljs-string">&quot;chk_domain&quot;</span>: <span class="hljs-string">&quot;收件人域名&quot;</span>,
+    <span class="hljs-string">&quot;chk_version&quot;</span>: <span class="hljs-string">&quot;舊版本風險&quot;</span>,
+    <span class="hljs-string">&quot;chk_filename&quot;</span>: <span class="hljs-string">&quot;檔名安全性&quot;</span>,
+    <span class="hljs-string">&quot;chk_readable&quot;</span>: <span class="hljs-string">&quot;附件可讀性&quot;</span>,
+    <span class="hljs-string">&quot;footer_note&quot;</span>: <span class="hljs-string">&quot;本應用不會傳送郵件，只負責檢查；是否傳送由使用者本人在自己的郵件軟體中決定。圖片和掃描版PDF會透過內建OCR（Tesseract）讀取，但OCR可能出現誤讀。請將OCR讀取的數字與原件核對。&quot;</span>,
+    <span class="hljs-string">&quot;ocr_mac_missing&quot;</span>: <span class="hljs-string">&quot;[Mac] 未找到用於圖片和掃描PDF的 OCR 引擎 Tesseract。要啟用 OCR，請在終端執行“brew install tesseract tesseract-lang”（需要 Homebrew）。其他功能可正常使用。&quot;</span>,
+    <span class="hljs-string">&quot;body_label&quot;</span>: <span class="hljs-string">&quot;正文&quot;</span>,
+    <span class="hljs-string">&quot;att_label&quot;</span>: <span class="hljs-string">&quot;附件&quot;</span>,
+    <span class="hljs-string">&quot;lbl_suggestions&quot;</span>: <span class="hljs-string">&quot;建議的安全檔名：&quot;</span>,
+    <span class="hljs-string">&quot;att_none&quot;</span>: <span class="hljs-string">&quot;尚無附件&quot;</span>,
+    <span class="hljs-string">&quot;att_count&quot;</span>: <span class="hljs-string">&quot;附件 {count} 個&quot;</span>,
+    <span class="hljs-string">&quot;dlg_open_body&quot;</span>: <span class="hljs-string">&quot;選擇正文或 EML 檔案&quot;</span>,
+    <span class="hljs-string">&quot;dlg_open_att&quot;</span>: <span class="hljs-string">&quot;選擇附件檔案&quot;</span>,
+    <span class="hljs-string">&quot;dlg_export&quot;</span>: <span class="hljs-string">&quot;選擇副本儲存資料夾&quot;</span>,
+    <span class="hljs-string">&quot;msg_exported&quot;</span>: <span class="hljs-string">&quot;已匯出 {count} 個檔案&quot;</span>,
+    <span class="hljs-string">&quot;filter_files&quot;</span>: <span class="hljs-string">&quot;檔案 (*.eml *.txt *.pdf *.xlsx *.csv *.docx)&quot;</span>,
+    <span class="hljs-string">&quot;c_JP&quot;</span>: <span class="hljs-string">&quot;日本&quot;</span>,
+    <span class="hljs-string">&quot;c_US&quot;</span>: <span class="hljs-string">&quot;美國&quot;</span>,
+    <span class="hljs-string">&quot;c_GB&quot;</span>: <span class="hljs-string">&quot;英國&quot;</span>,
+    <span class="hljs-string">&quot;c_DE&quot;</span>: <span class="hljs-string">&quot;德國&quot;</span>,
+    <span class="hljs-string">&quot;c_FR&quot;</span>: <span class="hljs-string">&quot;法國&quot;</span>,
+    <span class="hljs-string">&quot;c_CN&quot;</span>: <span class="hljs-string">&quot;中國&quot;</span>,
+    <span class="hljs-string">&quot;c_KR&quot;</span>: <span class="hljs-string">&quot;韓國&quot;</span>,
+    <span class="hljs-string">&quot;c_ES&quot;</span>: <span class="hljs-string">&quot;西班牙&quot;</span>,
+    <span class="hljs-string">&quot;c_IT&quot;</span>: <span class="hljs-string">&quot;義大利&quot;</span>,
+    <span class="hljs-string">&quot;c_PT&quot;</span>: <span class="hljs-string">&quot;葡萄牙&quot;</span>,
+    <span class="hljs-string">&quot;c_RU&quot;</span>: <span class="hljs-string">&quot;俄羅斯&quot;</span>,
+    <span class="hljs-string">&quot;c_TR&quot;</span>: <span class="hljs-string">&quot;土耳其&quot;</span>,
+    <span class="hljs-string">&quot;c_ID&quot;</span>: <span class="hljs-string">&quot;印度尼西亞&quot;</span>,
+    <span class="hljs-string">&quot;c_OTHER&quot;</span>: <span class="hljs-string">&quot;其他（國際）&quot;</span>,
+    <span class="hljs-string">&quot;r_attach_missing&quot;</span>: <span class="hljs-string">&quot;正文提到了附件或單據，但沒有任何附件（可能漏附）&quot;</span>,
+    <span class="hljs-string">&quot;r_attach_no_mention&quot;</span>: <span class="hljs-string">&quot;有 {count} 個附件，但正文完全沒有提到附件或單據&quot;</span>,
+    <span class="hljs-string">&quot;r_attach_none_no_mention&quot;</span>: <span class="hljs-string">&quot;沒有附件，正文也沒有提到——請確認這封郵件是否真的不需要附件&quot;</span>,
+    <span class="hljs-string">&quot;r_attach_ok&quot;</span>: <span class="hljs-string">&quot;有 {count} 個附件，與正文的描述一致&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_expected_mismatch&quot;</span>: <span class="hljs-string">&quot;有些金額與期望金額 {expected} 不符&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_expected_ok&quot;</span>: <span class="hljs-string">&quot;金額與期望值 {expected} 一致&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_none&quot;</span>: <span class="hljs-string">&quot;正文和附件中都讀不到金額&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_att_none&quot;</span>: <span class="hljs-string">&quot;正文中有金額，但附件中讀不到金額&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_body_none&quot;</span>: <span class="hljs-string">&quot;附件中有金額，但正文中沒有金額&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_mismatch&quot;</span>: <span class="hljs-string">&quot;正文與附件的合計金額不一致&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_unmatched&quot;</span>: <span class="hljs-string">&quot;存在金額，但無法確認有相互一致的合計金額&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_ok&quot;</span>: <span class="hljs-string">&quot;金額一致（正文：{body}）&quot;</span>,
+    <span class="hljs-string">&quot;r_date_expected_mismatch&quot;</span>: <span class="hljs-string">&quot;有些日期與期望日期 {expected} 不同&quot;</span>,
+    <span class="hljs-string">&quot;r_date_expected_ok&quot;</span>: <span class="hljs-string">&quot;日期與期望日期 {expected} 不矛盾&quot;</span>,
+    <span class="hljs-string">&quot;r_date_none&quot;</span>: <span class="hljs-string">&quot;沒有找到日期&quot;</span>,
+    <span class="hljs-string">&quot;r_date_deadline_mismatch&quot;</span>: <span class="hljs-string">&quot;重要日期（付款期限/有效期）在正文與附件之間不一致&quot;</span>,
+    <span class="hljs-string">&quot;r_date_mismatch&quot;</span>: <span class="hljs-string">&quot;正文與附件的日期不一致&quot;</span>,
+    <span class="hljs-string">&quot;r_date_ok&quot;</span>: <span class="hljs-string">&quot;日期沒有不一致&quot;</span>,
+    <span class="hljs-string">&quot;r_company_expected_ok&quot;</span>: <span class="hljs-string">&quot;找到了期望的公司“{company}”&quot;</span>,
+    <span class="hljs-string">&quot;r_company_expected_notfound&quot;</span>: <span class="hljs-string">&quot;在正文和附件中都找不到期望的公司“{company}”&quot;</span>,
+    <span class="hljs-string">&quot;r_company_none&quot;</span>: <span class="hljs-string">&quot;沒有找到公司名稱&quot;</span>,
+    <span class="hljs-string">&quot;r_company_att_none&quot;</span>: <span class="hljs-string">&quot;附件“{file}”中讀不到公司名稱&quot;</span>,
+    <span class="hljs-string">&quot;r_company_mismatch&quot;</span>: <span class="hljs-string">&quot;正文與附件中出現了不同的公司名稱（可能發錯物件或用錯單據）&quot;</span>,
+    <span class="hljs-string">&quot;r_company_script&quot;</span>: <span class="hljs-string">&quot;正文與附件的公司名稱使用了不同的文字型系，無法做完全一致確認&quot;</span>,
+    <span class="hljs-string">&quot;r_company_ok&quot;</span>: <span class="hljs-string">&quot;公司名稱一致&quot;</span>,
+    <span class="hljs-string">&quot;r_docnum_expected_ok&quot;</span>: <span class="hljs-string">&quot;單據編號與期望值“{docnum}”一致&quot;</span>,
+    <span class="hljs-string">&quot;r_docnum_expected_mismatch&quot;</span>: <span class="hljs-string">&quot;在正文和附件中找不到期望的單據編號“{docnum}”&quot;</span>,
+    <span class="hljs-string">&quot;r_docnum_none&quot;</span>: <span class="hljs-string">&quot;沒有找到單據編號&quot;</span>,
+    <span class="hljs-string">&quot;r_docnum_mismatch&quot;</span>: <span class="hljs-string">&quot;正文與附件的單據編號不一致&quot;</span>,
+    <span class="hljs-string">&quot;r_docnum_ok&quot;</span>: <span class="hljs-string">&quot;單據編號一致&quot;</span>,
+    <span class="hljs-string">&quot;r_no_recipient&quot;</span>: <span class="hljs-string">&quot;尚未輸入收件人電子郵件地址&quot;</span>,
+    <span class="hljs-string">&quot;r_domain_expected_mismatch&quot;</span>: <span class="hljs-string">&quot;收件人域名與期望域名“{expected}”不同&quot;</span>,
+    <span class="hljs-string">&quot;r_domain_expected_ok&quot;</span>: <span class="hljs-string">&quot;收件人域名與“{expected}”一致&quot;</span>,
+    <span class="hljs-string">&quot;r_domain_freemail&quot;</span>: <span class="hljs-string">&quot;“{domain}”是免費郵箱域名，無法從域名驗證公司&quot;</span>,
+    <span class="hljs-string">&quot;r_domain_mismatch&quot;</span>: <span class="hljs-string">&quot;域名“{domain}”不包含公司名稱的任何元素（也可能是集團公司，不能斷定）&quot;</span>,
+    <span class="hljs-string">&quot;r_domain_unverifiable&quot;</span>: <span class="hljs-string">&quot;沒有可用的拉丁字母公司名稱來驗證域名“{domain}”&quot;</span>,
+    <span class="hljs-string">&quot;r_domain_ok&quot;</span>: <span class="hljs-string">&quot;收件人域名與公司名稱一致&quot;</span>,
+    <span class="hljs-string">&quot;r_version_duplicate&quot;</span>: <span class="hljs-string">&quot;多個附件看起來是同一份單據（可能混入了不同版本）&quot;</span>,
+    <span class="hljs-string">&quot;r_version_filename_old&quot;</span>: <span class="hljs-string">&quot;“{file}”檔名中的日期 {filedate} 早於內容中的最新日期 {newest}（可能是舊版本）&quot;</span>,
+    <span class="hljs-string">&quot;r_version_draft&quot;</span>: <span class="hljs-string">&quot;“{file}”包含“{token}”，提示這可能是草稿或舊版本&quot;</span>,
+    <span class="hljs-string">&quot;r_version_token&quot;</span>: <span class="hljs-string">&quot;“{file}”包含版本標記——請確認它是不是最新版本&quot;</span>,
+    <span class="hljs-string">&quot;r_version_mtime&quot;</span>: <span class="hljs-string">&quot;“{file}”最後修改於 {mtime}，遠早於其內容中的日期&quot;</span>,
+    <span class="hljs-string">&quot;r_version_ok&quot;</span>: <span class="hljs-string">&quot;沒有發現舊版本的跡象&quot;</span>,
+    <span class="hljs-string">&quot;r_filename_japanese&quot;</span>: <span class="hljs-string">&quot;“{file}”是日文檔名，在對方國家可能出現亂碼&quot;</span>,
+    <span class="hljs-string">&quot;r_filename_unencodable&quot;</span>: <span class="hljs-string">&quot;“{file}”包含對方國家編碼無法表示的字元&quot;</span>,
+    <span class="hljs-string">&quot;r_filename_emoji&quot;</span>: <span class="hljs-string">&quot;“{file}”包含表情符號、平臺相關字元或半形假名&quot;</span>,
+    <span class="hljs-string">&quot;r_filename_forbidden&quot;</span>: <span class="hljs-string">&quot;“{file}”包含全形空格或可能無法使用的字元/格式&quot;</span>,
+    <span class="hljs-string">&quot;r_filename_long&quot;</span>: <span class="hljs-string">&quot;“{file}”的檔名過長&quot;</span>,
+    <span class="hljs-string">&quot;r_filename_ok&quot;</span>: <span class="hljs-string">&quot;檔名沒有發現問題&quot;</span>,
+    <span class="hljs-string">&quot;r_unreadable&quot;</span>: <span class="hljs-string">&quot;無法讀取“{file}”的文字（圖片/掃描件？）。請親自確認其內容&quot;</span>,
+    <span class="hljs-string">&quot;r_readable_ok&quot;</span>: <span class="hljs-string">&quot;所有附件的文字都能讀取&quot;</span>,
+    <span class="hljs-string">&quot;chk_ocr&quot;</span>: <span class="hljs-string">&quot;OCR提示&quot;</span>,
+    <span class="hljs-string">&quot;r_read_via_ocr&quot;</span>: <span class="hljs-string">&quot;附件“{file}”已透過OCR讀取&quot;</span>,
+    <span class="hljs-string">&quot;r_ocr_caution&quot;</span>: <span class="hljs-string">&quot;OCR讀取的數字請與原件核對（檔案: {files}）&quot;</span>,
+    <span class="hljs-string">&quot;ocr_badge&quot;</span>: <span class="hljs-string">&quot;（OCR讀取）&quot;</span>,
+    <span class="hljs-string">&quot;progress_checking&quot;</span>: <span class="hljs-string">&quot;正在檢查…（OCR處理可能需要一些時間）&quot;</span>,
+    <span class="hljs-string">&quot;progress_reading&quot;</span>: <span class="hljs-string">&quot;正在讀取: {file}&quot;</span>,
 }
 
 FR = {
@@ -3733,6 +3868,129 @@ AR = {
     <span class="hljs-string">&quot;progress_reading&quot;</span>: <span class="hljs-string">&quot;جارٍ قراءة: {file}&quot;</span>,
 }
 
+HI = {
+    <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;कोटेशन और इनवॉइस वाले ईमेल भेजने से पहले जाँचें&quot;</span>,
+    <span class="hljs-string">&quot;lang_label&quot;</span>: <span class="hljs-string">&quot;भाषा:&quot;</span>,
+    <span class="hljs-string">&quot;hdr_input&quot;</span>: <span class="hljs-string">&quot;✉️ ईमेल की सामग्री&quot;</span>,
+    <span class="hljs-string">&quot;hdr_attach&quot;</span>: <span class="hljs-string">&quot;📎 अटैचमेंट&quot;</span>,
+    <span class="hljs-string">&quot;hdr_expected&quot;</span>: <span class="hljs-string">&quot;✅ अपेक्षित मान (वैकल्पिक)&quot;</span>,
+    <span class="hljs-string">&quot;hdr_results&quot;</span>: <span class="hljs-string">&quot;🚦 जाँच के परिणाम&quot;</span>,
+    <span class="hljs-string">&quot;lbl_to&quot;</span>: <span class="hljs-string">&quot;प्राप्तकर्ता का ईमेल पता&quot;</span>,
+    <span class="hljs-string">&quot;lbl_subject&quot;</span>: <span class="hljs-string">&quot;विषय&quot;</span>,
+    <span class="hljs-string">&quot;lbl_body&quot;</span>: <span class="hljs-string">&quot;मुख्य भाग&quot;</span>,
+    <span class="hljs-string">&quot;lbl_country&quot;</span>: <span class="hljs-string">&quot;प्राप्तकर्ता का देश (फ़ाइल नाम जाँच के लिए)&quot;</span>,
+    <span class="hljs-string">&quot;lbl_exp_company&quot;</span>: <span class="hljs-string">&quot;अपेक्षित कंपनी&quot;</span>,
+    <span class="hljs-string">&quot;lbl_exp_domain&quot;</span>: <span class="hljs-string">&quot;अपेक्षित डोमेन&quot;</span>,
+    <span class="hljs-string">&quot;lbl_exp_amount&quot;</span>: <span class="hljs-string">&quot;अपेक्षित राशि&quot;</span>,
+    <span class="hljs-string">&quot;lbl_exp_date&quot;</span>: <span class="hljs-string">&quot;अपेक्षित तारीख़&quot;</span>,
+    <span class="hljs-string">&quot;lbl_exp_docnum&quot;</span>: <span class="hljs-string">&quot;अपेक्षित दस्तावेज़ संख्या&quot;</span>,
+    <span class="hljs-string">&quot;expected_hint&quot;</span>: <span class="hljs-string">&quot;भरे गए फ़ील्ड को सबसे पहले संदर्भ के रूप में उपयोग किया जाता है। खाली फ़ील्ड की जाँच केवल मुख्य भाग और अटैचमेंट के बीच आपस में की जाती है।&quot;</span>,
+    <span class="hljs-string">&quot;ph_to&quot;</span>: <span class="hljs-string">&quot;उदा. taro@example.co.jp, hanako@example.com&quot;</span>,
+    <span class="hljs-string">&quot;btn_open_body&quot;</span>: <span class="hljs-string">&quot;📂 मुख्य भाग / EML फ़ाइल खोलें&quot;</span>,
+    <span class="hljs-string">&quot;btn_add_files&quot;</span>: <span class="hljs-string">&quot;＋ अटैचमेंट जोड़ें&quot;</span>,
+    <span class="hljs-string">&quot;btn_remove_file&quot;</span>: <span class="hljs-string">&quot;चुना हुआ हटाएँ&quot;</span>,
+    <span class="hljs-string">&quot;btn_check&quot;</span>: <span class="hljs-string">&quot;🔍 जाँच करें&quot;</span>,
+    <span class="hljs-string">&quot;btn_export_rename&quot;</span>: <span class="hljs-string">&quot;💾 सुरक्षित नामों से प्रतियाँ निर्यात करें&quot;</span>,
+    <span class="hljs-string">&quot;btn_clear&quot;</span>: <span class="hljs-string">&quot;सब कुछ साफ़ करें&quot;</span>,
+    <span class="hljs-string">&quot;drop_hint&quot;</span>: <span class="hljs-string">&quot;फ़ाइलें यहाँ छोड़ें (.eml फ़ाइल अपने आप प्राप्तकर्ता / विषय / मुख्य भाग / अटैचमेंट में बँट जाती है)&quot;</span>,
+    <span class="hljs-string">&quot;overall_none&quot;</span>: <span class="hljs-string">&quot;अभी जाँच नहीं हुई&quot;</span>,
+    <span class="hljs-string">&quot;overall_green&quot;</span>: <span class="hljs-string">&quot;🟢 कोई समस्या नहीं मिली&quot;</span>,
+    <span class="hljs-string">&quot;overall_yellow&quot;</span>: <span class="hljs-string">&quot;🟡 ध्यान देने की ज़रूरत है&quot;</span>,
+    <span class="hljs-string">&quot;overall_red&quot;</span>: <span class="hljs-string">&quot;🔴 अभी न भेजना ही बेहतर है&quot;</span>,
+    <span class="hljs-string">&quot;overall_hint_green&quot;</span>: <span class="hljs-string">&quot;जाँचे गए दायरे में कोई समस्या नहीं मिली। फिर भी भेजने से पहले अंतिम बार स्वयं देखकर पुष्टि करें।&quot;</span>,
+    <span class="hljs-string">&quot;overall_hint_yellow&quot;</span>: <span class="hljs-string">&quot;कुछ बिंदुओं पर ध्यान देना ज़रूरी है। भेजने का निर्णय लेने से पहले नीचे दिए कारण पढ़ें।&quot;</span>,
+    <span class="hljs-string">&quot;overall_hint_red&quot;</span>: <span class="hljs-string">&quot;गंभीर बेमेल मिले हैं। भेजने से पहले उन्हें ठीक करें।&quot;</span>,
+    <span class="hljs-string">&quot;col_level&quot;</span>: <span class="hljs-string">&quot;परिणाम&quot;</span>,
+    <span class="hljs-string">&quot;col_check&quot;</span>: <span class="hljs-string">&quot;जाँच का विषय&quot;</span>,
+    <span class="hljs-string">&quot;col_reason&quot;</span>: <span class="hljs-string">&quot;कारण&quot;</span>,
+    <span class="hljs-string">&quot;col_evidence&quot;</span>: <span class="hljs-string">&quot;आधार&quot;</span>,
+    <span class="hljs-string">&quot;level_green&quot;</span>: <span class="hljs-string">&quot;🟢 ठीक है&quot;</span>,
+    <span class="hljs-string">&quot;level_yellow&quot;</span>: <span class="hljs-string">&quot;🟡 सावधानी&quot;</span>,
+    <span class="hljs-string">&quot;level_red&quot;</span>: <span class="hljs-string">&quot;🔴 रुकें&quot;</span>,
+    <span class="hljs-string">&quot;chk_attach&quot;</span>: <span class="hljs-string">&quot;अटैचमेंट&quot;</span>,
+    <span class="hljs-string">&quot;chk_amount&quot;</span>: <span class="hljs-string">&quot;राशियाँ&quot;</span>,
+    <span class="hljs-string">&quot;chk_date&quot;</span>: <span class="hljs-string">&quot;तारीख़ें&quot;</span>,
+    <span class="hljs-string">&quot;chk_company&quot;</span>: <span class="hljs-string">&quot;कंपनी के नाम&quot;</span>,
+    <span class="hljs-string">&quot;chk_docnum&quot;</span>: <span class="hljs-string">&quot;दस्तावेज़ संख्याएँ&quot;</span>,
+    <span class="hljs-string">&quot;chk_domain&quot;</span>: <span class="hljs-string">&quot;प्राप्तकर्ता का डोमेन&quot;</span>,
+    <span class="hljs-string">&quot;chk_version&quot;</span>: <span class="hljs-string">&quot;पुराने संस्करण का जोखिम&quot;</span>,
+    <span class="hljs-string">&quot;chk_filename&quot;</span>: <span class="hljs-string">&quot;फ़ाइल नाम की सुरक्षा&quot;</span>,
+    <span class="hljs-string">&quot;chk_readable&quot;</span>: <span class="hljs-string">&quot;अटैचमेंट पढ़े जा सकना&quot;</span>,
+    <span class="hljs-string">&quot;footer_note&quot;</span>: <span class="hljs-string">&quot;यह ऐप कभी ईमेल नहीं भेजता। यह केवल जाँच करता है; भेजने का निर्णय व्यक्ति अपने मेल सॉफ़्टवेयर से स्वयं करता है। छवियाँ और स्कैन किए गए PDF अंतर्निहित OCR (Tesseract) से पढ़े जाते हैं, लेकिन OCR ग़लत पढ़ सकता है। OCR से पढ़े गए अंकों की तुलना मूल दस्तावेज़ से करें।&quot;</span>,
+    <span class="hljs-string">&quot;ocr_mac_missing&quot;</span>: <span class="hljs-string">&quot;[Mac] छवियों और स्कैन PDF के लिए OCR इंजन Tesseract नहीं मिला। OCR चालू करने के लिए Terminal में \&quot;brew install tesseract tesseract-lang\&quot; चलाएँ (Homebrew आवश्यक है)। बाकी सभी सुविधाएँ सामान्य रूप से काम करती हैं।&quot;</span>,
+    <span class="hljs-string">&quot;body_label&quot;</span>: <span class="hljs-string">&quot;मुख्य भाग&quot;</span>,
+    <span class="hljs-string">&quot;att_label&quot;</span>: <span class="hljs-string">&quot;फ़ाइल&quot;</span>,
+    <span class="hljs-string">&quot;lbl_suggestions&quot;</span>: <span class="hljs-string">&quot;सुझाए गए सुरक्षित फ़ाइल नाम:&quot;</span>,
+    <span class="hljs-string">&quot;att_none&quot;</span>: <span class="hljs-string">&quot;अभी कोई अटैचमेंट नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;att_count&quot;</span>: <span class="hljs-string">&quot;{count} अटैचमेंट&quot;</span>,
+    <span class="hljs-string">&quot;dlg_open_body&quot;</span>: <span class="hljs-string">&quot;मुख्य भाग या EML फ़ाइल चुनें&quot;</span>,
+    <span class="hljs-string">&quot;dlg_open_att&quot;</span>: <span class="hljs-string">&quot;अटैचमेंट फ़ाइलें चुनें&quot;</span>,
+    <span class="hljs-string">&quot;dlg_export&quot;</span>: <span class="hljs-string">&quot;प्रतियों के लिए फ़ोल्डर चुनें&quot;</span>,
+    <span class="hljs-string">&quot;msg_exported&quot;</span>: <span class="hljs-string">&quot;{count} फ़ाइलें निर्यात की गईं&quot;</span>,
+    <span class="hljs-string">&quot;filter_files&quot;</span>: <span class="hljs-string">&quot;फ़ाइलें (*.eml *.txt *.pdf *.xlsx *.csv *.docx)&quot;</span>,
+    <span class="hljs-string">&quot;c_JP&quot;</span>: <span class="hljs-string">&quot;जापान&quot;</span>, <span class="hljs-string">&quot;c_US&quot;</span>: <span class="hljs-string">&quot;संयुक्त राज्य अमेरिका&quot;</span>, <span class="hljs-string">&quot;c_GB&quot;</span>: <span class="hljs-string">&quot;यूनाइटेड किंगडम&quot;</span>,
+    <span class="hljs-string">&quot;c_DE&quot;</span>: <span class="hljs-string">&quot;जर्मनी&quot;</span>, <span class="hljs-string">&quot;c_FR&quot;</span>: <span class="hljs-string">&quot;फ़्रांस&quot;</span>, <span class="hljs-string">&quot;c_CN&quot;</span>: <span class="hljs-string">&quot;चीन&quot;</span>, <span class="hljs-string">&quot;c_KR&quot;</span>: <span class="hljs-string">&quot;दक्षिण कोरिया&quot;</span>,
+    <span class="hljs-string">&quot;c_ES&quot;</span>: <span class="hljs-string">&quot;स्पेन&quot;</span>, <span class="hljs-string">&quot;c_IT&quot;</span>: <span class="hljs-string">&quot;इटली&quot;</span>, <span class="hljs-string">&quot;c_PT&quot;</span>: <span class="hljs-string">&quot;पुर्तगाल&quot;</span>, <span class="hljs-string">&quot;c_RU&quot;</span>: <span class="hljs-string">&quot;रूस&quot;</span>,
+    <span class="hljs-string">&quot;c_TR&quot;</span>: <span class="hljs-string">&quot;तुर्की&quot;</span>, <span class="hljs-string">&quot;c_ID&quot;</span>: <span class="hljs-string">&quot;इंडोनेशिया&quot;</span>, <span class="hljs-string">&quot;c_OTHER&quot;</span>: <span class="hljs-string">&quot;अन्य (अंतरराष्ट्रीय)&quot;</span>,
+    <span class="hljs-string">&quot;r_attach_missing&quot;</span>: <span class="hljs-string">&quot;मुख्य भाग में अटैचमेंट या दस्तावेज़ का उल्लेख है, लेकिन कोई फ़ाइल अटैच नहीं है (अटैच करना भूल गए हो सकते हैं)&quot;</span>,
+    <span class="hljs-string">&quot;r_attach_no_mention&quot;</span>: <span class="hljs-string">&quot;{count} फ़ाइल(ें) अटैच हैं, लेकिन मुख्य भाग में अटैचमेंट या दस्तावेज़ का कोई उल्लेख नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;r_attach_none_no_mention&quot;</span>: <span class="hljs-string">&quot;कोई अटैचमेंट नहीं है। मुख्य भाग में भी कोई उल्लेख नहीं है — पुष्टि करें कि इस ईमेल में सचमुच किसी अटैचमेंट की ज़रूरत नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;r_attach_ok&quot;</span>: <span class="hljs-string">&quot;{count} अटैचमेंट मौजूद हैं और मुख्य भाग से मेल खाते हैं&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_expected_mismatch&quot;</span>: <span class="hljs-string">&quot;कुछ मान अपेक्षित राशि {expected} से मेल नहीं खाते&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_expected_ok&quot;</span>: <span class="hljs-string">&quot;राशियाँ अपेक्षित मान {expected} से मेल खाती हैं&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_none&quot;</span>: <span class="hljs-string">&quot;मुख्य भाग या अटैचमेंट में से किसी से भी कोई राशि नहीं पढ़ी जा सकी&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_att_none&quot;</span>: <span class="hljs-string">&quot;मुख्य भाग में राशियाँ हैं, लेकिन अटैचमेंट से कोई राशि नहीं पढ़ी जा सकी&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_body_none&quot;</span>: <span class="hljs-string">&quot;अटैचमेंट में राशियाँ हैं, लेकिन मुख्य भाग में कोई राशि नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_mismatch&quot;</span>: <span class="hljs-string">&quot;मुख्य भाग और अटैचमेंट की कुल राशियों में अंतर है&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_unmatched&quot;</span>: <span class="hljs-string">&quot;राशियाँ हैं, लेकिन मेल खाने वाले कुल योगों के किसी जोड़े की पुष्टि नहीं हो सकी&quot;</span>,
+    <span class="hljs-string">&quot;r_amount_ok&quot;</span>: <span class="hljs-string">&quot;राशियाँ मेल खाती हैं (मुख्य भाग: {body})&quot;</span>,
+    <span class="hljs-string">&quot;r_date_expected_mismatch&quot;</span>: <span class="hljs-string">&quot;कुछ तारीख़ें अपेक्षित तारीख़ {expected} से भिन्न हैं&quot;</span>,
+    <span class="hljs-string">&quot;r_date_expected_ok&quot;</span>: <span class="hljs-string">&quot;तारीख़ें अपेक्षित तारीख़ {expected} से विरोधाभासी नहीं हैं&quot;</span>,
+    <span class="hljs-string">&quot;r_date_none&quot;</span>: <span class="hljs-string">&quot;कोई तारीख़ नहीं मिली&quot;</span>,
+    <span class="hljs-string">&quot;r_date_deadline_mismatch&quot;</span>: <span class="hljs-string">&quot;महत्वपूर्ण तारीख़ें (भुगतान की अंतिम तिथि / वैधता) मुख्य भाग और अटैचमेंट में भिन्न हैं&quot;</span>,
+    <span class="hljs-string">&quot;r_date_mismatch&quot;</span>: <span class="hljs-string">&quot;मुख्य भाग और अटैचमेंट की तारीख़ों में अंतर है&quot;</span>,
+    <span class="hljs-string">&quot;r_date_ok&quot;</span>: <span class="hljs-string">&quot;तारीख़ों में कोई अंतर नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;r_company_expected_ok&quot;</span>: <span class="hljs-string">&quot;अपेक्षित कंपनी &#x27;{company}&#x27; मिल गई&quot;</span>,
+    <span class="hljs-string">&quot;r_company_expected_notfound&quot;</span>: <span class="hljs-string">&quot;अपेक्षित कंपनी &#x27;{company}&#x27; मुख्य भाग या अटैचमेंट में नहीं मिली&quot;</span>,
+    <span class="hljs-string">&quot;r_company_none&quot;</span>: <span class="hljs-string">&quot;कोई कंपनी का नाम नहीं मिला&quot;</span>,
+    <span class="hljs-string">&quot;r_company_att_none&quot;</span>: <span class="hljs-string">&quot;&#x27;{file}&#x27; से कोई कंपनी का नाम नहीं पढ़ा जा सका&quot;</span>,
+    <span class="hljs-string">&quot;r_company_mismatch&quot;</span>: <span class="hljs-string">&quot;मुख्य भाग और अटैचमेंट में अलग-अलग कंपनी के नाम आते हैं (ग़लत प्राप्तकर्ता या ग़लत दस्तावेज़ हो सकता है)&quot;</span>,
+    <span class="hljs-string">&quot;r_company_script&quot;</span>: <span class="hljs-string">&quot;मुख्य भाग और अटैचमेंट में कंपनी के नाम अलग लिपियों में हैं, इसलिए सटीक मेल की पुष्टि नहीं हो सकी&quot;</span>,
+    <span class="hljs-string">&quot;r_company_ok&quot;</span>: <span class="hljs-string">&quot;कंपनी के नाम मेल खाते हैं&quot;</span>,
+    <span class="hljs-string">&quot;r_docnum_expected_ok&quot;</span>: <span class="hljs-string">&quot;दस्तावेज़ संख्या अपेक्षित &#x27;{docnum}&#x27; से मेल खाती है&quot;</span>,
+    <span class="hljs-string">&quot;r_docnum_expected_mismatch&quot;</span>: <span class="hljs-string">&quot;अपेक्षित दस्तावेज़ संख्या &#x27;{docnum}&#x27; मुख्य भाग या अटैचमेंट में नहीं मिली&quot;</span>,
+    <span class="hljs-string">&quot;r_docnum_none&quot;</span>: <span class="hljs-string">&quot;कोई दस्तावेज़ संख्या नहीं मिली&quot;</span>,
+    <span class="hljs-string">&quot;r_docnum_mismatch&quot;</span>: <span class="hljs-string">&quot;मुख्य भाग और अटैचमेंट की दस्तावेज़ संख्याओं में अंतर है&quot;</span>,
+    <span class="hljs-string">&quot;r_docnum_ok&quot;</span>: <span class="hljs-string">&quot;दस्तावेज़ संख्याएँ मेल खाती हैं&quot;</span>,
+    <span class="hljs-string">&quot;r_no_recipient&quot;</span>: <span class="hljs-string">&quot;कोई प्राप्तकर्ता ईमेल पता दर्ज नहीं किया गया है&quot;</span>,
+    <span class="hljs-string">&quot;r_domain_expected_mismatch&quot;</span>: <span class="hljs-string">&quot;प्राप्तकर्ता का डोमेन अपेक्षित डोमेन &#x27;{expected}&#x27; से भिन्न है&quot;</span>,
+    <span class="hljs-string">&quot;r_domain_expected_ok&quot;</span>: <span class="hljs-string">&quot;प्राप्तकर्ता का डोमेन &#x27;{expected}&#x27; से मेल खाता है&quot;</span>,
+    <span class="hljs-string">&quot;r_domain_freemail&quot;</span>: <span class="hljs-string">&quot;&#x27;{domain}&#x27; एक मुफ़्त मेल डोमेन है, इसलिए डोमेन से कंपनी की पुष्टि नहीं हो सकती&quot;</span>,
+    <span class="hljs-string">&quot;r_domain_mismatch&quot;</span>: <span class="hljs-string">&quot;डोमेन &#x27;{domain}&#x27; में कंपनी के नाम का कोई तत्व नहीं है (यह समूह की कंपनी भी हो सकती है, इसलिए यह निष्कर्ष पक्का नहीं है)&quot;</span>,
+    <span class="hljs-string">&quot;r_domain_unverifiable&quot;</span>: <span class="hljs-string">&quot;डोमेन &#x27;{domain}&#x27; की जाँच के लिए कोई लैटिन-लिपि कंपनी नाम उपलब्ध नहीं था&quot;</span>,
+    <span class="hljs-string">&quot;r_domain_ok&quot;</span>: <span class="hljs-string">&quot;प्राप्तकर्ता का डोमेन कंपनी के नाम से मेल खाता है&quot;</span>,
+    <span class="hljs-string">&quot;r_version_duplicate&quot;</span>: <span class="hljs-string">&quot;कई अटैचमेंट एक ही दस्तावेज़ जैसे लगते हैं (संस्करण घुल-मिल गए हो सकते हैं)&quot;</span>,
+    <span class="hljs-string">&quot;r_version_filename_old&quot;</span>: <span class="hljs-string">&quot;&#x27;{file}&#x27; के फ़ाइल नाम की तारीख़ {filedate}, सामग्री की सबसे नई तारीख़ {newest} से पुरानी है (पुराना संस्करण हो सकता है)&quot;</span>,
+    <span class="hljs-string">&quot;r_version_draft&quot;</span>: <span class="hljs-string">&quot;&#x27;{file}&#x27; में &#x27;{token}&#x27; है, जो ड्राफ़्ट या पुराने संस्करण का संकेत है&quot;</span>,
+    <span class="hljs-string">&quot;r_version_token&quot;</span>: <span class="hljs-string">&quot;&#x27;{file}&#x27; में संस्करण चिह्न है — कृपया पुष्टि करें कि यह नवीनतम संस्करण है&quot;</span>,
+    <span class="hljs-string">&quot;r_version_mtime&quot;</span>: <span class="hljs-string">&quot;&#x27;{file}&#x27; अंतिम बार {mtime} को बदला गया था, जो उसकी सामग्री की तारीख़ों से बहुत पुराना है&quot;</span>,
+    <span class="hljs-string">&quot;r_version_ok&quot;</span>: <span class="hljs-string">&quot;पुराने संस्करण का कोई संकेत नहीं मिला&quot;</span>,
+    <span class="hljs-string">&quot;r_filename_japanese&quot;</span>: <span class="hljs-string">&quot;&#x27;{file}&#x27; का नाम जापानी में है; प्राप्तकर्ता के देश में यह बिगड़ सकता है&quot;</span>,
+    <span class="hljs-string">&quot;r_filename_unencodable&quot;</span>: <span class="hljs-string">&quot;&#x27;{file}&#x27; में ऐसे वर्ण हैं जो प्राप्तकर्ता के देश की एन्कोडिंग में दर्शाए नहीं जा सकते&quot;</span>,
+    <span class="hljs-string">&quot;r_filename_emoji&quot;</span>: <span class="hljs-string">&quot;&#x27;{file}&#x27; में इमोजी, प्लेटफ़ॉर्म-निर्भर वर्ण या आधे-चौड़े काना हैं&quot;</span>,
+    <span class="hljs-string">&quot;r_filename_forbidden&quot;</span>: <span class="hljs-string">&quot;&#x27;{file}&#x27; में पूर्ण-चौड़ा स्थान या ऐसे वर्ण/स्वरूप हैं जो उपयोग नहीं हो सकते&quot;</span>,
+    <span class="hljs-string">&quot;r_filename_long&quot;</span>: <span class="hljs-string">&quot;&#x27;{file}&#x27; का फ़ाइल नाम बहुत लंबा है&quot;</span>,
+    <span class="hljs-string">&quot;r_filename_ok&quot;</span>: <span class="hljs-string">&quot;फ़ाइल नामों में कोई समस्या नहीं मिली&quot;</span>,
+    <span class="hljs-string">&quot;r_unreadable&quot;</span>: <span class="hljs-string">&quot;&#x27;{file}&#x27; का पाठ नहीं पढ़ा जा सका (छवि/स्कैन?)। कृपया उसकी सामग्री स्वयं जाँचें&quot;</span>,
+    <span class="hljs-string">&quot;r_readable_ok&quot;</span>: <span class="hljs-string">&quot;सभी अटैचमेंट का पाठ पढ़ा जा सका&quot;</span>,
+    <span class="hljs-string">&quot;chk_ocr&quot;</span>: <span class="hljs-string">&quot;OCR टिप्पणी&quot;</span>,
+    <span class="hljs-string">&quot;r_read_via_ocr&quot;</span>: <span class="hljs-string">&quot;अटैचमेंट &#x27;{file}&#x27; OCR से पढ़ा गया&quot;</span>,
+    <span class="hljs-string">&quot;r_ocr_caution&quot;</span>: <span class="hljs-string">&quot;OCR से पढ़े गए अंक: कृपया मूल से तुलना करें (फ़ाइलें: {files})&quot;</span>,
+    <span class="hljs-string">&quot;ocr_badge&quot;</span>: <span class="hljs-string">&quot; (OCR से पढ़ा गया)&quot;</span>,
+    <span class="hljs-string">&quot;progress_checking&quot;</span>: <span class="hljs-string">&quot;जाँच हो रही है… (OCR में समय लग सकता है)&quot;</span>,
+    <span class="hljs-string">&quot;progress_reading&quot;</span>: <span class="hljs-string">&quot;पढ़ा जा रहा है: {file}&quot;</span>,
+}
+
 ID = {
     <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;Periksa email penawaran &amp; faktur sebelum Anda mengirimnya&quot;</span>,
     <span class="hljs-string">&quot;lang_label&quot;</span>: <span class="hljs-string">&quot;Bahasa:&quot;</span>,
@@ -3980,8 +4238,9 @@ KO = {
 }
 
 STRINGS = {
-    <span class="hljs-string">&quot;ja&quot;</span>: JA, <span class="hljs-string">&quot;en&quot;</span>: EN, <span class="hljs-string">&quot;es&quot;</span>: ES, <span class="hljs-string">&quot;zh_CN&quot;</span>: ZH_CN, <span class="hljs-string">&quot;fr&quot;</span>: FR, <span class="hljs-string">&quot;de&quot;</span>: DE,
-    <span class="hljs-string">&quot;pt&quot;</span>: PT, <span class="hljs-string">&quot;ru&quot;</span>: RU, <span class="hljs-string">&quot;it&quot;</span>: IT, <span class="hljs-string">&quot;tr&quot;</span>: TR, <span class="hljs-string">&quot;ar&quot;</span>: AR, <span class="hljs-string">&quot;id&quot;</span>: ID, <span class="hljs-string">&quot;ko&quot;</span>: KO,
+    <span class="hljs-string">&quot;ja&quot;</span>: JA, <span class="hljs-string">&quot;en&quot;</span>: EN, <span class="hljs-string">&quot;es&quot;</span>: ES, <span class="hljs-string">&quot;zh_CN&quot;</span>: ZH_CN, <span class="hljs-string">&quot;zh_TW&quot;</span>: ZH_TW, <span class="hljs-string">&quot;fr&quot;</span>: FR,
+    <span class="hljs-string">&quot;de&quot;</span>: DE, <span class="hljs-string">&quot;pt&quot;</span>: PT, <span class="hljs-string">&quot;ru&quot;</span>: RU, <span class="hljs-string">&quot;it&quot;</span>: IT, <span class="hljs-string">&quot;tr&quot;</span>: TR, <span class="hljs-string">&quot;ar&quot;</span>: AR, <span class="hljs-string">&quot;hi&quot;</span>: HI,
+    <span class="hljs-string">&quot;id&quot;</span>: ID, <span class="hljs-string">&quot;ko&quot;</span>: KO,
 }
 
 
@@ -4249,8 +4508,8 @@ I. 総合判定（最も悪い項目に合わせて 緑／黄／赤）
 　です。Windows版と同じソースコードで動作します。
 
 ■ 表示言語
-日本語・English・Español・简体中文・Français・Deutsch・Português・
-Русский・Italiano・Türkçe・العربية・Bahasa Indonesia・한국어 の13言語。
+日本語・English・Español・简体中文・繁體中文・Français・Deutsch・Português・
+Русский・Italiano・Türkçe・العربية・हिन्दी・Bahasa Indonesia・한국어 の15言語。
 画面右上の切替で即時に切り替わり、選択は保存されます。
 タイトルは日本語UIでは「たしかめーる」、他の言語では「TashikaMail」
 と表示されます。
