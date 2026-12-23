@@ -127,7 +127,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-assets-icon-png">assets/icon.png</a><span class="sz">70.4 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-core-py">core.py</a><span class="sz">53.4 KB</span></li>
 <li><a href="#file-countries-py">countries.py</a><span class="sz">58.7 KB</span></li>
-<li><a href="#file-i18n-py">i18n.py</a><span class="sz">32.7 KB</span></li>
+<li><a href="#file-i18n-py">i18n.py</a><span class="sz">39.5 KB</span></li>
 <li><a href="#file-MakeApp-Mac-command">MakeApp-Mac.command</a><span class="sz">3.1 KB</span></li>
 <li><a href="#file-README-SOURCE-txt">README-SOURCE.txt</a><span class="sz">921 B</span></li>
 <li><a href="#file-README-txt">README.txt</a><span class="sz">5.2 KB</span></li>
@@ -5052,14 +5052,14 @@ MINOR_UNITS = {c[<span class="hljs-string">&#x27;currency&#x27;</span>]: c[<span
 </section>
 <section class="filesec" id="file-i18n-py">
 <h2>i18n.py</h2>
-<div class="fmeta" data-lines="608" data-size="32.7 KB">608 行 ／ 32.7 KB</div>
+<div class="fmeta" data-lines="714" data-size="39.5 KB">714 行 ／ 39.5 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
-<span class="hljs-string">&quot;&quot;&quot;FormatPassport UI strings: 13 languages, live switching, Arabic RTL.&quot;&quot;&quot;</span>
-LANG_ORDER = [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
+<span class="hljs-string">&quot;&quot;&quot;FormatPassport UI strings: 15 languages, live switching, Arabic RTL.&quot;&quot;&quot;</span>
+LANG_ORDER = [<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>, <span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;ko&quot;</span>]
 LANG_NAMES = {
-    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;日本語&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;English&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;Español&quot;</span>, <span class="hljs-string">&quot;zh&quot;</span>: <span class="hljs-string">&quot;简体中文&quot;</span>,
+    <span class="hljs-string">&quot;ja&quot;</span>: <span class="hljs-string">&quot;日本語&quot;</span>, <span class="hljs-string">&quot;en&quot;</span>: <span class="hljs-string">&quot;English&quot;</span>, <span class="hljs-string">&quot;es&quot;</span>: <span class="hljs-string">&quot;Español&quot;</span>, <span class="hljs-string">&quot;zh&quot;</span>: <span class="hljs-string">&quot;简体中文&quot;</span>, <span class="hljs-string">&quot;zh_TW&quot;</span>: <span class="hljs-string">&quot;繁體中文&quot;</span>,
     <span class="hljs-string">&quot;fr&quot;</span>: <span class="hljs-string">&quot;Français&quot;</span>, <span class="hljs-string">&quot;de&quot;</span>: <span class="hljs-string">&quot;Deutsch&quot;</span>, <span class="hljs-string">&quot;pt&quot;</span>: <span class="hljs-string">&quot;Português&quot;</span>, <span class="hljs-string">&quot;ru&quot;</span>: <span class="hljs-string">&quot;Русский&quot;</span>,
-    <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;Italiano&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;Türkçe&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;العربية&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>,
+    <span class="hljs-string">&quot;it&quot;</span>: <span class="hljs-string">&quot;Italiano&quot;</span>, <span class="hljs-string">&quot;tr&quot;</span>: <span class="hljs-string">&quot;Türkçe&quot;</span>, <span class="hljs-string">&quot;ar&quot;</span>: <span class="hljs-string">&quot;العربية&quot;</span>, <span class="hljs-string">&quot;hi&quot;</span>: <span class="hljs-string">&quot;हिन्दी&quot;</span>, <span class="hljs-string">&quot;id&quot;</span>: <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>,
     <span class="hljs-string">&quot;ko&quot;</span>: <span class="hljs-string">&quot;한국어&quot;</span>,
 }
 RTL_LANGS = {<span class="hljs-string">&quot;ar&quot;</span>}
@@ -5218,6 +5218,59 @@ S[<span class="hljs-string">&quot;zh&quot;</span>] = {
     <span class="hljs-string">&quot;error_fx_pair&quot;</span>: <span class="hljs-string">&quot;此货币对不能使用银行汇率模式（仅限日元与三菱UFJ的9种货币）。请使用试算模式或手动输入。&quot;</span>,
     <span class="hljs-string">&quot;choose&quot;</span>: <span class="hljs-string">&quot;是哪一个？&quot;</span>, <span class="hljs-string">&quot;save_as&quot;</span>: <span class="hljs-string">&quot;另存为&quot;</span>, <span class="hljs-string">&quot;rate_info&quot;</span>: <span class="hljs-string">&quot;使用的汇率&quot;</span>,
     <span class="hljs-string">&quot;col_type_date&quot;</span>: <span class="hljs-string">&quot;日期&quot;</span>, <span class="hljs-string">&quot;col_type_amount&quot;</span>: <span class="hljs-string">&quot;金额&quot;</span>, <span class="hljs-string">&quot;col_type_code&quot;</span>: <span class="hljs-string">&quot;代码&quot;</span>, <span class="hljs-string">&quot;col_type_text&quot;</span>: <span class="hljs-string">&quot;文本&quot;</span>,
+}
+S[<span class="hljs-string">&quot;zh_TW&quot;</span>] = {
+    <span class="hljs-string">&quot;app_title&quot;</span>: <span class="hljs-string">&quot;FormatPassport&quot;</span>,
+    <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;跨越國界也不出錯的格式——日期、數字、貨幣與分隔符，從傳送國轉換到接收國&quot;</span>,
+    <span class="hljs-string">&quot;lang_label&quot;</span>: <span class="hljs-string">&quot;語言&quot;</span>,
+    <span class="hljs-string">&quot;drop_hint&quot;</span>: <span class="hljs-string">&quot;將 Excel / CSV 檔案拖放到此處&quot;</span>,
+    <span class="hljs-string">&quot;open_file&quot;</span>: <span class="hljs-string">&quot;開啟檔案&quot;</span>,
+    <span class="hljs-string">&quot;sender&quot;</span>: <span class="hljs-string">&quot;傳送方國家&quot;</span>,
+    <span class="hljs-string">&quot;receiver&quot;</span>: <span class="hljs-string">&quot;接收方國家&quot;</span>,
+    <span class="hljs-string">&quot;swap&quot;</span>: <span class="hljs-string">&quot;⇄ 交換&quot;</span>,
+    <span class="hljs-string">&quot;preview_btn&quot;</span>: <span class="hljs-string">&quot;生成轉換預覽&quot;</span>,
+    <span class="hljs-string">&quot;before&quot;</span>: <span class="hljs-string">&quot;轉換前&quot;</span>,
+    <span class="hljs-string">&quot;after&quot;</span>: <span class="hljs-string">&quot;轉換後&quot;</span>,
+    <span class="hljs-string">&quot;review_title&quot;</span>: <span class="hljs-string">&quot;待確認列表（應用無法自動判斷的專案）&quot;</span>,
+    <span class="hljs-string">&quot;review_empty&quot;</span>: <span class="hljs-string">&quot;沒有需要確認的專案&quot;</span>,
+    <span class="hljs-string">&quot;review_count&quot;</span>: <span class="hljs-string">&quot;還有 {n} 項未確認（將按原樣匯出）&quot;</span>,
+    <span class="hljs-string">&quot;apply_cell&quot;</span>: <span class="hljs-string">&quot;應用到此單元格&quot;</span>,
+    <span class="hljs-string">&quot;apply_all&quot;</span>: <span class="hljs-string">&quot;應用到所有相同模式&quot;</span>,
+    <span class="hljs-string">&quot;export_csv&quot;</span>: <span class="hljs-string">&quot;儲存為 CSV&quot;</span>,
+    <span class="hljs-string">&quot;export_xlsx&quot;</span>: <span class="hljs-string">&quot;儲存為 Excel&quot;</span>,
+    <span class="hljs-string">&quot;save_report&quot;</span>: <span class="hljs-string">&quot;儲存報告&quot;</span>,
+    <span class="hljs-string">&quot;report_title&quot;</span>: <span class="hljs-string">&quot;轉換報告&quot;</span>,
+    <span class="hljs-string">&quot;fx_title&quot;</span>: <span class="hljs-string">&quot;貨幣換算（金額列）&quot;</span>,
+    <span class="hljs-string">&quot;fx_enable&quot;</span>: <span class="hljs-string">&quot;進行貨幣換算&quot;</span>,
+    <span class="hljs-string">&quot;fx_mode_ref&quot;</span>: <span class="hljs-string">&quot;用官方/參考匯率試算&quot;</span>,
+    <span class="hljs-string">&quot;fx_mode_bank&quot;</span>: <span class="hljs-string">&quot;銀行適用匯率（與日元的組合，自動獲取三菱UFJ）&quot;</span>,
+    <span class="hljs-string">&quot;fx_mode_manual&quot;</span>: <span class="hljs-string">&quot;手動輸入銀行匯率&quot;</span>,
+    <span class="hljs-string">&quot;fx_update&quot;</span>: <span class="hljs-string">&quot;更新匯率&quot;</span>,
+    <span class="hljs-string">&quot;fx_fetching&quot;</span>: <span class="hljs-string">&quot;正在獲取匯率…&quot;</span>,
+    <span class="hljs-string">&quot;fx_no_data&quot;</span>: <span class="hljs-string">&quot;尚未獲取匯率（請點“更新匯率”）&quot;</span>,
+    <span class="hljs-string">&quot;fx_cached&quot;</span>: <span class="hljs-string">&quot;正在使用上次獲取的匯率（{date}）&quot;</span>,
+    <span class="hljs-string">&quot;manual_bank&quot;</span>: <span class="hljs-string">&quot;銀行名稱&quot;</span>,
+    <span class="hljs-string">&quot;manual_tts&quot;</span>: <span class="hljs-string">&quot;TTS（日元→外幣）&quot;</span>,
+    <span class="hljs-string">&quot;manual_ttb&quot;</span>: <span class="hljs-string">&quot;TTB（外幣→日元）&quot;</span>,
+    <span class="hljs-string">&quot;manual_rate&quot;</span>: <span class="hljs-string">&quot;單一匯率（每1單位）&quot;</span>,
+    <span class="hljs-string">&quot;manual_date&quot;</span>: <span class="hljs-string">&quot;日期備註&quot;</span>,
+    <span class="hljs-string">&quot;encoding&quot;</span>: <span class="hljs-string">&quot;輸出編碼&quot;</span>,
+    <span class="hljs-string">&quot;fix_fw&quot;</span>: <span class="hljs-string">&quot;同時將文字中的全形英數字改為半形&quot;</span>,
+    <span class="hljs-string">&quot;status_ready&quot;</span>: <span class="hljs-string">&quot;請開啟一個檔案&quot;</span>,
+    <span class="hljs-string">&quot;status_loaded&quot;</span>: <span class="hljs-string">&quot;已載入 {name}（{rows} 行）&quot;</span>,
+    <span class="hljs-string">&quot;status_done&quot;</span>: <span class="hljs-string">&quot;預覽已生成。變更 {changes} 項／待確認 {reviews} 項&quot;</span>,
+    <span class="hljs-string">&quot;exported&quot;</span>: <span class="hljs-string">&quot;已儲存：{path}&quot;</span>,
+    <span class="hljs-string">&quot;report_saved&quot;</span>: <span class="hljs-string">&quot;報告已儲存：{path}&quot;</span>,
+    <span class="hljs-string">&quot;error_title&quot;</span>: <span class="hljs-string">&quot;錯誤&quot;</span>,
+    <span class="hljs-string">&quot;error_load&quot;</span>: <span class="hljs-string">&quot;無法開啟檔案：{msg}&quot;</span>,
+    <span class="hljs-string">&quot;error_fx_pair&quot;</span>: <span class="hljs-string">&quot;此貨幣對不能使用銀行匯率模式（僅限日元與三菱UFJ的9種貨幣）。請使用試算模式或手動輸入。&quot;</span>,
+    <span class="hljs-string">&quot;choose&quot;</span>: <span class="hljs-string">&quot;是哪一個？&quot;</span>,
+    <span class="hljs-string">&quot;save_as&quot;</span>: <span class="hljs-string">&quot;另存為&quot;</span>,
+    <span class="hljs-string">&quot;rate_info&quot;</span>: <span class="hljs-string">&quot;使用的匯率&quot;</span>,
+    <span class="hljs-string">&quot;col_type_date&quot;</span>: <span class="hljs-string">&quot;日期&quot;</span>,
+    <span class="hljs-string">&quot;col_type_amount&quot;</span>: <span class="hljs-string">&quot;金額&quot;</span>,
+    <span class="hljs-string">&quot;col_type_code&quot;</span>: <span class="hljs-string">&quot;程式碼&quot;</span>,
+    <span class="hljs-string">&quot;col_type_text&quot;</span>: <span class="hljs-string">&quot;文字&quot;</span>,
 }
 S[<span class="hljs-string">&quot;fr&quot;</span>] = {
     <span class="hljs-string">&quot;app_title&quot;</span>: <span class="hljs-string">&quot;FormatPassport&quot;</span>,
@@ -5544,6 +5597,59 @@ S[<span class="hljs-string">&#x27;ar&#x27;</span>] = {
  <span class="hljs-string">&quot;col_type_text&quot;</span>: <span class="hljs-string">&quot;نص&quot;</span>
 }
 
+S[<span class="hljs-string">&quot;hi&quot;</span>] = {
+    <span class="hljs-string">&quot;app_title&quot;</span>: <span class="hljs-string">&quot;FormatPassport&quot;</span>,
+    <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;सीमाओं के पार भी न बिगड़ने वाले प्रारूप — तारीख़ें, संख्याएँ, मुद्राएँ और विभाजक, भेजने वाले देश से पाने वाले देश तक&quot;</span>,
+    <span class="hljs-string">&quot;lang_label&quot;</span>: <span class="hljs-string">&quot;भाषा&quot;</span>,
+    <span class="hljs-string">&quot;drop_hint&quot;</span>: <span class="hljs-string">&quot;Excel / CSV फ़ाइल यहाँ डालें&quot;</span>,
+    <span class="hljs-string">&quot;open_file&quot;</span>: <span class="hljs-string">&quot;फ़ाइल खोलें&quot;</span>,
+    <span class="hljs-string">&quot;sender&quot;</span>: <span class="hljs-string">&quot;भेजने वाला देश&quot;</span>,
+    <span class="hljs-string">&quot;receiver&quot;</span>: <span class="hljs-string">&quot;पाने वाला देश&quot;</span>,
+    <span class="hljs-string">&quot;swap&quot;</span>: <span class="hljs-string">&quot;⇄ बदलें&quot;</span>,
+    <span class="hljs-string">&quot;preview_btn&quot;</span>: <span class="hljs-string">&quot;रूपांतरण पूर्वावलोकन बनाएँ&quot;</span>,
+    <span class="hljs-string">&quot;before&quot;</span>: <span class="hljs-string">&quot;पहले&quot;</span>,
+    <span class="hljs-string">&quot;after&quot;</span>: <span class="hljs-string">&quot;बाद में&quot;</span>,
+    <span class="hljs-string">&quot;review_title&quot;</span>: <span class="hljs-string">&quot;समीक्षा सूची (वे आइटम जो ऐप आपके लिए तय नहीं कर सकता)&quot;</span>,
+    <span class="hljs-string">&quot;review_empty&quot;</span>: <span class="hljs-string">&quot;समीक्षा के लिए कुछ नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;review_count&quot;</span>: <span class="hljs-string">&quot;{n} आइटम अभी अपुष्ट हैं (जैसे हैं वैसे निर्यात होंगे)&quot;</span>,
+    <span class="hljs-string">&quot;apply_cell&quot;</span>: <span class="hljs-string">&quot;इस सेल पर लागू करें&quot;</span>,
+    <span class="hljs-string">&quot;apply_all&quot;</span>: <span class="hljs-string">&quot;समान पैटर्न वाले सभी पर लागू करें&quot;</span>,
+    <span class="hljs-string">&quot;export_csv&quot;</span>: <span class="hljs-string">&quot;CSV के रूप में सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;export_xlsx&quot;</span>: <span class="hljs-string">&quot;Excel के रूप में सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;save_report&quot;</span>: <span class="hljs-string">&quot;रिपोर्ट सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;report_title&quot;</span>: <span class="hljs-string">&quot;रूपांतरण रिपोर्ट&quot;</span>,
+    <span class="hljs-string">&quot;fx_title&quot;</span>: <span class="hljs-string">&quot;मुद्रा रूपांतरण (राशि स्तंभ)&quot;</span>,
+    <span class="hljs-string">&quot;fx_enable&quot;</span>: <span class="hljs-string">&quot;मुद्राएँ बदलें&quot;</span>,
+    <span class="hljs-string">&quot;fx_mode_ref&quot;</span>: <span class="hljs-string">&quot;आधिकारिक / संदर्भ दरों से अनुमान लगाएँ&quot;</span>,
+    <span class="hljs-string">&quot;fx_mode_bank&quot;</span>: <span class="hljs-string">&quot;बैंक लागू दरें (JPY जोड़े, MUFG स्वतः प्राप्त)&quot;</span>,
+    <span class="hljs-string">&quot;fx_mode_manual&quot;</span>: <span class="hljs-string">&quot;बैंक दरें हाथ से दर्ज करें&quot;</span>,
+    <span class="hljs-string">&quot;fx_update&quot;</span>: <span class="hljs-string">&quot;दरें अपडेट करें&quot;</span>,
+    <span class="hljs-string">&quot;fx_fetching&quot;</span>: <span class="hljs-string">&quot;दरें लाई जा रही हैं…&quot;</span>,
+    <span class="hljs-string">&quot;fx_no_data&quot;</span>: <span class="hljs-string">&quot;अभी कोई दर नहीं है («दरें अपडेट करें» दबाएँ)&quot;</span>,
+    <span class="hljs-string">&quot;fx_cached&quot;</span>: <span class="hljs-string">&quot;पहले लाई गई दरों का उपयोग हो रहा है ({date})&quot;</span>,
+    <span class="hljs-string">&quot;manual_bank&quot;</span>: <span class="hljs-string">&quot;बैंक का नाम&quot;</span>,
+    <span class="hljs-string">&quot;manual_tts&quot;</span>: <span class="hljs-string">&quot;TTS (JPY → विदेशी मुद्रा)&quot;</span>,
+    <span class="hljs-string">&quot;manual_ttb&quot;</span>: <span class="hljs-string">&quot;TTB (विदेशी मुद्रा → JPY)&quot;</span>,
+    <span class="hljs-string">&quot;manual_rate&quot;</span>: <span class="hljs-string">&quot;एकल दर (प्रति 1 इकाई)&quot;</span>,
+    <span class="hljs-string">&quot;manual_date&quot;</span>: <span class="hljs-string">&quot;तारीख़ मेमो&quot;</span>,
+    <span class="hljs-string">&quot;encoding&quot;</span>: <span class="hljs-string">&quot;आउटपुट एन्कोडिंग&quot;</span>,
+    <span class="hljs-string">&quot;fix_fw&quot;</span>: <span class="hljs-string">&quot;पाठ में पूर्ण-चौड़ाई वाले अक्षर-अंक भी बदलें&quot;</span>,
+    <span class="hljs-string">&quot;status_ready&quot;</span>: <span class="hljs-string">&quot;शुरू करने के लिए कोई फ़ाइल खोलें&quot;</span>,
+    <span class="hljs-string">&quot;status_loaded&quot;</span>: <span class="hljs-string">&quot;{name} लोड हुआ ({rows} पंक्तियाँ)&quot;</span>,
+    <span class="hljs-string">&quot;status_done&quot;</span>: <span class="hljs-string">&quot;पूर्वावलोकन तैयार है। {changes} बदलाव / {reviews} समीक्षा हेतु&quot;</span>,
+    <span class="hljs-string">&quot;exported&quot;</span>: <span class="hljs-string">&quot;सहेजा गया: {path}&quot;</span>,
+    <span class="hljs-string">&quot;report_saved&quot;</span>: <span class="hljs-string">&quot;रिपोर्ट सहेजी गई: {path}&quot;</span>,
+    <span class="hljs-string">&quot;error_title&quot;</span>: <span class="hljs-string">&quot;त्रुटि&quot;</span>,
+    <span class="hljs-string">&quot;error_load&quot;</span>: <span class="hljs-string">&quot;फ़ाइल नहीं खुल सकी: {msg}&quot;</span>,
+    <span class="hljs-string">&quot;error_fx_pair&quot;</span>: <span class="hljs-string">&quot;यह मुद्रा जोड़ा बैंक-दर मोड का उपयोग नहीं कर सकता (केवल JPY बनाम MUFG की 9 मुद्राएँ)। अनुमान मोड या हाथ से प्रविष्टि का उपयोग करें।&quot;</span>,
+    <span class="hljs-string">&quot;choose&quot;</span>: <span class="hljs-string">&quot;यह कौन सा है?&quot;</span>,
+    <span class="hljs-string">&quot;save_as&quot;</span>: <span class="hljs-string">&quot;इस नाम से सहेजें&quot;</span>,
+    <span class="hljs-string">&quot;rate_info&quot;</span>: <span class="hljs-string">&quot;उपयोग की गई दर&quot;</span>,
+    <span class="hljs-string">&quot;col_type_date&quot;</span>: <span class="hljs-string">&quot;तारीख़&quot;</span>,
+    <span class="hljs-string">&quot;col_type_amount&quot;</span>: <span class="hljs-string">&quot;राशि&quot;</span>,
+    <span class="hljs-string">&quot;col_type_code&quot;</span>: <span class="hljs-string">&quot;कोड&quot;</span>,
+    <span class="hljs-string">&quot;col_type_text&quot;</span>: <span class="hljs-string">&quot;पाठ&quot;</span>,
+}
 S[<span class="hljs-string">&#x27;id&#x27;</span>] = {
  <span class="hljs-string">&quot;app_title&quot;</span>: <span class="hljs-string">&quot;FormatPassport&quot;</span>,
  <span class="hljs-string">&quot;app_subtitle&quot;</span>: <span class="hljs-string">&quot;Format yang selamat melintasi batas negara: tanggal, angka, mata uang, dan pemisah, dari negara pengirim ke penerima&quot;</span>,
@@ -5842,8 +5948,8 @@ Tier3＝ExchangeRate-API 集計値（公式が無い通貨のみの最終手段�
 - レートは起動時＋「レート更新」で取得し、%APPDATA%\FormatPassport
 （Macでは ~/Library/Application Support/FormatPassport）に
 日付・出典つきでキャッシュ。オフライン時はキャッシュ＋古さ表示。
-- UIは13言語（日本語・English・Español・简体中文・Français・Deutsch・
-Português・Русский・Italiano・Türkçe・العربية(RTL)・Bahasa Indonesia・한국어）
+- UIは15言語（日本語・English・Español・简体中文・繁體中文・Français・Deutsch・
+Português・Русский・Italiano・Türkçe・العربية(RTL)・हिन्दी・Bahasa Indonesia・한국어）
 
 
 【Windows】
