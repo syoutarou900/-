@@ -141,7 +141,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-assets-radio-on-dis-png">assets/radio-on-dis.png</a><span class="sz">1.2 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-assets-radio-on-hover-png">assets/radio-on-hover.png</a><span class="sz">1.3 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-assets-radio-on-png">assets/radio-on.png</a><span class="sz">1.3 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
-<li><a href="#file-fonts-py">fonts.py</a><span class="sz">3.1 KB</span></li>
+<li><a href="#file-fonts-py">fonts.py</a><span class="sz">3.2 KB</span></li>
 <li><a href="#file-fonts-FONTS-txt">fonts/FONTS.txt</a><span class="sz">889 B</span></li>
 <li><a href="#file-fonts-Inter-Bold-ttf">fonts/Inter-Bold.ttf</a><span class="sz">410.6 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
 <li><a href="#file-fonts-Inter-Medium-ttf">fonts/Inter-Medium.ttf</a><span class="sz">407.5 KB</span><span class="bin-note" data-i18n="bin_note">バイナリファイル（表示されません）</span></li>
@@ -153,7 +153,7 @@ main{padding:18px;max-width:1200px;margin:0 auto}
 <li><a href="#file-fonts-OFL-Inter-txt">fonts/OFL-Inter.txt</a><span class="sz">4.3 KB</span></li>
 <li><a href="#file-fonts-OFL-NotoSansJP-txt">fonts/OFL-NotoSansJP.txt</a><span class="sz">4.2 KB</span></li>
 <li><a href="#file-genealogy-py">genealogy.py</a><span class="sz">7.6 KB</span></li>
-<li><a href="#file-i18n-py">i18n.py</a><span class="sz">66.2 KB</span></li>
+<li><a href="#file-i18n-py">i18n.py</a><span class="sz">80.0 KB</span></li>
 <li><a href="#file-icons-py">icons.py</a><span class="sz">3.6 KB</span></li>
 <li><a href="#file-MakeApp-Mac-command">MakeApp-Mac.command</a><span class="sz">4.5 KB</span></li>
 <li><a href="#file-mover-py">mover.py</a><span class="sz">4.6 KB</span></li>
@@ -2142,7 +2142,7 @@ VERSION = <span class="hljs-string">&quot;1.0.0&quot;</span>
 </section>
 <section class="filesec" id="file-fonts-py">
 <h2>fonts.py</h2>
-<div class="fmeta" data-lines="93" data-size="3.1 KB">93 行 ／ 3.1 KB</div>
+<div class="fmeta" data-lines="97" data-size="3.2 KB">97 行 ／ 3.2 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
 <span class="hljs-string">&quot;&quot;&quot;Bundled fonts: Inter (Latin / digits) + Noto Sans JP (Japanese).
 
@@ -2183,6 +2183,10 @@ STACKS = {
            <span class="hljs-string">&quot;Noto Sans CJK JP&quot;</span>],
     <span class="hljs-string">&quot;zh&quot;</span>: [_INTER, _NOTO_JP, <span class="hljs-string">&quot;Microsoft YaHei UI&quot;</span>, <span class="hljs-string">&quot;PingFang SC&quot;</span>,
            <span class="hljs-string">&quot;Noto Sans CJK SC&quot;</span>],
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: [_INTER, _NOTO_JP, <span class="hljs-string">&quot;Microsoft JhengHei UI&quot;</span>, <span class="hljs-string">&quot;PingFang TC&quot;</span>,
+              <span class="hljs-string">&quot;Noto Sans CJK TC&quot;</span>],
+    <span class="hljs-string">&quot;hi&quot;</span>: [_INTER, <span class="hljs-string">&quot;Noto Sans Devanagari&quot;</span>, _NOTO_JP, <span class="hljs-string">&quot;Mangal&quot;</span>,
+           <span class="hljs-string">&quot;DejaVu Sans&quot;</span>],
     <span class="hljs-string">&quot;ko&quot;</span>: [_INTER, _NOTO_JP, <span class="hljs-string">&quot;Malgun Gothic&quot;</span>, <span class="hljs-string">&quot;Apple SD Gothic Neo&quot;</span>,
            <span class="hljs-string">&quot;Noto Sans CJK KR&quot;</span>],
     <span class="hljs-string">&quot;ar&quot;</span>: [_INTER, <span class="hljs-string">&quot;Noto Naskh Arabic&quot;</span>, <span class="hljs-string">&quot;Amiri&quot;</span>, <span class="hljs-string">&quot;Segoe UI&quot;</span>, <span class="hljs-string">&quot;Tahoma&quot;</span>],
@@ -2710,16 +2714,16 @@ _R_LATEST = <span class="hljs-number">25</span>
 </section>
 <section class="filesec" id="file-i18n-py">
 <h2>i18n.py</h2>
-<div class="fmeta" data-lines="1288" data-size="66.2 KB">1288 行 ／ 66.2 KB</div>
+<div class="fmeta" data-lines="1499" data-size="80.0 KB">1499 行 ／ 80.0 KB</div>
 <pre><code><span class="hljs-comment"># -*- coding: utf-8 -*-</span>
-<span class="hljs-string">&quot;&quot;&quot;UI strings in 13 languages.  Instant switching from the header
+<span class="hljs-string">&quot;&quot;&quot;UI strings in 15 languages.  Instant switching from the header
 combo; the choice is persisted; Arabic switches the layout to RTL.&quot;&quot;&quot;</span>
 
 LANGS = [
     (<span class="hljs-string">&quot;ja&quot;</span>, <span class="hljs-string">&quot;日本語&quot;</span>), (<span class="hljs-string">&quot;en&quot;</span>, <span class="hljs-string">&quot;English&quot;</span>), (<span class="hljs-string">&quot;es&quot;</span>, <span class="hljs-string">&quot;Español&quot;</span>),
-    (<span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;简体中文&quot;</span>), (<span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;Français&quot;</span>), (<span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;Deutsch&quot;</span>),
+    (<span class="hljs-string">&quot;zh&quot;</span>, <span class="hljs-string">&quot;简体中文&quot;</span>), (<span class="hljs-string">&quot;zh_TW&quot;</span>, <span class="hljs-string">&quot;繁體中文&quot;</span>), (<span class="hljs-string">&quot;fr&quot;</span>, <span class="hljs-string">&quot;Français&quot;</span>), (<span class="hljs-string">&quot;de&quot;</span>, <span class="hljs-string">&quot;Deutsch&quot;</span>),
     (<span class="hljs-string">&quot;pt&quot;</span>, <span class="hljs-string">&quot;Português&quot;</span>), (<span class="hljs-string">&quot;ru&quot;</span>, <span class="hljs-string">&quot;Русский&quot;</span>), (<span class="hljs-string">&quot;it&quot;</span>, <span class="hljs-string">&quot;Italiano&quot;</span>),
-    (<span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;Türkçe&quot;</span>), (<span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;العربية&quot;</span>), (<span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>),
+    (<span class="hljs-string">&quot;tr&quot;</span>, <span class="hljs-string">&quot;Türkçe&quot;</span>), (<span class="hljs-string">&quot;ar&quot;</span>, <span class="hljs-string">&quot;العربية&quot;</span>), (<span class="hljs-string">&quot;hi&quot;</span>, <span class="hljs-string">&quot;हिन्दी&quot;</span>), (<span class="hljs-string">&quot;id&quot;</span>, <span class="hljs-string">&quot;Bahasa Indonesia&quot;</span>),
     (<span class="hljs-string">&quot;ko&quot;</span>, <span class="hljs-string">&quot;한국어&quot;</span>),
 ]
 RTL_LANGS = {<span class="hljs-string">&quot;ar&quot;</span>}
@@ -3016,6 +3020,99 @@ ZH = {
     <span class="hljs-string">&quot;nothing_to_undo&quot;</span>: <span class="hljs-string">&quot;没有可撤销的移动&quot;</span>,
 }
 
+ZH_TW = {
+    <span class="hljs-string">&quot;app_tagline&quot;</span>: <span class="hljs-string">&quot;哪個才是真正的最新版？根據內容給出候選&quot;</span>,
+    <span class="hljs-string">&quot;open_folder&quot;</span>: <span class="hljs-string">&quot;開啟資料夾&quot;</span>,
+    <span class="hljs-string">&quot;drop_hint&quot;</span>: <span class="hljs-string">&quot;把要檢查的資料夾拖到這裡&quot;</span>,
+    <span class="hljs-string">&quot;recursive&quot;</span>: <span class="hljs-string">&quot;包括子資料夾&quot;</span>,
+    <span class="hljs-string">&quot;analyzing&quot;</span>: <span class="hljs-string">&quot;正在分析…&quot;</span>,
+    <span class="hljs-string">&quot;cancel&quot;</span>: <span class="hljs-string">&quot;取消&quot;</span>,
+    <span class="hljs-string">&quot;status_ready&quot;</span>: <span class="hljs-string">&quot;選擇資料夾後開始分析&quot;</span>,
+    <span class="hljs-string">&quot;status_done&quot;</span>: <span class="hljs-string">&quot;已檢查 {files} 個檔案，找到 {groups} 個組&quot;</span>,
+    <span class="hljs-string">&quot;warn_many_files&quot;</span>: <span class="hljs-string">&quot;共有 {n} 個檔案，分析可能需要一些時間&quot;</span>,
+    <span class="hljs-string">&quot;group_exact&quot;</span>: <span class="hljs-string">&quot;內容完全一致&quot;</span>,
+    <span class="hljs-string">&quot;group_candidate&quot;</span>: <span class="hljs-string">&quot;版本候選&quot;</span>,
+    <span class="hljs-string">&quot;singles_title&quot;</span>: <span class="hljs-string">&quot;未分組（僅1個檔案）&quot;</span>,
+    <span class="hljs-string">&quot;similarity&quot;</span>: <span class="hljs-string">&quot;內容相似度 {pct}%&quot;</span>,
+    <span class="hljs-string">&quot;group_files&quot;</span>: <span class="hljs-string">&quot;{n} 個版本&quot;</span>,
+    <span class="hljs-string">&quot;latest_candidate&quot;</span>: <span class="hljs-string">&quot;最新候選&quot;</span>,
+    <span class="hljs-string">&quot;manual_latest_badge&quot;</span>: <span class="hljs-string">&quot;由您指定的最新版&quot;</span>,
+    <span class="hljs-string">&quot;branch_warning&quot;</span>: <span class="hljs-string">&quot;可能存在分支：無法判定哪個最新&quot;</span>,
+    <span class="hljs-string">&quot;reason_dt_office&quot;</span>: <span class="hljs-string">&quot;內容修改時間（檔案內部）{dt}&quot;</span>,
+    <span class="hljs-string">&quot;reason_dt_pdf&quot;</span>: <span class="hljs-string">&quot;內容修改時間（PDF內部）{dt}&quot;</span>,
+    <span class="hljs-string">&quot;reason_dt_mtime&quot;</span>: <span class="hljs-string">&quot;檔案修改時間 {dt}&quot;</span>,
+    <span class="hljs-string">&quot;reason_unique_content&quot;</span>: <span class="hljs-string">&quot;包含其他版本沒有的 {n} 項內容&quot;</span>,
+    <span class="hljs-string">&quot;reason_magnitude&quot;</span>: <span class="hljs-string">&quot;與最舊版本“{other}”相差 {n} 項&quot;</span>,
+    <span class="hljs-string">&quot;reason_branch&quot;</span>: <span class="hljs-string">&quot;“{other}”也含有本版本沒有的內容，可能被分別修改過&quot;</span>,
+    <span class="hljs-string">&quot;reason_manual&quot;</span>: <span class="hljs-string">&quot;由您指定為最新版&quot;</span>,
+    <span class="hljs-string">&quot;reason_only&quot;</span>: <span class="hljs-string">&quot;該組中唯一的版本&quot;</span>,
+    <span class="hljs-string">&quot;src_office&quot;</span>: <span class="hljs-string">&quot;檔案內部時間&quot;</span>,
+    <span class="hljs-string">&quot;src_pdf&quot;</span>: <span class="hljs-string">&quot;PDF內部時間&quot;</span>,
+    <span class="hljs-string">&quot;src_mtime&quot;</span>: <span class="hljs-string">&quot;檔案修改時間&quot;</span>,
+    <span class="hljs-string">&quot;set_latest&quot;</span>: <span class="hljs-string">&quot;指定為最新版&quot;</span>,
+    <span class="hljs-string">&quot;remove_from_group&quot;</span>: <span class="hljs-string">&quot;從組中移除&quot;</span>,
+    <span class="hljs-string">&quot;merge_groups&quot;</span>: <span class="hljs-string">&quot;與所選組合並&quot;</span>,
+    <span class="hljs-string">&quot;diff_title&quot;</span>: <span class="hljs-string">&quot;檢視差異&quot;</span>,
+    <span class="hljs-string">&quot;compare_button&quot;</span>: <span class="hljs-string">&quot;顯示差異&quot;</span>,
+    <span class="hljs-string">&quot;diff_added&quot;</span>: <span class="hljs-string">&quot;新增 {n} 行&quot;</span>,
+    <span class="hljs-string">&quot;diff_deleted&quot;</span>: <span class="hljs-string">&quot;刪除 {n} 行&quot;</span>,
+    <span class="hljs-string">&quot;diff_cells_changed&quot;</span>: <span class="hljs-string">&quot;變更單元格 {n} 個&quot;</span>,
+    <span class="hljs-string">&quot;diff_cells_added&quot;</span>: <span class="hljs-string">&quot;新增單元格 {n} 個&quot;</span>,
+    <span class="hljs-string">&quot;diff_cells_removed&quot;</span>: <span class="hljs-string">&quot;刪除單元格 {n} 個&quot;</span>,
+    <span class="hljs-string">&quot;diff_none&quot;</span>: <span class="hljs-string">&quot;沒有可比較的內容&quot;</span>,
+    <span class="hljs-string">&quot;col_sheet&quot;</span>: <span class="hljs-string">&quot;工作表&quot;</span>,
+    <span class="hljs-string">&quot;col_cell&quot;</span>: <span class="hljs-string">&quot;單元格&quot;</span>,
+    <span class="hljs-string">&quot;col_before&quot;</span>: <span class="hljs-string">&quot;變更前&quot;</span>,
+    <span class="hljs-string">&quot;col_after&quot;</span>: <span class="hljs-string">&quot;變更後&quot;</span>,
+    <span class="hljs-string">&quot;move_title&quot;</span>: <span class="hljs-string">&quot;歸檔舊版本&quot;</span>,
+    <span class="hljs-string">&quot;move_hint&quot;</span>: <span class="hljs-string">&quot;建議將最新版以外的版本移到歸檔資料夾。只有勾選的檔案會在您批准後移動。絕不刪除檔案&quot;</span>,
+    <span class="hljs-string">&quot;archive_folder&quot;</span>: <span class="hljs-string">&quot;歸檔資料夾&quot;</span>,
+    <span class="hljs-string">&quot;choose_folder&quot;</span>: <span class="hljs-string">&quot;選擇&quot;</span>,
+    <span class="hljs-string">&quot;move_execute&quot;</span>: <span class="hljs-string">&quot;批准並移動&quot;</span>,
+    <span class="hljs-string">&quot;undo_move&quot;</span>: <span class="hljs-string">&quot;撤銷移動&quot;</span>,
+    <span class="hljs-string">&quot;move_done&quot;</span>: <span class="hljs-string">&quot;已將 {n} 個檔案移到歸檔資料夾&quot;</span>,
+    <span class="hljs-string">&quot;undo_done&quot;</span>: <span class="hljs-string">&quot;已將 {n} 個檔案恢復到原位置&quot;</span>,
+    <span class="hljs-string">&quot;move_errors&quot;</span>: <span class="hljs-string">&quot;有 {n} 個檔案無法移動&quot;</span>,
+    <span class="hljs-string">&quot;confirm_move_title&quot;</span>: <span class="hljs-string">&quot;確認移動&quot;</span>,
+    <span class="hljs-string">&quot;confirm_move_body&quot;</span>: <span class="hljs-string">&quot;將 {n} 個檔案移到歸檔資料夾嗎？&quot;</span>,
+    <span class="hljs-string">&quot;errors_title&quot;</span>: <span class="hljs-string">&quot;無法讀取的檔案&quot;</span>,
+    <span class="hljs-string">&quot;err_encrypted&quot;</span>: <span class="hljs-string">&quot;檔案已加密，無法讀取&quot;</span>,
+    <span class="hljs-string">&quot;err_corrupt&quot;</span>: <span class="hljs-string">&quot;檔案似乎已損壞&quot;</span>,
+    <span class="hljs-string">&quot;err_unreadable&quot;</span>: <span class="hljs-string">&quot;無法讀取&quot;</span>,
+    <span class="hljs-string">&quot;err_too_large&quot;</span>: <span class="hljs-string">&quot;超過100MB，僅按雜湊判定&quot;</span>,
+    <span class="hljs-string">&quot;err_pdf_no_text&quot;</span>: <span class="hljs-string">&quot;無法從PDF提取文字，僅按雜湊判定&quot;</span>,
+    <span class="hljs-string">&quot;err_unsupported&quot;</span>: <span class="hljs-string">&quot;該格式不支援內容提取，僅按雜湊判定&quot;</span>,
+    <span class="hljs-string">&quot;detail_empty&quot;</span>: <span class="hljs-string">&quot;請從左側列表選擇一個組&quot;</span>,
+    <span class="hljs-string">&quot;empty_hint&quot;</span>: <span class="hljs-string">&quot;尚未分析。開啟或拖入一個資料夾&quot;</span>,
+    <span class="hljs-string">&quot;language&quot;</span>: <span class="hljs-string">&quot;顯示語言&quot;</span>,
+    <span class="hljs-string">&quot;version_dt&quot;</span>: <span class="hljs-string">&quot;{dt}（{src}）&quot;</span>,
+    <span class="hljs-string">&quot;merge_done&quot;</span>: <span class="hljs-string">&quot;已合併組&quot;</span>,
+    <span class="hljs-string">&quot;removed_done&quot;</span>: <span class="hljs-string">&quot;已從組中移除&quot;</span>,
+    <span class="hljs-string">&quot;no_archive&quot;</span>: <span class="hljs-string">&quot;請先選擇歸檔資料夾&quot;</span>,
+    <span class="hljs-string">&quot;nothing_checked&quot;</span>: <span class="hljs-string">&quot;沒有勾選要移動的檔案&quot;</span>,
+    <span class="hljs-string">&quot;nothing_to_undo&quot;</span>: <span class="hljs-string">&quot;沒有可撤銷的移動&quot;</span>,
+    <span class="hljs-string">&quot;search_groups&quot;</span>: <span class="hljs-string">&quot;搜尋分組&quot;</span>,
+    <span class="hljs-string">&quot;genealogy&quot;</span>: <span class="hljs-string">&quot;版本譜系&quot;</span>,
+    <span class="hljs-string">&quot;version_no&quot;</span>: <span class="hljs-string">&quot;第{n}版&quot;</span>,
+    <span class="hljs-string">&quot;first_version&quot;</span>: <span class="hljs-string">&quot;最初版本&quot;</span>,
+    <span class="hljs-string">&quot;chg_lines&quot;</span>: <span class="hljs-string">&quot;+{a} / -{d} 行&quot;</span>,
+    <span class="hljs-string">&quot;chg_cells&quot;</span>: <span class="hljs-string">&quot;{n} 個單元格變更&quot;</span>,
+    <span class="hljs-string">&quot;branch_from&quot;</span>: <span class="hljs-string">&quot;分支&quot;</span>,
+    <span class="hljs-string">&quot;reasons_title&quot;</span>: <span class="hljs-string">&quot;最新候選與理由&quot;</span>,
+    <span class="hljs-string">&quot;spread_old&quot;</span>: <span class="hljs-string">&quot;舊版&quot;</span>,
+    <span class="hljs-string">&quot;spread_new&quot;</span>: <span class="hljs-string">&quot;新版&quot;</span>,
+    <span class="hljs-string">&quot;compare_from&quot;</span>: <span class="hljs-string">&quot;比較源&quot;</span>,
+    <span class="hljs-string">&quot;compare_to&quot;</span>: <span class="hljs-string">&quot;比較目標&quot;</span>,
+    <span class="hljs-string">&quot;no_groups_found&quot;</span>: <span class="hljs-string">&quot;未找到分組&quot;</span>,
+    <span class="hljs-string">&quot;hash_only&quot;</span>: <span class="hljs-string">&quot;僅雜湊&quot;</span>,
+    <span class="hljs-string">&quot;archive_button&quot;</span>: <span class="hljs-string">&quot;歸檔方案&quot;</span>,
+    <span class="hljs-string">&quot;selected_version&quot;</span>: <span class="hljs-string">&quot;已選：{name}&quot;</span>,
+    <span class="hljs-string">&quot;genealogy_empty&quot;</span>: <span class="hljs-string">&quot;選擇一個分組後，這裡會顯示其版本譜系&quot;</span>,
+    <span class="hljs-string">&quot;rail_groups&quot;</span>: <span class="hljs-string">&quot;分組&quot;</span>,
+    <span class="hljs-string">&quot;analyzing_count&quot;</span>: <span class="hljs-string">&quot;分析中... {done} / {total}&quot;</span>,
+    <span class="hljs-string">&quot;merge_mode_on&quot;</span>: <span class="hljs-string">&quot;請在側邊列表中選擇要合併到的分組&quot;</span>,
+    <span class="hljs-string">&quot;root_label&quot;</span>: <span class="hljs-string">&quot;資料夾&quot;</span>,
+}
 FR = {
     <span class="hljs-string">&quot;app_tagline&quot;</span>: <span class="hljs-string">&quot;Laquelle est vraiment la plus récente ? Des candidates d&#x27;après le contenu&quot;</span>,
     <span class="hljs-string">&quot;open_folder&quot;</span>: <span class="hljs-string">&quot;Ouvrir un dossier&quot;</span>,
@@ -3527,6 +3624,78 @@ AR = {
     <span class="hljs-string">&quot;nothing_to_undo&quot;</span>: <span class="hljs-string">&quot;لا يوجد نقل للتراجع عنه&quot;</span>,
 }
 
+HI = {
+    <span class="hljs-string">&quot;app_tagline&quot;</span>: <span class="hljs-string">&quot;कौन सा सचमुच नवीनतम है? नाम से नहीं, सामग्री से उम्मीदवार&quot;</span>,
+    <span class="hljs-string">&quot;open_folder&quot;</span>: <span class="hljs-string">&quot;फ़ोल्डर खोलें&quot;</span>,
+    <span class="hljs-string">&quot;drop_hint&quot;</span>: <span class="hljs-string">&quot;जिस फ़ोल्डर की जाँच करनी है उसे यहाँ छोड़ें&quot;</span>,
+    <span class="hljs-string">&quot;recursive&quot;</span>: <span class="hljs-string">&quot;सबफ़ोल्डर भी शामिल करें&quot;</span>,
+    <span class="hljs-string">&quot;analyzing&quot;</span>: <span class="hljs-string">&quot;विश्लेषण हो रहा है…&quot;</span>,
+    <span class="hljs-string">&quot;cancel&quot;</span>: <span class="hljs-string">&quot;रद्द करें&quot;</span>,
+    <span class="hljs-string">&quot;status_ready&quot;</span>: <span class="hljs-string">&quot;विश्लेषण शुरू करने के लिए फ़ोल्डर चुनें&quot;</span>,
+    <span class="hljs-string">&quot;status_done&quot;</span>: <span class="hljs-string">&quot;{files} फ़ाइलें जाँची गईं, {groups} समूह मिले&quot;</span>,
+    <span class="hljs-string">&quot;warn_many_files&quot;</span>: <span class="hljs-string">&quot;{n} फ़ाइलें हैं। विश्लेषण में समय लग सकता है&quot;</span>,
+    <span class="hljs-string">&quot;group_exact&quot;</span>: <span class="hljs-string">&quot;सामग्री पूरी तरह समान&quot;</span>,
+    <span class="hljs-string">&quot;group_candidate&quot;</span>: <span class="hljs-string">&quot;संस्करण उम्मीदवार&quot;</span>,
+    <span class="hljs-string">&quot;singles_title&quot;</span>: <span class="hljs-string">&quot;समूह रहित (केवल 1 फ़ाइल)&quot;</span>,
+    <span class="hljs-string">&quot;similarity&quot;</span>: <span class="hljs-string">&quot;सामग्री समानता {pct}%&quot;</span>,
+    <span class="hljs-string">&quot;group_files&quot;</span>: <span class="hljs-string">&quot;{n} संस्करण&quot;</span>,
+    <span class="hljs-string">&quot;latest_candidate&quot;</span>: <span class="hljs-string">&quot;नवीनतम उम्मीदवार&quot;</span>,
+    <span class="hljs-string">&quot;manual_latest_badge&quot;</span>: <span class="hljs-string">&quot;आपके द्वारा नवीनतम के रूप में निर्दिष्ट&quot;</span>,
+    <span class="hljs-string">&quot;branch_warning&quot;</span>: <span class="hljs-string">&quot;शाखा की संभावना: कौन सा नवीनतम है यह तय नहीं हो सकता&quot;</span>,
+    <span class="hljs-string">&quot;reason_dt_office&quot;</span>: <span class="hljs-string">&quot;सामग्री बदली गई तिथि (दस्तावेज़ के अंदर) {dt}&quot;</span>,
+    <span class="hljs-string">&quot;reason_dt_pdf&quot;</span>: <span class="hljs-string">&quot;सामग्री बदली गई तिथि (PDF के अंदर) {dt}&quot;</span>,
+    <span class="hljs-string">&quot;reason_dt_mtime&quot;</span>: <span class="hljs-string">&quot;फ़ाइल बदली गई तिथि {dt}&quot;</span>,
+    <span class="hljs-string">&quot;reason_unique_content&quot;</span>: <span class="hljs-string">&quot;ऐसी {n} सामग्री शामिल है जो किसी अन्य संस्करण में नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;reason_magnitude&quot;</span>: <span class="hljs-string">&quot;सबसे पुराने संस्करण “{other}” से {n} अंतर&quot;</span>,
+    <span class="hljs-string">&quot;reason_branch&quot;</span>: <span class="hljs-string">&quot;“{other}” में भी ऐसी सामग्री है जो इसमें नहीं है; संभव है वे अलग-अलग संपादित हुए हों&quot;</span>,
+    <span class="hljs-string">&quot;reason_manual&quot;</span>: <span class="hljs-string">&quot;आपने इसे नवीनतम के रूप में निर्दिष्ट किया है&quot;</span>,
+    <span class="hljs-string">&quot;reason_only&quot;</span>: <span class="hljs-string">&quot;इस समूह का एकमात्र संस्करण है&quot;</span>,
+    <span class="hljs-string">&quot;src_office&quot;</span>: <span class="hljs-string">&quot;दस्तावेज़ की आंतरिक तिथि&quot;</span>,
+    <span class="hljs-string">&quot;src_pdf&quot;</span>: <span class="hljs-string">&quot;PDF की आंतरिक तिथि&quot;</span>,
+    <span class="hljs-string">&quot;src_mtime&quot;</span>: <span class="hljs-string">&quot;फ़ाइल बदली गई तिथि&quot;</span>,
+    <span class="hljs-string">&quot;set_latest&quot;</span>: <span class="hljs-string">&quot;इसे नवीनतम के रूप में निर्दिष्ट करें&quot;</span>,
+    <span class="hljs-string">&quot;remove_from_group&quot;</span>: <span class="hljs-string">&quot;समूह से हटाएँ&quot;</span>,
+    <span class="hljs-string">&quot;merge_groups&quot;</span>: <span class="hljs-string">&quot;चुने गए समूह के साथ मिलाएँ&quot;</span>,
+    <span class="hljs-string">&quot;diff_title&quot;</span>: <span class="hljs-string">&quot;अंतर देखें&quot;</span>,
+    <span class="hljs-string">&quot;compare_button&quot;</span>: <span class="hljs-string">&quot;अंतर दिखाएँ&quot;</span>,
+    <span class="hljs-string">&quot;diff_added&quot;</span>: <span class="hljs-string">&quot;{n} पंक्तियाँ जुड़ीं&quot;</span>,
+    <span class="hljs-string">&quot;diff_deleted&quot;</span>: <span class="hljs-string">&quot;{n} पंक्तियाँ हटाई गईं&quot;</span>,
+    <span class="hljs-string">&quot;diff_cells_changed&quot;</span>: <span class="hljs-string">&quot;{n} सेल बदले&quot;</span>,
+    <span class="hljs-string">&quot;diff_cells_added&quot;</span>: <span class="hljs-string">&quot;{n} सेल जुड़े&quot;</span>,
+    <span class="hljs-string">&quot;diff_cells_removed&quot;</span>: <span class="hljs-string">&quot;{n} सेल हटाए गए&quot;</span>,
+    <span class="hljs-string">&quot;diff_none&quot;</span>: <span class="hljs-string">&quot;तुलना योग्य सामग्री नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;col_sheet&quot;</span>: <span class="hljs-string">&quot;शीट&quot;</span>,
+    <span class="hljs-string">&quot;col_cell&quot;</span>: <span class="hljs-string">&quot;सेल&quot;</span>,
+    <span class="hljs-string">&quot;col_before&quot;</span>: <span class="hljs-string">&quot;बदलाव से पहले&quot;</span>,
+    <span class="hljs-string">&quot;col_after&quot;</span>: <span class="hljs-string">&quot;बदलाव के बाद&quot;</span>,
+    <span class="hljs-string">&quot;move_title&quot;</span>: <span class="hljs-string">&quot;पुराने संस्करणों का संग्रह&quot;</span>,
+    <span class="hljs-string">&quot;move_hint&quot;</span>: <span class="hljs-string">&quot;नवीनतम के अलावा अन्य संस्करणों को संग्रह फ़ोल्डर में ले जाने का प्रस्ताव है। केवल चेक की गई फ़ाइलें, आपकी स्वीकृति के बाद ही स्थानांतरित होंगी। कुछ भी हटाया नहीं जाता&quot;</span>,
+    <span class="hljs-string">&quot;archive_folder&quot;</span>: <span class="hljs-string">&quot;संग्रह फ़ोल्डर&quot;</span>,
+    <span class="hljs-string">&quot;choose_folder&quot;</span>: <span class="hljs-string">&quot;चुनें&quot;</span>,
+    <span class="hljs-string">&quot;move_execute&quot;</span>: <span class="hljs-string">&quot;स्वीकृत करके स्थानांतरित करें&quot;</span>,
+    <span class="hljs-string">&quot;undo_move&quot;</span>: <span class="hljs-string">&quot;स्थानांतरण पूर्ववत करें&quot;</span>,
+    <span class="hljs-string">&quot;move_done&quot;</span>: <span class="hljs-string">&quot;{n} फ़ाइलें संग्रह फ़ोल्डर में स्थानांतरित हुईं&quot;</span>,
+    <span class="hljs-string">&quot;undo_done&quot;</span>: <span class="hljs-string">&quot;{n} फ़ाइलें मूल स्थान पर लौटाई गईं&quot;</span>,
+    <span class="hljs-string">&quot;move_errors&quot;</span>: <span class="hljs-string">&quot;{n} फ़ाइलें स्थानांतरित नहीं हो सकीं&quot;</span>,
+    <span class="hljs-string">&quot;confirm_move_title&quot;</span>: <span class="hljs-string">&quot;स्थानांतरण की पुष्टि&quot;</span>,
+    <span class="hljs-string">&quot;confirm_move_body&quot;</span>: <span class="hljs-string">&quot;क्या {n} फ़ाइलें संग्रह फ़ोल्डर में स्थानांतरित करें?&quot;</span>,
+    <span class="hljs-string">&quot;errors_title&quot;</span>: <span class="hljs-string">&quot;पढ़ी नहीं जा सकी फ़ाइलें&quot;</span>,
+    <span class="hljs-string">&quot;err_encrypted&quot;</span>: <span class="hljs-string">&quot;एन्क्रिप्टेड है, इसलिए पढ़ा नहीं जा सकता&quot;</span>,
+    <span class="hljs-string">&quot;err_corrupt&quot;</span>: <span class="hljs-string">&quot;फ़ाइल क्षतिग्रस्त लगती है&quot;</span>,
+    <span class="hljs-string">&quot;err_unreadable&quot;</span>: <span class="hljs-string">&quot;पढ़ा नहीं जा सका&quot;</span>,
+    <span class="hljs-string">&quot;err_too_large&quot;</span>: <span class="hljs-string">&quot;100 MB से बड़ा है, इसलिए केवल हैश से निर्णय होता है&quot;</span>,
+    <span class="hljs-string">&quot;err_pdf_no_text&quot;</span>: <span class="hljs-string">&quot;PDF से पाठ नहीं निकाला जा सका, इसलिए केवल हैश से निर्णय होता है&quot;</span>,
+    <span class="hljs-string">&quot;err_unsupported&quot;</span>: <span class="hljs-string">&quot;इस प्रारूप में सामग्री निकालना समर्थित नहीं है, इसलिए केवल हैश से निर्णय होता है&quot;</span>,
+    <span class="hljs-string">&quot;detail_empty&quot;</span>: <span class="hljs-string">&quot;बाईं ओर की सूची से कोई समूह चुनें&quot;</span>,
+    <span class="hljs-string">&quot;empty_hint&quot;</span>: <span class="hljs-string">&quot;अभी तक विश्लेषण नहीं हुआ है। फ़ोल्डर खोलें या यहाँ छोड़ें&quot;</span>,
+    <span class="hljs-string">&quot;language&quot;</span>: <span class="hljs-string">&quot;प्रदर्शन भाषा&quot;</span>,
+    <span class="hljs-string">&quot;version_dt&quot;</span>: <span class="hljs-string">&quot;{dt} ({src})&quot;</span>,
+    <span class="hljs-string">&quot;merge_done&quot;</span>: <span class="hljs-string">&quot;समूह मिला दिए गए&quot;</span>,
+    <span class="hljs-string">&quot;removed_done&quot;</span>: <span class="hljs-string">&quot;समूह से हटाया गया&quot;</span>,
+    <span class="hljs-string">&quot;no_archive&quot;</span>: <span class="hljs-string">&quot;पहले संग्रह फ़ोल्डर चुनें&quot;</span>,
+    <span class="hljs-string">&quot;nothing_checked&quot;</span>: <span class="hljs-string">&quot;स्थानांतरित करने के लिए कोई फ़ाइल चेक नहीं है&quot;</span>,
+    <span class="hljs-string">&quot;nothing_to_undo&quot;</span>: <span class="hljs-string">&quot;पूर्ववत करने योग्य स्थानांतरण नहीं है&quot;</span>,
+}
 ID = {
     <span class="hljs-string">&quot;app_tagline&quot;</span>: <span class="hljs-string">&quot;Mana yang benar-benar terbaru? Kandidat dari isi, bukan nama&quot;</span>,
     <span class="hljs-string">&quot;open_folder&quot;</span>: <span class="hljs-string">&quot;Buka folder&quot;</span>,
@@ -3673,8 +3842,8 @@ KO = {
     <span class="hljs-string">&quot;nothing_to_undo&quot;</span>: <span class="hljs-string">&quot;되돌릴 이동이 없습니다&quot;</span>,
 }
 
-STRINGS = {<span class="hljs-string">&quot;ja&quot;</span>: JA, <span class="hljs-string">&quot;en&quot;</span>: EN, <span class="hljs-string">&quot;es&quot;</span>: ES, <span class="hljs-string">&quot;zh&quot;</span>: ZH, <span class="hljs-string">&quot;fr&quot;</span>: FR, <span class="hljs-string">&quot;de&quot;</span>: DE,
-           <span class="hljs-string">&quot;pt&quot;</span>: PT, <span class="hljs-string">&quot;ru&quot;</span>: RU, <span class="hljs-string">&quot;it&quot;</span>: IT, <span class="hljs-string">&quot;tr&quot;</span>: TR, <span class="hljs-string">&quot;ar&quot;</span>: AR, <span class="hljs-string">&quot;id&quot;</span>: ID,
+STRINGS = {<span class="hljs-string">&quot;ja&quot;</span>: JA, <span class="hljs-string">&quot;en&quot;</span>: EN, <span class="hljs-string">&quot;es&quot;</span>: ES, <span class="hljs-string">&quot;zh&quot;</span>: ZH, <span class="hljs-string">&quot;zh_TW&quot;</span>: ZH_TW, <span class="hljs-string">&quot;fr&quot;</span>: FR, <span class="hljs-string">&quot;de&quot;</span>: DE,
+           <span class="hljs-string">&quot;pt&quot;</span>: PT, <span class="hljs-string">&quot;ru&quot;</span>: RU, <span class="hljs-string">&quot;it&quot;</span>: IT, <span class="hljs-string">&quot;tr&quot;</span>: TR, <span class="hljs-string">&quot;ar&quot;</span>: AR, <span class="hljs-string">&quot;hi&quot;</span>: HI, <span class="hljs-string">&quot;id&quot;</span>: ID,
            <span class="hljs-string">&quot;ko&quot;</span>: KO}
 
 
@@ -3786,6 +3955,29 @@ _EXTRA = {
         <span class="hljs-string">&quot;analyzing_count&quot;</span>: <span class="hljs-string">&quot;分析中... {done} / {total}&quot;</span>,
         <span class="hljs-string">&quot;merge_mode_on&quot;</span>: <span class="hljs-string">&quot;请在侧边列表中选择要合并到的分组&quot;</span>,
         <span class="hljs-string">&quot;root_label&quot;</span>: <span class="hljs-string">&quot;文件夹&quot;</span>,
+    },
+    <span class="hljs-string">&quot;zh_TW&quot;</span>: {
+        <span class="hljs-string">&quot;search_groups&quot;</span>: <span class="hljs-string">&quot;搜尋分組&quot;</span>,
+        <span class="hljs-string">&quot;genealogy&quot;</span>: <span class="hljs-string">&quot;版本譜系&quot;</span>,
+        <span class="hljs-string">&quot;version_no&quot;</span>: <span class="hljs-string">&quot;第{n}版&quot;</span>,
+        <span class="hljs-string">&quot;first_version&quot;</span>: <span class="hljs-string">&quot;最初版本&quot;</span>,
+        <span class="hljs-string">&quot;chg_lines&quot;</span>: <span class="hljs-string">&quot;+{a} / -{d} 行&quot;</span>,
+        <span class="hljs-string">&quot;chg_cells&quot;</span>: <span class="hljs-string">&quot;{n} 個單元格變更&quot;</span>,
+        <span class="hljs-string">&quot;branch_from&quot;</span>: <span class="hljs-string">&quot;分支&quot;</span>,
+        <span class="hljs-string">&quot;reasons_title&quot;</span>: <span class="hljs-string">&quot;最新候選與理由&quot;</span>,
+        <span class="hljs-string">&quot;spread_old&quot;</span>: <span class="hljs-string">&quot;舊版&quot;</span>,
+        <span class="hljs-string">&quot;spread_new&quot;</span>: <span class="hljs-string">&quot;新版&quot;</span>,
+        <span class="hljs-string">&quot;compare_from&quot;</span>: <span class="hljs-string">&quot;比較源&quot;</span>,
+        <span class="hljs-string">&quot;compare_to&quot;</span>: <span class="hljs-string">&quot;比較目標&quot;</span>,
+        <span class="hljs-string">&quot;no_groups_found&quot;</span>: <span class="hljs-string">&quot;未找到分組&quot;</span>,
+        <span class="hljs-string">&quot;hash_only&quot;</span>: <span class="hljs-string">&quot;僅雜湊&quot;</span>,
+        <span class="hljs-string">&quot;archive_button&quot;</span>: <span class="hljs-string">&quot;歸檔方案&quot;</span>,
+        <span class="hljs-string">&quot;selected_version&quot;</span>: <span class="hljs-string">&quot;已選：{name}&quot;</span>,
+        <span class="hljs-string">&quot;genealogy_empty&quot;</span>: <span class="hljs-string">&quot;選擇一個分組後，這裡會顯示其版本譜系&quot;</span>,
+        <span class="hljs-string">&quot;rail_groups&quot;</span>: <span class="hljs-string">&quot;分組&quot;</span>,
+        <span class="hljs-string">&quot;analyzing_count&quot;</span>: <span class="hljs-string">&quot;分析中... {done} / {total}&quot;</span>,
+        <span class="hljs-string">&quot;merge_mode_on&quot;</span>: <span class="hljs-string">&quot;請在側邊列表中選擇要合併到的分組&quot;</span>,
+        <span class="hljs-string">&quot;root_label&quot;</span>: <span class="hljs-string">&quot;資料夾&quot;</span>,
     },
     <span class="hljs-string">&quot;fr&quot;</span>: {
         <span class="hljs-string">&quot;search_groups&quot;</span>: <span class="hljs-string">&quot;Rechercher des groupes&quot;</span>,
@@ -3947,6 +4139,29 @@ _EXTRA = {
         <span class="hljs-string">&quot;analyzing_count&quot;</span>: <span class="hljs-string">&quot;جارٍ التحليل... {done} / {total}&quot;</span>,
         <span class="hljs-string">&quot;merge_mode_on&quot;</span>: <span class="hljs-string">&quot;اختر من القائمة الجانبية المجموعة المراد الدمج معها&quot;</span>,
         <span class="hljs-string">&quot;root_label&quot;</span>: <span class="hljs-string">&quot;المجلد&quot;</span>,
+    },
+    <span class="hljs-string">&quot;hi&quot;</span>: {
+        <span class="hljs-string">&quot;search_groups&quot;</span>: <span class="hljs-string">&quot;समूह खोजें&quot;</span>,
+        <span class="hljs-string">&quot;genealogy&quot;</span>: <span class="hljs-string">&quot;संस्करण वंशावली&quot;</span>,
+        <span class="hljs-string">&quot;version_no&quot;</span>: <span class="hljs-string">&quot;संस्करण {n}&quot;</span>,
+        <span class="hljs-string">&quot;first_version&quot;</span>: <span class="hljs-string">&quot;पहला संस्करण&quot;</span>,
+        <span class="hljs-string">&quot;chg_lines&quot;</span>: <span class="hljs-string">&quot;+{a} / -{d} पंक्तियाँ&quot;</span>,
+        <span class="hljs-string">&quot;chg_cells&quot;</span>: <span class="hljs-string">&quot;{n} सेल बदले&quot;</span>,
+        <span class="hljs-string">&quot;branch_from&quot;</span>: <span class="hljs-string">&quot;शाखा&quot;</span>,
+        <span class="hljs-string">&quot;reasons_title&quot;</span>: <span class="hljs-string">&quot;नवीनतम उम्मीदवार और कारण&quot;</span>,
+        <span class="hljs-string">&quot;spread_old&quot;</span>: <span class="hljs-string">&quot;पुराना संस्करण&quot;</span>,
+        <span class="hljs-string">&quot;spread_new&quot;</span>: <span class="hljs-string">&quot;नया संस्करण&quot;</span>,
+        <span class="hljs-string">&quot;compare_from&quot;</span>: <span class="hljs-string">&quot;तुलना का स्रोत&quot;</span>,
+        <span class="hljs-string">&quot;compare_to&quot;</span>: <span class="hljs-string">&quot;तुलना का लक्ष्य&quot;</span>,
+        <span class="hljs-string">&quot;no_groups_found&quot;</span>: <span class="hljs-string">&quot;कोई समूह नहीं मिला&quot;</span>,
+        <span class="hljs-string">&quot;hash_only&quot;</span>: <span class="hljs-string">&quot;केवल हैश&quot;</span>,
+        <span class="hljs-string">&quot;archive_button&quot;</span>: <span class="hljs-string">&quot;संग्रह प्रस्ताव&quot;</span>,
+        <span class="hljs-string">&quot;selected_version&quot;</span>: <span class="hljs-string">&quot;चुना गया: {name}&quot;</span>,
+        <span class="hljs-string">&quot;genealogy_empty&quot;</span>: <span class="hljs-string">&quot;समूह चुनने पर उसकी संस्करण वंशावली यहाँ दिखेगी&quot;</span>,
+        <span class="hljs-string">&quot;rail_groups&quot;</span>: <span class="hljs-string">&quot;समूह&quot;</span>,
+        <span class="hljs-string">&quot;analyzing_count&quot;</span>: <span class="hljs-string">&quot;विश्लेषण हो रहा है… {done} / {total}&quot;</span>,
+        <span class="hljs-string">&quot;merge_mode_on&quot;</span>: <span class="hljs-string">&quot;किनारे की सूची से वह समूह चुनें जिसमें मिलाना है&quot;</span>,
+        <span class="hljs-string">&quot;root_label&quot;</span>: <span class="hljs-string">&quot;लक्ष्य फ़ोल्डर&quot;</span>,
     },
     <span class="hljs-string">&quot;id&quot;</span>: {
         <span class="hljs-string">&quot;search_groups&quot;</span>: <span class="hljs-string">&quot;Cari grup&quot;</span>,
