@@ -127,6 +127,7 @@ code.cmd { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace
         <option value="en" lang="en">English</option>
         <option value="es" lang="es">Español</option>
         <option value="zh" lang="zh-Hans">简体中文</option>
+        <option value="zh_TW" lang="zh-Hant">繁體中文</option>
         <option value="fr" lang="fr">Français</option>
         <option value="de" lang="de">Deutsch</option>
         <option value="pt" lang="pt">Português</option>
@@ -134,6 +135,7 @@ code.cmd { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace
         <option value="it" lang="it">Italiano</option>
         <option value="tr" lang="tr">Türkçe</option>
         <option value="ar" lang="ar">العربية</option>
+        <option value="hi" lang="hi">हिन्दी</option>
         <option value="id" lang="id">Bahasa Indonesia</option>
         <option value="ko" lang="ko">한국어</option>
       </select>
@@ -161,16 +163,18 @@ code.cmd { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace
 <script>
 var CHROME = {
   "ja": {"back_apps": "アプリ一覧", "back_apps2": "← アプリ一覧に戻る", "foot_about": "運営者について", "foot_privacy": "プライバシーポリシー", "foot_terms": "利用条件", "foot_disclaimer": "免責事項", "foot_safety": "安全への取り組み", "foot_faq": "よくある質問", "foot_contact": "お問い合わせ：syoutarou3230ficpo@gmail.com", "foot_copy": "© 2026 フルタカ"},
-  "en": {"back_apps": "Apps", "back_apps2": "← Back to the app list", "foot_about": "About the operator", "foot_privacy": "Privacy Policy", "foot_terms": "Terms of Use", "foot_disclaimer": "Disclaimer", "foot_safety": "Safety", "foot_faq": "FAQ", "foot_contact": "Contact: syoutarou3230ficpo@gmail.com", "foot_copy": "© 2026 フルタカ"}
+  "en": {"back_apps": "Apps", "back_apps2": "← Back to the app list", "foot_about": "About the operator", "foot_privacy": "Privacy Policy", "foot_terms": "Terms of Use", "foot_disclaimer": "Disclaimer", "foot_safety": "Safety", "foot_faq": "FAQ", "foot_contact": "Contact: syoutarou3230ficpo@gmail.com", "foot_copy": "© 2026 フルタカ"},
+  "zh_TW": {"back_apps": "應用程式清單", "back_apps2": "← 返回應用程式清單", "foot_about": "關於營運者", "foot_privacy": "隱私權政策", "foot_terms": "使用條款", "foot_disclaimer": "免責聲明", "foot_safety": "安全措施", "foot_faq": "常見問題", "foot_contact": "聯絡方式：syoutarou3230ficpo@gmail.com", "foot_copy": "© 2026 フルタカ"},
+  "hi": {"back_apps": "ऐप सूची", "back_apps2": "← ऐप सूची पर वापस जाएँ", "foot_about": "संचालक के बारे में", "foot_privacy": "गोपनीयता नीति", "foot_terms": "उपयोग की शर्तें", "foot_disclaimer": "अस्वीकरण", "foot_safety": "सुरक्षा", "foot_faq": "अक्सर पूछे जाने वाले प्रश्न", "foot_contact": "संपर्क: syoutarou3230ficpo@gmail.com", "foot_copy": "© 2026 フルタカ"}
 };
-var TITLES = {"ja": "免責事項 - 自作アプリ一覧", "en": "Disclaimer - get-quicknote"};
+var TITLES = {"ja": "免責事項 - 自作アプリ一覧", "en": "Disclaimer - get-quicknote", "zh_TW": "免責聲明 - 自製應用程式清單", "hi": "अस्वीकरण - स्व-निर्मित ऐप्स की सूची"};
 function applyLang(lang) {
   var isJa = (lang === 'ja');
-  document.documentElement.lang = isJa ? 'ja' : lang;
-  document.title = isJa ? TITLES.ja : TITLES.en;
+  document.documentElement.lang = (lang === 'zh') ? 'zh-Hans' : (lang === 'zh_TW') ? 'zh-Hant' : lang;
+  document.title = TITLES[lang] || TITLES.en;
   document.querySelectorAll('.content-ja').forEach(function (el) { el.hidden = !isJa; });
   document.querySelectorAll('.content-en').forEach(function (el) { el.hidden = isJa; });
-  var t = CHROME[isJa ? 'ja' : 'en'];
+  var t = CHROME[lang] || CHROME.en;
   document.querySelectorAll('[data-i18n]').forEach(function (el) {
     var v = t[el.getAttribute('data-i18n')];
     if (v) { el.innerHTML = v; }
